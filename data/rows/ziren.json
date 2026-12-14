@@ -1,0 +1,217 @@
+{
+ "id": "ziren",
+ "name": "Ziren",
+ "fields": {
+  "category": {
+   "value": "zkvm",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/ProjectZKM/Ziren/blob/7d69506d931dd64bfa534d32cc3346c7c39ec21d/README.md",
+    "commit": "7d69506d931dd64bfa534d32cc3346c7c39ec21d",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "zero-knowledge virtual machine on MIPS32r2 instruction set architecture(ISA)."
+     }
+    ]
+   }
+  },
+  "creator": {
+   "value": "ZKM",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/ProjectZKM/Ziren/blob/7d69506d931dd64bfa534d32cc3346c7c39ec21d/LICENSE-MIT",
+    "commit": "7d69506d931dd64bfa534d32cc3346c7c39ec21d",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "LICENSE-MIT",
+      "text": "Copyright (c) 2025 ZKM"
+     }
+    ]
+   }
+  },
+  "repository": {
+   "value": "https://github.com/ProjectZKM/Ziren",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/ProjectZKM/Ziren",
+    "commit": "7d69506d931dd64bfa534d32cc3346c7c39ec21d",
+    "checkedOn": "2026-12-14",
+    "note": "Default branch main; commit is its head on the check date, and every quote below without its own commit is read at this commit."
+   }
+  },
+  "license": {
+   "value": "MIT OR Apache-2.0",
+   "provenance": {
+    "tag": "INFERRED",
+    "source": "https://github.com/ProjectZKM/Ziren/blob/7d69506d931dd64bfa534d32cc3346c7c39ec21d/LICENSE-MIT",
+    "commit": "7d69506d931dd64bfa534d32cc3346c7c39ec21d",
+    "checkedOn": "2026-12-14",
+    "reasoning": "The repository root holds both LICENSE-MIT and LICENSE-APACHE; the usual reading of that layout is a choice of either licence.",
+    "quotes": [
+     {
+      "path": "LICENSE-MIT",
+      "text": "MIT License"
+     },
+     {
+      "path": "LICENSE-APACHE",
+      "text": "Apache License"
+     }
+    ]
+   }
+  },
+  "latestRelease": {
+   "value": {
+    "tag": "v2.1.0",
+    "publishedAt": "2026-12-10"
+   },
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/ProjectZKM/Ziren/releases/tag/v2.1.0",
+    "commit": "2f67b736b8336856f738acffeaad8a4ad32e76cc",
+    "checkedOn": "2026-12-14",
+    "note": "GitHub releases API, latest release; commit is the commit the tag points to."
+   }
+  },
+  "proofSystemInfo": {
+   "value": "zkVM for the MIPS32r2 instruction set, built on Plonky3 over KoalaBear with a degree-5 extension; compressed proofs are wrapped into Groth16 or PLONK over BN254 and verified by Solidity contracts.",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/ProjectZKM/Ziren/blob/7d69506d931dd64bfa534d32cc3346c7c39ec21d/docs/src/introduction/overview.md",
+    "commit": "7d69506d931dd64bfa534d32cc3346c7c39ec21d",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "docs/src/introduction/overview.md",
+      "text": "Ziren builds on [Plonky3](https://github.com/Plonky3/Plonky3)"
+     },
+     {
+      "path": "docs/src/introduction/overview.md",
+      "text": "with a degree-5 extension for challenges."
+     },
+     {
+      "path": "docs/src/introduction/overview.md",
+      "text": "wrapped into a Groth16 or PLONK proof over BN254."
+     },
+     {
+      "path": "docs/src/design/stark.md",
+      "text": "Base field: KoalaBear"
+     }
+    ]
+   }
+  },
+  "techStack": {
+   "value": {
+    "core": [
+     "STARK.Ziren",
+     "STARK.Plonky3",
+     "ISA.MIPS32",
+     "Field.KoalaBear"
+    ],
+    "finalWrap": [
+     "Groth16.Groth16",
+     "Plonk.PLONK",
+     "curve.BN254"
+    ]
+   },
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/ProjectZKM/Ziren/blob/7d69506d931dd64bfa534d32cc3346c7c39ec21d/docs/src/introduction/overview.md",
+    "commit": "7d69506d931dd64bfa534d32cc3346c7c39ec21d",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "docs/src/introduction/overview.md",
+      "text": "Ziren builds on [Plonky3](https://github.com/Plonky3/Plonky3)"
+     },
+     {
+      "path": "docs/src/design/stark.md",
+      "text": "Base field: KoalaBear"
+     },
+     {
+      "path": "docs/src/introduction/overview.md",
+      "text": "wrapped into a Groth16 or PLONK proof over BN254."
+     },
+     {
+      "path": "README.md",
+      "text": "MIPS32r2 instruction set architecture(ISA)."
+     }
+    ]
+   }
+  },
+  "trustedSetups": {
+   "value": [],
+   "provenance": {
+    "tag": "INFERRED",
+    "source": "https://github.com/ProjectZKM/Ziren/blob/7d69506d931dd64bfa534d32cc3346c7c39ec21d/docs/src/introduction/overview.md",
+    "commit": "7d69506d931dd64bfa534d32cc3346c7c39ec21d",
+    "checkedOn": "2026-12-14",
+    "reasoning": "The Groth16 wrap needs a circuit-specific setup and the PLONK wrap a universal one; the overview names neither ceremony.",
+    "quotes": [
+     {
+      "path": "docs/src/introduction/overview.md",
+      "text": "wrapped into a Groth16 or PLONK proof over BN254."
+     }
+    ]
+   }
+  },
+  "evmVerifier": {
+   "value": "Groth16 and PLONK proofs are verified by Solidity contracts",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/ProjectZKM/Ziren/blob/7d69506d931dd64bfa534d32cc3346c7c39ec21d/docs/src/introduction/overview.md",
+    "commit": "7d69506d931dd64bfa534d32cc3346c7c39ec21d",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "docs/src/introduction/overview.md",
+      "text": "Groth16 and PLONK proofs are verified by Solidity contracts or by the `zkm-verifier` crate"
+     }
+    ]
+   }
+  },
+  "ethbeatProject": {
+   "value": null,
+   "provenance": {
+    "tag": "INFERRED",
+    "source": "https://github.com/l2beat/l2beat/tree/882089cd21ff9bc915712572293af67a716cacbf/packages/config/src/projects",
+    "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+    "checkedOn": "2026-12-14",
+    "reasoning": "ETHBEAT lists deployed proving systems; this stack has no zkCatalogInfo entry of its own. Searched packages/config/src/projects for zkCatalogInfo: 26 files, none for this stack."
+   }
+  },
+  "gas": {
+   "value": [
+    {
+     "rowId": "tacit-starfish-mainnet",
+     "tag": "MEASURED",
+     "system": "Ziren hash-based STARK leg (terminal verifier) plus SP1 leg",
+     "scope": "per landed block of spends: begin and two step transactions on the terminal verifier, then land (whole transactions including pool logic); the 5 latest landings in blocks 26,620,604 to 26,621,173",
+     "calldataBytes": "236,112 to 237,200",
+     "osaka": "20,459,200 to 20,492,390",
+     "glamsterdam": "23,066,517 to 23,138,758",
+     "glamsterdamTag": "DERIVED (execution held)"
+    },
+    {
+     "rowId": "tacit-starfish",
+     "tag": "READ",
+     "system": "Ziren hash-based STARK leg plus SP1 leg",
+     "scope": "per block of spends, four transactions (about 20M to settle the Ziren proof, 0.47M to 0.67M to land)",
+     "calldataBytes": null,
+     "osaka": "20.5M to 20.7M",
+     "glamsterdam": null,
+     "glamsterdamTag": null
+    }
+   ],
+   "provenance": {
+    "tag": "READ",
+    "source": "eth-verifier-costs:rows/table.json",
+    "commit": "bbcf4ae47ab5f8ac794617bbb913edb48c31648f",
+    "checkedOn": "2026-12-14",
+    "note": "Rows measure Tacit STARFISH on mainnet, whose terminal verifier checks a Ziren hash-based STARK leg; the scope (per landed block of spends, including pool logic and an SP1 leg) is in each row."
+   }
+  }
+ }
+}

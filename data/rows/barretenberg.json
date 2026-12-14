@@ -1,0 +1,238 @@
+{
+ "id": "barretenberg",
+ "name": "Barretenberg (bb)",
+ "fields": {
+  "category": {
+   "value": "backend",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/AztecProtocol/aztec-packages/blob/10ed5e21d8871df437975aa34424c6ca71a7ec2c/README.md",
+    "commit": "10ed5e21d8871df437975aa34424c6ca71a7ec2c",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "The ZK prover backend that provides succinct verifiability for Aztec."
+     }
+    ]
+   }
+  },
+  "creator": {
+   "value": "Aztec",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/l2beat/l2beat/blob/882089cd21ff9bc915712572293af67a716cacbf/packages/config/src/projects/barretenberg/barretenberg.ts",
+    "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "packages/config/src/projects/barretenberg/barretenberg.ts",
+      "text": "creator: 'Aztec'",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     }
+    ]
+   }
+  },
+  "repository": {
+   "value": "https://github.com/AztecProtocol/aztec-packages",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/AztecProtocol/aztec-packages",
+    "commit": "10ed5e21d8871df437975aa34424c6ca71a7ec2c",
+    "checkedOn": "2026-12-14",
+    "note": "Default branch next; commit is its head on the check date, and every quote below without its own commit is read at this commit."
+   }
+  },
+  "license": {
+   "value": "Apache-2.0",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/AztecProtocol/aztec-packages/blob/10ed5e21d8871df437975aa34424c6ca71a7ec2c/LICENSE",
+    "commit": "10ed5e21d8871df437975aa34424c6ca71a7ec2c",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "LICENSE",
+      "text": "Apache License"
+     },
+     {
+      "path": "LICENSE",
+      "text": "Version 2.0, January 2004"
+     }
+    ]
+   }
+  },
+  "latestRelease": {
+   "value": {
+    "tag": "v6.1.0",
+    "publishedAt": "2026-11-19"
+   },
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/AztecProtocol/aztec-packages/releases/tag/v6.1.0",
+    "commit": "6595672787600ce14bb6dd0dd612b2ae6219b061",
+    "checkedOn": "2026-12-14",
+    "note": "GitHub releases API, latest release; commit is the commit the tag points to."
+   }
+  },
+  "proofSystemInfo": {
+   "value": "UltraHonk, a PLONKish proving system, with KZG and IPA polynomial commitments over BN254 and Grumpkin; generates Solidity verifiers.",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/AztecProtocol/aztec-packages/blob/10ed5e21d8871df437975aa34424c6ca71a7ec2c/barretenberg/docs/docs/index.md",
+    "commit": "10ed5e21d8871df437975aa34424c6ca71a7ec2c",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "barretenberg/docs/docs/index.md",
+      "text": "**UltraHonk**: A newer"
+     },
+     {
+      "path": "barretenberg/docs/docs/index.md",
+      "text": "Polynomial commitment schemes (KZG, IPA)"
+     },
+     {
+      "path": "barretenberg/docs/docs/index.md",
+      "text": "Elliptic curve operations (BN254, Grumpkin, Secp256k1)"
+     }
+    ]
+   }
+  },
+  "techStack": {
+   "value": {
+    "core": [
+     "Plonk.UltraHonk",
+     "Arithmetization.Plonkish",
+     "curve.BN254",
+     "curve.Grumpkin",
+     "PCS.KZG",
+     "PCS.IPA"
+    ]
+   },
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/AztecProtocol/aztec-packages/blob/10ed5e21d8871df437975aa34424c6ca71a7ec2c/barretenberg/docs/docs/index.md",
+    "commit": "10ed5e21d8871df437975aa34424c6ca71a7ec2c",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "barretenberg/docs/docs/index.md",
+      "text": "PLONKish proving system"
+     },
+     {
+      "path": "barretenberg/docs/docs/index.md",
+      "text": "Polynomial commitment schemes (KZG, IPA)"
+     },
+     {
+      "path": "barretenberg/docs/docs/index.md",
+      "text": "Elliptic curve operations (BN254, Grumpkin, Secp256k1)"
+     }
+    ]
+   }
+  },
+  "trustedSetups": {
+   "value": [
+    {
+     "id": "AztecIgnition",
+     "name": "Aztec Ignition",
+     "shortDescription": "Trusted setup ceremony run by Aztec in 2019 for KZG commitments over BN254."
+    }
+   ],
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/l2beat/l2beat/blob/882089cd21ff9bc915712572293af67a716cacbf/packages/config/src/common/zkCatalogTrustedSetups.ts",
+    "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "packages/config/src/common/zkCatalogTrustedSetups.ts",
+      "text": "name: 'Aztec Ignition'",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     },
+     {
+      "path": "packages/config/src/projects/barretenberg/barretenberg.ts",
+      "text": "...TRUSTED_SETUPS.AztecIgnition,",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     },
+     {
+      "path": "barretenberg/trusted_setup.md",
+      "text": "Our setup produces 100,800,000 G1 points and 1 G2 point, over the BN254 curve.",
+      "repo": "AztecProtocol/aztec-packages",
+      "commit": "10ed5e21d8871df437975aa34424c6ca71a7ec2c"
+     }
+    ],
+    "note": "Description paraphrased from ETHBEAT's AztecIgnition entry (MIT)."
+   }
+  },
+  "evmVerifier": {
+   "value": "Generates Solidity verifier contracts that use the ecAdd, ecMul, ecPairing and modexp precompiles",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/AztecProtocol/aztec-packages/blob/10ed5e21d8871df437975aa34424c6ca71a7ec2c/barretenberg/docs/docs/index.md",
+    "commit": "10ed5e21d8871df437975aa34424c6ca71a7ec2c",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "barretenberg/docs/docs/index.md",
+      "text": "Barretenberg produces Solidity smart contracts meant to be used on several EVM networks, as long as they implement the `ecMul`, `ecAdd`, `ecPairing`, and `modexp` EVM precompiles."
+     }
+    ]
+   }
+  },
+  "ethbeatProject": {
+   "value": "barretenberg",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/l2beat/l2beat/blob/882089cd21ff9bc915712572293af67a716cacbf/packages/config/src/projects/barretenberg/barretenberg.ts",
+    "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "packages/config/src/projects/barretenberg/barretenberg.ts",
+      "text": "slug: 'barretenberg'",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     },
+     {
+      "path": "packages/config/src/projects/barretenberg/barretenberg.ts",
+      "text": "zkCatalogInfo",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     }
+    ]
+   }
+  },
+  "gas": {
+   "value": [
+    {
+     "rowId": "howl-ultrahonk-withdraw-verify",
+     "tag": "MEASURED",
+     "system": "UltraHonk ZK over BN254 (bb 5.3.0, optimized verifier)",
+     "scope": "verify() of one withdraw proof, called directly (verifier only, 673,039 execution)",
+     "calldataBytes": 8708,
+     "osaka": 824799,
+     "glamsterdam": 818799
+    },
+    {
+     "rowId": "howl-ultrahonk-transfer-verify",
+     "tag": "MEASURED",
+     "system": "UltraHonk ZK over BN254 (bb 5.3.0, optimized verifier)",
+     "scope": "verify() of one transfer proof, called directly (verifier only, 674,719 execution)",
+     "calldataBytes": 8964,
+     "osaka": 831199,
+     "glamsterdam": 825199
+    }
+   ],
+   "provenance": {
+    "tag": "READ",
+    "source": "eth-verifier-costs:rows/table.json",
+    "commit": "bbcf4ae47ab5f8ac794617bbb913edb48c31648f",
+    "checkedOn": "2026-12-14",
+    "note": "Each gas row keeps the dataset's own tag: MEASURED rows were re-derived from transactions or simulations there, READ rows quote a project's published figure."
+   }
+  }
+ }
+}

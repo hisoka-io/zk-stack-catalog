@@ -1,0 +1,170 @@
+{
+ "id": "whir",
+ "name": "WHIR",
+ "fields": {
+  "category": {
+   "value": "library",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/worldfnd/whir/blob/ab4f564c56f52dea72c2afbebbab0853cd20a85f/README.md",
+    "commit": "ab4f564c56f52dea72c2afbebbab0853cd20a85f",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "polynomial commitment scheme, with a standard mode and a zero-knowledge mode."
+     }
+    ]
+   }
+  },
+  "creator": {
+   "value": "Gal Arnon, Alessandro Chiesa, Giacomo Fenzi, Eylon Yogev",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/worldfnd/whir/blob/ab4f564c56f52dea72c2afbebbab0853cd20a85f/LICENSE-MIT",
+    "commit": "ab4f564c56f52dea72c2afbebbab0853cd20a85f",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "LICENSE-MIT",
+      "text": "Copyright (c) 2024 Gal Arnon, Alessandro Chiesa, Giacomo Fenzi, Eylon Yogev"
+     }
+    ]
+   }
+  },
+  "repository": {
+   "value": "https://github.com/worldfnd/whir",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/worldfnd/whir",
+    "commit": "ab4f564c56f52dea72c2afbebbab0853cd20a85f",
+    "checkedOn": "2026-12-14",
+    "note": "Default branch main; commit is its head on the check date, and every quote below without its own commit is read at this commit."
+   }
+  },
+  "license": {
+   "value": "MIT OR Apache-2.0",
+   "provenance": {
+    "tag": "INFERRED",
+    "source": "https://github.com/worldfnd/whir/blob/ab4f564c56f52dea72c2afbebbab0853cd20a85f/LICENSE-MIT",
+    "commit": "ab4f564c56f52dea72c2afbebbab0853cd20a85f",
+    "checkedOn": "2026-12-14",
+    "reasoning": "The repository root holds both LICENSE-MIT and LICENSE-APACHE; the usual reading of that layout is a choice of either licence.",
+    "quotes": [
+     {
+      "path": "LICENSE-MIT",
+      "text": "MIT License"
+     },
+     {
+      "path": "LICENSE-APACHE",
+      "text": "Apache License"
+     }
+    ]
+   }
+  },
+  "latestRelease": {
+   "value": {
+    "tag": "provekit-whir-v0.2.0",
+    "publishedAt": "2026-09-08"
+   },
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/worldfnd/whir/releases/tag/provekit-whir-v0.2.0",
+    "commit": "d986dee918dbec7e4e245dcd7b431450da1fc8da",
+    "checkedOn": "2026-12-14",
+    "note": "GitHub releases API, latest release; commit is the commit the tag points to."
+   }
+  },
+  "proofSystemInfo": {
+   "value": "Rust implementation of the WHIR polynomial commitment scheme (eprint 2024/1586), a proof of proximity for constrained Reed-Solomon codes compiled with Merkle commitments; fields from Goldilocks extensions to 256-bit primes; Merkle hash selectable among SHA-2, SHA-3, Keccak and BLAKE3.",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/worldfnd/whir/blob/ab4f564c56f52dea72c2afbebbab0853cd20a85f/README.md",
+    "commit": "ab4f564c56f52dea72c2afbebbab0853cd20a85f",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "polynomial commitment scheme, with a standard mode and a zero-knowledge mode."
+     },
+     {
+      "path": "README.md",
+      "text": "WHIR is an interactive oracle proof of proximity for constrained Reed"
+     },
+     {
+      "path": "README.md",
+      "text": "sets the field: `Goldilocks1`, `Goldilocks2`, `Goldilocks3`, `Field128`, `Field192`, `Field256`."
+     },
+     {
+      "path": "README.md",
+      "text": "sets the Merkle tree hash: `Sha2`, `Sha3`, `Keccak`, `Blake3`."
+     }
+    ]
+   }
+  },
+  "techStack": {
+   "value": {
+    "core": [
+     "PCS.WHIR",
+     "Field.Goldilocks"
+    ]
+   },
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/worldfnd/whir/blob/ab4f564c56f52dea72c2afbebbab0853cd20a85f/README.md",
+    "commit": "ab4f564c56f52dea72c2afbebbab0853cd20a85f",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "polynomial commitment scheme, with a standard mode and a zero-knowledge mode."
+     },
+     {
+      "path": "README.md",
+      "text": "Commit to a vector over Goldilocks"
+     }
+    ]
+   }
+  },
+  "trustedSetups": {
+   "value": [],
+   "provenance": {
+    "tag": "INFERRED",
+    "source": "https://github.com/worldfnd/whir/blob/ab4f564c56f52dea72c2afbebbab0853cd20a85f/README.md",
+    "commit": "ab4f564c56f52dea72c2afbebbab0853cd20a85f",
+    "checkedOn": "2026-12-14",
+    "reasoning": "Merkle commitments with Fiat-Shamir need no setup ceremony; the README names none."
+   }
+  },
+  "evmVerifier": {
+   "value": "Unstated in the README at the pinned commit",
+   "provenance": {
+    "tag": "INFERRED",
+    "source": "https://github.com/worldfnd/whir/blob/ab4f564c56f52dea72c2afbebbab0853cd20a85f/README.md",
+    "commit": "ab4f564c56f52dea72c2afbebbab0853cd20a85f",
+    "checkedOn": "2026-12-14",
+    "reasoning": "The README describes the prover and verifier in their host language and names no EVM verifier."
+   }
+  },
+  "ethbeatProject": {
+   "value": null,
+   "provenance": {
+    "tag": "INFERRED",
+    "source": "https://github.com/l2beat/l2beat/tree/882089cd21ff9bc915712572293af67a716cacbf/packages/config/src/projects",
+    "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+    "checkedOn": "2026-12-14",
+    "reasoning": "ETHBEAT lists deployed proving systems; this stack has no zkCatalogInfo entry of its own. Searched packages/config/src/projects for zkCatalogInfo: 26 files, none for this stack."
+   }
+  },
+  "gas": {
+   "value": [],
+   "provenance": {
+    "tag": "READ",
+    "source": "eth-verifier-costs:rows/table.json",
+    "commit": "bbcf4ae47ab5f8ac794617bbb913edb48c31648f",
+    "checkedOn": "2026-12-14",
+    "note": "No row of eth-verifier-costs at this commit measures this repository's verifier. Its sol-whir-p3 rows verify proofs of a different WHIR implementation (whir-p3), so they are not attached here."
+   }
+  }
+ }
+}

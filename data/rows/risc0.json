@@ -1,0 +1,241 @@
+{
+ "id": "risc0",
+ "name": "RISC Zero zkVM",
+ "fields": {
+  "category": {
+   "value": "zkvm",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/risc0/risc0/blob/6b4b78dca096e7689b38faebec56f19c48afdf29/README.md",
+    "commit": "6b4b78dca096e7689b38faebec56f19c48afdf29",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "emulates a small [RISC-V] computer, allowing it to run arbitrary code in any"
+     }
+    ]
+   }
+  },
+  "creator": {
+   "value": "RISC Zero",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/l2beat/l2beat/blob/882089cd21ff9bc915712572293af67a716cacbf/packages/config/src/projects/risc0/risc0.ts",
+    "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "packages/config/src/projects/risc0/risc0.ts",
+      "text": "creator: 'RISC Zero'",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     }
+    ]
+   }
+  },
+  "repository": {
+   "value": "https://github.com/risc0/risc0",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/risc0/risc0",
+    "commit": "6b4b78dca096e7689b38faebec56f19c48afdf29",
+    "checkedOn": "2026-12-14",
+    "note": "Default branch main; commit is its head on the check date, and every quote below without its own commit is read at this commit."
+   }
+  },
+  "license": {
+   "value": "Apache-2.0",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/risc0/risc0/blob/6b4b78dca096e7689b38faebec56f19c48afdf29/LICENSE",
+    "commit": "6b4b78dca096e7689b38faebec56f19c48afdf29",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "LICENSE",
+      "text": "Apache License"
+     },
+     {
+      "path": "LICENSE",
+      "text": "Version 2.0, January 2004"
+     }
+    ]
+   }
+  },
+  "latestRelease": {
+   "value": {
+    "tag": "v3.1.0",
+    "publishedAt": "2026-11-10"
+   },
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/risc0/risc0/releases/tag/v3.1.0",
+    "commit": "22c5fb90522cb4d9427d4af6c05e747d20be2b7f",
+    "checkedOn": "2026-12-14",
+    "note": "GitHub releases API, latest release; commit is the commit the tag points to."
+   }
+  },
+  "proofSystemInfo": {
+   "value": "zkVM proving RISC-V execution with a three-layer recursive proof system based on zk-STARKs over the BabyBear field and a Groth16 final proof.",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/risc0/risc0/blob/6b4b78dca096e7689b38faebec56f19c48afdf29/README.md",
+    "commit": "6b4b78dca096e7689b38faebec56f19c48afdf29",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "This code implements a [three-layer recursive proof system][zksummit10-talk],"
+     },
+     {
+      "path": "README.md",
+      "text": "based on the well-studied zk-STARK protocol and Groth16 protocol."
+     },
+     {
+      "path": "risc0/core/src/field/baby_bear.rs",
+      "text": "Support for the finite field of order `15 * 2^27 + 1`, and its degree 4"
+     }
+    ]
+   }
+  },
+  "techStack": {
+   "value": {
+    "core": [
+     "STARK.RISC0",
+     "Field.BabyBear",
+     "ISA.RISCV32"
+    ],
+    "finalWrap": [
+     "Groth16.Risc0_v3_1_0",
+     "curve.BN254"
+    ]
+   },
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/l2beat/l2beat/blob/882089cd21ff9bc915712572293af67a716cacbf/packages/config/src/projects/risc0/risc0.ts",
+    "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "packages/config/src/projects/risc0/risc0.ts",
+      "text": "ZK_CATALOG_TAGS.STARK.RISC0,",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     },
+     {
+      "path": "packages/config/src/projects/risc0/risc0.ts",
+      "text": "ZK_CATALOG_TAGS.ISA.RISCV32,",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     },
+     {
+      "path": "packages/config/src/projects/risc0/risc0.ts",
+      "text": "ZK_CATALOG_TAGS.Field.BabyBear,",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     },
+     {
+      "path": "packages/config/src/projects/risc0/risc0.ts",
+      "text": "ZK_CATALOG_TAGS.Groth16.Risc0_v3_1_0,",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     },
+     {
+      "path": "packages/config/src/projects/risc0/risc0.ts",
+      "text": "ZK_CATALOG_TAGS.curve.BN254,",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     }
+    ],
+    "note": "Tags as ETHBEAT lists them."
+   }
+  },
+  "trustedSetups": {
+   "value": [
+    {
+     "id": "Risc0Groth16_v3_1_0",
+     "name": "Risc0 v3.1.0 Groth16",
+     "shortDescription": "Circuit-specific trusted setup 2026-10-20.1 for the Risc0 v3.1.0 Groth16 final wrap circuit."
+    }
+   ],
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/l2beat/l2beat/blob/882089cd21ff9bc915712572293af67a716cacbf/packages/config/src/projects/risc0/risc0.ts",
+    "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "packages/config/src/projects/risc0/risc0.ts",
+      "text": "...TRUSTED_SETUPS.Risc0Groth16_v3_1_0,",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     },
+     {
+      "path": "packages/config/src/common/zkCatalogTrustedSetups.ts",
+      "text": "Circuit-specific trusted setup 2026-10-20.1 for the Risc0 v3.1.0 Groth16 final wrap circuit.",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     }
+    ]
+   }
+  },
+  "evmVerifier": {
+   "value": "Groth16 proofs over BN254 checked by deployed verifier contracts that ETHBEAT lists",
+   "provenance": {
+    "tag": "INFERRED",
+    "source": "https://github.com/l2beat/l2beat/blob/882089cd21ff9bc915712572293af67a716cacbf/packages/config/src/projects/risc0/risc0.ts",
+    "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+    "checkedOn": "2026-12-14",
+    "reasoning": "ETHBEAT's RISC Zero entry lists verifier hashes with known deployments.",
+    "quotes": [
+     {
+      "path": "packages/config/src/projects/risc0/risc0.ts",
+      "text": "verifierHashes",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     },
+     {
+      "path": "packages/config/src/projects/risc0/risc0.ts",
+      "text": "knownDeployments",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     }
+    ]
+   }
+  },
+  "ethbeatProject": {
+   "value": "risc0",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/l2beat/l2beat/blob/882089cd21ff9bc915712572293af67a716cacbf/packages/config/src/projects/risc0/risc0.ts",
+    "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "packages/config/src/projects/risc0/risc0.ts",
+      "text": "slug: 'risc0'",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     },
+     {
+      "path": "packages/config/src/projects/risc0/risc0.ts",
+      "text": "zkCatalogInfo",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     }
+    ]
+   }
+  },
+  "gas": {
+   "value": [],
+   "provenance": {
+    "tag": "READ",
+    "source": "eth-verifier-costs:rows/table.json",
+    "commit": "bbcf4ae47ab5f8ac794617bbb913edb48c31648f",
+    "checkedOn": "2026-12-14",
+    "note": "No row of eth-verifier-costs at this commit measures this stack."
+   }
+  }
+ }
+}

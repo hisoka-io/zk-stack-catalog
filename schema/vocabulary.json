@@ -1,0 +1,396 @@
+{
+ "note": "Tag vocabulary. Keys are <type>.<id>. Entries with ethbeat=true copy the type, id and name of a tag in the ETHBEAT ZK Catalog (l2beat/l2beat packages/config/src/common/zkCatalogTags.ts at commit 882089cd21ff9bc915712572293af67a716cacbf, MIT); the others are added here with the same type names.",
+ "source": "https://github.com/l2beat/l2beat/blob/882089cd21ff9bc915712572293af67a716cacbf/packages/config/src/common/zkCatalogTags.ts",
+ "tags": {
+  "Arithmetization.ACIR": {
+   "ethbeat": false,
+   "name": "ACIR",
+   "type": "Arithmetization"
+  },
+  "Arithmetization.AIR": {
+   "ethbeat": true,
+   "name": "AIR",
+   "type": "Arithmetization"
+  },
+  "Arithmetization.Plonkish": {
+   "ethbeat": true,
+   "name": "Plonkish",
+   "type": "Arithmetization"
+  },
+  "Arithmetization.R1CS": {
+   "ethbeat": true,
+   "name": "R1CS",
+   "type": "Arithmetization"
+  },
+  "Arithmetization.eAIR": {
+   "ethbeat": true,
+   "name": "eAIR",
+   "type": "Arithmetization"
+  },
+  "Fflonk.FFLONK": {
+   "ethbeat": false,
+   "name": "FFLONK",
+   "type": "Fflonk"
+  },
+  "Fflonk.Snarkjs": {
+   "ethbeat": true,
+   "name": "Snarkjs",
+   "type": "Fflonk"
+  },
+  "Fflonk.Zksync": {
+   "ethbeat": true,
+   "name": "Zksync",
+   "type": "Fflonk"
+  },
+  "Field.BN254Fr": {
+   "ethbeat": false,
+   "name": "BN254 scalar field",
+   "type": "Field"
+  },
+  "Field.BabyBear": {
+   "ethbeat": true,
+   "name": "Baby Bear",
+   "type": "Field"
+  },
+  "Field.Binary192": {
+   "ethbeat": false,
+   "name": "192-bit binary tower field",
+   "type": "Field"
+  },
+  "Field.Binary64": {
+   "ethbeat": false,
+   "name": "Binary field (64-bit words)",
+   "type": "Field"
+  },
+  "Field.Goldilocks": {
+   "ethbeat": true,
+   "name": "Goldilocks",
+   "type": "Field"
+  },
+  "Field.KoalaBear": {
+   "ethbeat": true,
+   "name": "Koala Bear",
+   "type": "Field"
+  },
+  "Field.Mersenne31": {
+   "ethbeat": true,
+   "name": "Mersenne31",
+   "type": "Field"
+  },
+  "Field.felt252": {
+   "ethbeat": true,
+   "name": "felt252",
+   "type": "Field"
+  },
+  "Groth16.Arkworks": {
+   "ethbeat": true,
+   "name": "Arkworks",
+   "type": "Groth16"
+  },
+  "Groth16.EthSnarks": {
+   "ethbeat": true,
+   "name": "EthSnarks",
+   "type": "Groth16"
+  },
+  "Groth16.Gnark": {
+   "ethbeat": true,
+   "name": "Gnark",
+   "type": "Groth16"
+  },
+  "Groth16.Groth16": {
+   "ethbeat": false,
+   "name": "Groth16",
+   "type": "Groth16"
+  },
+  "Groth16.Risc0_v3_1_0": {
+   "ethbeat": true,
+   "name": "Risc0 v3.1.0",
+   "type": "Groth16"
+  },
+  "Groth16.SP1_v6_0_0": {
+   "ethbeat": true,
+   "name": "SP1 v6.0.0",
+   "type": "Groth16"
+  },
+  "Groth16.SP1_v6_1_0": {
+   "ethbeat": true,
+   "name": "SP1 v6.1.0",
+   "type": "Groth16"
+  },
+  "Groth16.Snarkjs": {
+   "ethbeat": true,
+   "name": "Snarkjs",
+   "type": "Groth16"
+  },
+  "Groth16.websnark": {
+   "ethbeat": true,
+   "name": "websnark",
+   "type": "Groth16"
+  },
+  "ISA.AVM": {
+   "ethbeat": true,
+   "name": "AVM",
+   "type": "ISA"
+  },
+  "ISA.CASM": {
+   "ethbeat": true,
+   "name": "Cairo ASM",
+   "type": "ISA"
+  },
+  "ISA.EVM": {
+   "ethbeat": true,
+   "name": "EVM",
+   "type": "ISA"
+  },
+  "ISA.EraVM": {
+   "ethbeat": true,
+   "name": "EraVM",
+   "type": "ISA"
+  },
+  "ISA.MIPS32": {
+   "ethbeat": false,
+   "name": "MIPS32r2",
+   "type": "ISA"
+  },
+  "ISA.OpenVM": {
+   "ethbeat": true,
+   "name": "OpenVM",
+   "type": "ISA"
+  },
+  "ISA.RISCV32": {
+   "ethbeat": true,
+   "name": "RISC-V 32bit",
+   "type": "ISA"
+  },
+  "ISA.RISCV64": {
+   "ethbeat": true,
+   "name": "RISC-V 64bit",
+   "type": "ISA"
+  },
+  "ISA.Sierra": {
+   "ethbeat": false,
+   "name": "Sierra",
+   "type": "ISA"
+  },
+  "ISA.ZkASM": {
+   "ethbeat": true,
+   "name": "zkASM",
+   "type": "ISA"
+  },
+  "Other.Binius64": {
+   "ethbeat": false,
+   "name": "Binius64",
+   "type": "Other"
+  },
+  "STARK.CircleSTARK": {
+   "ethbeat": false,
+   "name": "Circle STARK",
+   "type": "STARK"
+  },
+  "Other.CustomCircuits": {
+   "ethbeat": true,
+   "name": "App-specific circuits",
+   "type": "Other"
+  },
+  "Other.DSL": {
+   "ethbeat": false,
+   "name": "Circuit language",
+   "type": "Other"
+  },
+  "Other.LookupSNARK": {
+   "ethbeat": false,
+   "name": "Lookup-based SNARK (Jolt)",
+   "type": "Other"
+  },
+  "Other.Spartan": {
+   "ethbeat": false,
+   "name": "Spartan",
+   "type": "Other"
+  },
+  "PCS.FRI": {
+   "ethbeat": false,
+   "name": "FRI",
+   "type": "PCS"
+  },
+  "PCS.IPA": {
+   "ethbeat": true,
+   "name": "IPA",
+   "type": "PCS"
+  },
+  "PCS.KZG": {
+   "ethbeat": true,
+   "name": "KZG",
+   "type": "PCS"
+  },
+  "PCS.WHIR": {
+   "ethbeat": false,
+   "name": "WHIR",
+   "type": "PCS"
+  },
+  "Plonk.AztecV1": {
+   "ethbeat": true,
+   "name": "AztecV1",
+   "type": "Plonk"
+  },
+  "Plonk.Bellman": {
+   "ethbeat": true,
+   "name": "Bellman",
+   "type": "Plonk"
+  },
+  "Plonk.CHONK": {
+   "ethbeat": true,
+   "name": "CHONK",
+   "type": "Plonk"
+  },
+  "Plonk.Gnark": {
+   "ethbeat": true,
+   "name": "Gnark",
+   "type": "Plonk"
+  },
+  "Plonk.Halo2": {
+   "ethbeat": true,
+   "name": "Halo2",
+   "type": "Plonk"
+  },
+  "Plonk.Jellyfish": {
+   "ethbeat": true,
+   "name": "Jellyfish",
+   "type": "Plonk"
+  },
+  "Plonk.Lighter_BLS12_381": {
+   "ethbeat": true,
+   "name": "Lighter BLS12-381",
+   "type": "Plonk"
+  },
+  "Plonk.Lighter_BN254": {
+   "ethbeat": true,
+   "name": "Lighter BN254",
+   "type": "Plonk"
+  },
+  "Plonk.PLONK": {
+   "ethbeat": false,
+   "name": "PLONK",
+   "type": "Plonk"
+  },
+  "Plonk.Plonky2": {
+   "ethbeat": true,
+   "name": "Plonky2",
+   "type": "Plonk"
+  },
+  "Plonk.UltraHonk": {
+   "ethbeat": true,
+   "name": "UltraHonk",
+   "type": "Plonk"
+  },
+  "Plonk.Zksync": {
+   "ethbeat": true,
+   "name": "Zksync",
+   "type": "Plonk"
+  },
+  "Plonk.linea": {
+   "ethbeat": true,
+   "name": "Linea",
+   "type": "Plonk"
+  },
+  "STARK.Airbender": {
+   "ethbeat": true,
+   "name": "Airbender",
+   "type": "STARK"
+  },
+  "STARK.Boojum": {
+   "ethbeat": true,
+   "name": "Boojum",
+   "type": "STARK"
+  },
+  "STARK.OpenVM": {
+   "ethbeat": false,
+   "name": "OpenVM SWIRL",
+   "type": "STARK"
+  },
+  "STARK.PIL-STARK": {
+   "ethbeat": true,
+   "name": "PIL-STARK",
+   "type": "STARK"
+  },
+  "STARK.Plonky3": {
+   "ethbeat": true,
+   "name": "Plonky3",
+   "type": "STARK"
+  },
+  "STARK.RISC0": {
+   "ethbeat": true,
+   "name": "Risc0",
+   "type": "STARK"
+  },
+  "STARK.STARK": {
+   "ethbeat": false,
+   "name": "STARK",
+   "type": "STARK"
+  },
+  "STARK.Stone": {
+   "ethbeat": true,
+   "name": "Stone",
+   "type": "STARK"
+  },
+  "STARK.Stwo": {
+   "ethbeat": true,
+   "name": "Stwo",
+   "type": "STARK"
+  },
+  "STARK.Ziren": {
+   "ethbeat": false,
+   "name": "Ziren",
+   "type": "STARK"
+  },
+  "STARK.ZisK": {
+   "ethbeat": false,
+   "name": "ZisK",
+   "type": "STARK"
+  },
+  "STARK.ZkvmProver": {
+   "ethbeat": true,
+   "name": "zkvm-prover",
+   "type": "STARK"
+  },
+  "STARK.leanVM": {
+   "ethbeat": false,
+   "name": "leanVM",
+   "type": "STARK"
+  },
+  "curve.BLS12-377": {
+   "ethbeat": true,
+   "name": "BLS12-377",
+   "type": "curve"
+  },
+  "curve.BLS12-381": {
+   "ethbeat": true,
+   "name": "BLS12-381",
+   "type": "curve"
+  },
+  "curve.BN254": {
+   "ethbeat": true,
+   "name": "BN254",
+   "type": "curve"
+  },
+  "curve.BW6-761": {
+   "ethbeat": true,
+   "name": "BW6-761",
+   "type": "curve"
+  },
+  "curve.Grumpkin": {
+   "ethbeat": true,
+   "name": "Grumpkin",
+   "type": "curve"
+  },
+  "curve.Pallas": {
+   "ethbeat": true,
+   "name": "Pallas",
+   "type": "curve"
+  },
+  "curve.Vesta": {
+   "ethbeat": true,
+   "name": "Vesta",
+   "type": "curve"
+  }
+ }
+}

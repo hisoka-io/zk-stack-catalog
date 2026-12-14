@@ -1,0 +1,191 @@
+{
+ "id": "plonky3",
+ "name": "Plonky3",
+ "fields": {
+  "category": {
+   "value": "library",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/Plonky3/Plonky3/blob/0d803737b681774186cd283b1fd2d8e493655c82/README.md",
+    "commit": "0d803737b681774186cd283b1fd2d8e493655c82",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "Plonky3 is a toolkit which provides a set of primitives, such as polynomial commitment schemes, for implementing polynomial IOPs (PIOPs)."
+     }
+    ]
+   }
+  },
+  "creator": {
+   "value": "The Plonky3 Authors",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/Plonky3/Plonky3/blob/0d803737b681774186cd283b1fd2d8e493655c82/LICENSE-MIT",
+    "commit": "0d803737b681774186cd283b1fd2d8e493655c82",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "LICENSE-MIT",
+      "text": "Copyright (c) 2022 The Plonky3 Authors"
+     }
+    ]
+   }
+  },
+  "repository": {
+   "value": "https://github.com/Plonky3/Plonky3",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/Plonky3/Plonky3",
+    "commit": "0d803737b681774186cd283b1fd2d8e493655c82",
+    "checkedOn": "2026-12-14",
+    "note": "Default branch main; commit is its head on the check date, and every quote below without its own commit is read at this commit."
+   }
+  },
+  "license": {
+   "value": "MIT OR Apache-2.0",
+   "provenance": {
+    "tag": "INFERRED",
+    "source": "https://github.com/Plonky3/Plonky3/blob/0d803737b681774186cd283b1fd2d8e493655c82/LICENSE-MIT",
+    "commit": "0d803737b681774186cd283b1fd2d8e493655c82",
+    "checkedOn": "2026-12-14",
+    "reasoning": "The repository root holds both LICENSE-MIT and LICENSE-APACHE; the usual reading of that layout is a choice of either licence.",
+    "quotes": [
+     {
+      "path": "LICENSE-MIT",
+      "text": "The MIT License (MIT)"
+     },
+     {
+      "path": "LICENSE-APACHE",
+      "text": "Apache License"
+     }
+    ]
+   }
+  },
+  "latestRelease": {
+   "value": {
+    "tag": "p3-word-backend-v0.9.0-rc.2",
+    "publishedAt": "2026-10-16"
+   },
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/Plonky3/Plonky3/releases/tag/p3-word-backend-v0.9.0-rc.2",
+    "commit": "fe5e46d755b8a7d9069778361e21b33e5978b377",
+    "checkedOn": "2026-12-14",
+    "note": "GitHub releases API, latest release; commit is the commit the tag points to."
+   }
+  },
+  "proofSystemInfo": {
+   "value": "Toolkit of primitives for polynomial IOPs, mainly used to build STARK-based zkVMs: FRI- and WHIR-based commitments over Mersenne31, BabyBear, KoalaBear, Goldilocks and binary tower fields.",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/Plonky3/Plonky3/blob/0d803737b681774186cd283b1fd2d8e493655c82/README.md",
+    "commit": "0d803737b681774186cd283b1fd2d8e493655c82",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "Plonky3 is a toolkit which provides a set of primitives, such as polynomial commitment schemes, for implementing polynomial IOPs (PIOPs)."
+     },
+     {
+      "path": "README.md",
+      "text": "It is mainly used to power STARK-based zkVMs"
+     },
+     {
+      "path": "README.md",
+      "text": "FRI-based PCS"
+     },
+     {
+      "path": "README.md",
+      "text": "WHIR-based PCS"
+     },
+     {
+      "path": "README.md",
+      "text": "Multilinear PCS over binary tower fields"
+     }
+    ]
+   }
+  },
+  "techStack": {
+   "value": {
+    "core": [
+     "STARK.Plonky3",
+     "PCS.FRI",
+     "PCS.WHIR",
+     "Field.Mersenne31",
+     "Field.BabyBear",
+     "Field.KoalaBear",
+     "Field.Goldilocks"
+    ]
+   },
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/Plonky3/Plonky3/blob/0d803737b681774186cd283b1fd2d8e493655c82/README.md",
+    "commit": "0d803737b681774186cd283b1fd2d8e493655c82",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "Mersenne31"
+     },
+     {
+      "path": "README.md",
+      "text": "General 31 bit fields (BabyBear and KoalaBear)"
+     },
+     {
+      "path": "README.md",
+      "text": "Goldilocks"
+     },
+     {
+      "path": "README.md",
+      "text": "FRI-based PCS"
+     },
+     {
+      "path": "README.md",
+      "text": "WHIR-based PCS"
+     }
+    ]
+   }
+  },
+  "trustedSetups": {
+   "value": [],
+   "provenance": {
+    "tag": "INFERRED",
+    "source": "https://github.com/Plonky3/Plonky3/blob/0d803737b681774186cd283b1fd2d8e493655c82/README.md",
+    "commit": "0d803737b681774186cd283b1fd2d8e493655c82",
+    "checkedOn": "2026-12-14",
+    "reasoning": "Hash-based commitments (FRI, WHIR) need no setup ceremony; the README names none."
+   }
+  },
+  "evmVerifier": {
+   "value": "Unstated in the README at the pinned commit; zkVMs built on it wrap proofs for the EVM (see the SP1 and Ziren rows)",
+   "provenance": {
+    "tag": "INFERRED",
+    "source": "https://github.com/Plonky3/Plonky3/blob/0d803737b681774186cd283b1fd2d8e493655c82/README.md",
+    "commit": "0d803737b681774186cd283b1fd2d8e493655c82",
+    "checkedOn": "2026-12-14",
+    "reasoning": "The README describes the prover and verifier in their host language and names no EVM verifier."
+   }
+  },
+  "ethbeatProject": {
+   "value": null,
+   "provenance": {
+    "tag": "INFERRED",
+    "source": "https://github.com/l2beat/l2beat/tree/882089cd21ff9bc915712572293af67a716cacbf/packages/config/src/projects",
+    "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+    "checkedOn": "2026-12-14",
+    "reasoning": "ETHBEAT lists Plonky3 as a tag of the zkVMs built on it rather than as a project. Searched packages/config/src/projects for zkCatalogInfo: 26 files, none for this stack."
+   }
+  },
+  "gas": {
+   "value": [],
+   "provenance": {
+    "tag": "READ",
+    "source": "eth-verifier-costs:rows/table.json",
+    "commit": "bbcf4ae47ab5f8ac794617bbb913edb48c31648f",
+    "checkedOn": "2026-12-14",
+    "note": "No row of eth-verifier-costs at this commit measures this stack."
+   }
+  }
+ }
+}

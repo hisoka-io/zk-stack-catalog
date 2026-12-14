@@ -1,0 +1,173 @@
+{
+ "id": "halo2",
+ "name": "halo2 (zcash)",
+ "fields": {
+  "category": {
+   "value": "library",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/zcash/halo2/blob/46c051557b36e58053d1b7f28d533dfb1eec3262/README.md",
+    "commit": "46c051557b36e58053d1b7f28d533dfb1eec3262",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "crates, which should be used directly."
+     }
+    ]
+   }
+  },
+  "creator": {
+   "value": "Electric Coin Company",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/zcash/halo2/blob/46c051557b36e58053d1b7f28d533dfb1eec3262/LICENSE-MIT",
+    "commit": "46c051557b36e58053d1b7f28d533dfb1eec3262",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "LICENSE-MIT",
+      "text": "Copyright (c) 2020-2022 The Electric Coin Company"
+     }
+    ]
+   }
+  },
+  "repository": {
+   "value": "https://github.com/zcash/halo2",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/zcash/halo2",
+    "commit": "46c051557b36e58053d1b7f28d533dfb1eec3262",
+    "checkedOn": "2026-12-14",
+    "note": "Default branch main; commit is its head on the check date, and every quote below without its own commit is read at this commit."
+   }
+  },
+  "license": {
+   "value": "MIT OR Apache-2.0",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/zcash/halo2/blob/46c051557b36e58053d1b7f28d533dfb1eec3262/README.md",
+    "commit": "46c051557b36e58053d1b7f28d533dfb1eec3262",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "Licensed under either of"
+     },
+     {
+      "path": "README.md",
+      "text": "Apache License, Version 2.0, ([LICENSE-APACHE](LICENSE-APACHE) or"
+     },
+     {
+      "path": "README.md",
+      "text": "MIT license ([LICENSE-MIT](LICENSE-MIT)"
+     }
+    ]
+   }
+  },
+  "latestRelease": {
+   "value": null,
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/zcash/halo2/releases",
+    "commit": "46c051557b36e58053d1b7f28d533dfb1eec3262",
+    "checkedOn": "2026-12-14",
+    "note": "The releases page lists no release, and the GitHub releases API answers 404 for repos/zcash/halo2/releases/latest. Commit is the default branch head on the check date."
+   }
+  },
+  "proofSystemInfo": {
+   "value": "Rust crates halo2_proofs and halo2_gadgets: a PLONK-style proving system with inner-product argument (IPA) commitments over the Pasta curves.",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/zcash/halo2/blob/46c051557b36e58053d1b7f28d533dfb1eec3262/halo2_proofs/README.md",
+    "commit": "46c051557b36e58053d1b7f28d533dfb1eec3262",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "halo2_proofs/README.md",
+      "text": "enables parallel Pasta curve multi-scalar multiplication."
+     },
+     {
+      "path": "halo2_proofs/README.md",
+      "text": "IPA generator coefficients directly into their owned MSM allocation"
+     },
+     {
+      "path": "halo2_proofs/README.md",
+      "text": "cargo bench -p halo2_proofs --bench plonk_verifier"
+     },
+     {
+      "path": "halo2_proofs/Cargo.toml",
+      "text": "PLONK-based zero-knowledge proving system"
+     }
+    ]
+   }
+  },
+  "techStack": {
+   "value": {
+    "core": [
+     "Plonk.Halo2",
+     "PCS.IPA",
+     "curve.Pallas",
+     "curve.Vesta"
+    ]
+   },
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/zcash/halo2/blob/46c051557b36e58053d1b7f28d533dfb1eec3262/halo2_proofs/README.md",
+    "commit": "46c051557b36e58053d1b7f28d533dfb1eec3262",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "halo2_proofs/README.md",
+      "text": "enables parallel Pasta curve multi-scalar multiplication."
+     },
+     {
+      "path": "halo2_proofs/README.md",
+      "text": "IPA generator coefficients directly into their owned MSM allocation"
+     }
+    ],
+    "note": "Pallas and Vesta are the two Pasta curves."
+   }
+  },
+  "trustedSetups": {
+   "value": [],
+   "provenance": {
+    "tag": "INFERRED",
+    "source": "https://github.com/zcash/halo2/blob/46c051557b36e58053d1b7f28d533dfb1eec3262/halo2_proofs/README.md",
+    "commit": "46c051557b36e58053d1b7f28d533dfb1eec3262",
+    "checkedOn": "2026-12-14",
+    "reasoning": "The IPA commitment needs no trusted setup; the README names none."
+   }
+  },
+  "evmVerifier": {
+   "value": "Unstated in the README at the pinned commit",
+   "provenance": {
+    "tag": "INFERRED",
+    "source": "https://github.com/zcash/halo2/blob/46c051557b36e58053d1b7f28d533dfb1eec3262/README.md",
+    "commit": "46c051557b36e58053d1b7f28d533dfb1eec3262",
+    "checkedOn": "2026-12-14",
+    "reasoning": "The README describes the prover and verifier in their host language and names no EVM verifier."
+   }
+  },
+  "ethbeatProject": {
+   "value": null,
+   "provenance": {
+    "tag": "INFERRED",
+    "source": "https://github.com/l2beat/l2beat/tree/882089cd21ff9bc915712572293af67a716cacbf/packages/config/src/projects",
+    "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+    "checkedOn": "2026-12-14",
+    "reasoning": "ETHBEAT lists Halo2 as a tag of final wraps rather than as a project. Searched packages/config/src/projects for zkCatalogInfo: 26 files, none for this stack."
+   }
+  },
+  "gas": {
+   "value": [],
+   "provenance": {
+    "tag": "READ",
+    "source": "eth-verifier-costs:rows/table.json",
+    "commit": "bbcf4ae47ab5f8ac794617bbb913edb48c31648f",
+    "checkedOn": "2026-12-14",
+    "note": "No row of eth-verifier-costs at this commit measures this stack."
+   }
+  }
+ }
+}

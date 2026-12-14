@@ -1,0 +1,187 @@
+{
+ "id": "gnark",
+ "name": "gnark",
+ "fields": {
+  "category": {
+   "value": "library",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/Consensys-Incorporated/gnark/blob/6ed008a4d979a49cb030de8a16e3e484553fb36f/README.md",
+    "commit": "6ed008a4d979a49cb030de8a16e3e484553fb36f",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "## Supported Proving Systems and Curves"
+     }
+    ]
+   }
+  },
+  "creator": {
+   "value": "Consensys",
+   "provenance": {
+    "tag": "INFERRED",
+    "source": "https://github.com/Consensys-Incorporated/gnark/blob/6ed008a4d979a49cb030de8a16e3e484553fb36f/README.md",
+    "commit": "6ed008a4d979a49cb030de8a16e3e484553fb36f",
+    "checkedOn": "2026-12-14",
+    "reasoning": "The repository is owned by Consensys-Incorporated and the README links Consensys documentation and audits.",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "https://docs.gnark.consensys.net/"
+     }
+    ]
+   }
+  },
+  "repository": {
+   "value": "https://github.com/Consensys-Incorporated/gnark",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/Consensys-Incorporated/gnark",
+    "commit": "6ed008a4d979a49cb030de8a16e3e484553fb36f",
+    "checkedOn": "2026-12-14",
+    "note": "Default branch master; commit is its head on the check date, and every quote below without its own commit is read at this commit."
+   }
+  },
+  "license": {
+   "value": "Apache-2.0",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/Consensys-Incorporated/gnark/blob/6ed008a4d979a49cb030de8a16e3e484553fb36f/LICENSE",
+    "commit": "6ed008a4d979a49cb030de8a16e3e484553fb36f",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "LICENSE",
+      "text": "Apache License"
+     },
+     {
+      "path": "LICENSE",
+      "text": "Version 2.0, January 2004"
+     }
+    ]
+   }
+  },
+  "latestRelease": {
+   "value": {
+    "tag": "v0.16.5",
+    "publishedAt": "2026-11-09"
+   },
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/Consensys-Incorporated/gnark/releases/tag/v0.16.5",
+    "commit": "6c651a19662077489e8ac7a4b356d05a45a2ca46",
+    "checkedOn": "2026-12-14",
+    "note": "GitHub releases API, latest release; commit is the commit the tag points to."
+   }
+  },
+  "proofSystemInfo": {
+   "value": "Go library for Groth16 and PLONK circuits over BN254, BLS12-381, BLS12-377 and BW6-761; Solidity verifier export depends on the curve, with BN254 the primary target.",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/Consensys-Incorporated/gnark/blob/6ed008a4d979a49cb030de8a16e3e484553fb36f/README.md",
+    "commit": "6ed008a4d979a49cb030de8a16e3e484553fb36f",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "- Groth16 - PLONK"
+     },
+     {
+      "path": "README.md",
+      "text": "- BN254 - BLS12-381 - BLS12-377 - BW6-761"
+     },
+     {
+      "path": "README.md",
+      "text": "Solidity verifier export support is curve-dependent (BN254 is the primary target)."
+     }
+    ]
+   }
+  },
+  "techStack": {
+   "value": {
+    "core": [
+     "Groth16.Gnark",
+     "Plonk.Gnark",
+     "curve.BN254",
+     "curve.BLS12-381",
+     "curve.BLS12-377",
+     "curve.BW6-761"
+    ]
+   },
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/Consensys-Incorporated/gnark/blob/6ed008a4d979a49cb030de8a16e3e484553fb36f/README.md",
+    "commit": "6ed008a4d979a49cb030de8a16e3e484553fb36f",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "- Groth16 - PLONK"
+     },
+     {
+      "path": "README.md",
+      "text": "- BN254 - BLS12-381 - BLS12-377 - BW6-761"
+     }
+    ]
+   }
+  },
+  "trustedSetups": {
+   "value": [
+    {
+     "id": "CircuitSpecificGroth16",
+     "name": "Circuit-specific setup (Groth16)",
+     "shortDescription": "groth16.Setup runs once per compiled circuit."
+    }
+   ],
+   "provenance": {
+    "tag": "INFERRED",
+    "source": "https://github.com/Consensys-Incorporated/gnark/blob/6ed008a4d979a49cb030de8a16e3e484553fb36f/README.md",
+    "commit": "6ed008a4d979a49cb030de8a16e3e484553fb36f",
+    "checkedOn": "2026-12-14",
+    "reasoning": "The README's example calls groth16.Setup on a compiled constraint system.",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "pk, vk, _ := groth16.Setup(ccs)"
+     }
+    ]
+   }
+  },
+  "evmVerifier": {
+   "value": "Solidity verifier export, curve-dependent, with BN254 the primary target",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/Consensys-Incorporated/gnark/blob/6ed008a4d979a49cb030de8a16e3e484553fb36f/README.md",
+    "commit": "6ed008a4d979a49cb030de8a16e3e484553fb36f",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "Solidity verifier export support is curve-dependent (BN254 is the primary target)."
+     }
+    ]
+   }
+  },
+  "ethbeatProject": {
+   "value": null,
+   "provenance": {
+    "tag": "INFERRED",
+    "source": "https://github.com/l2beat/l2beat/tree/882089cd21ff9bc915712572293af67a716cacbf/packages/config/src/projects",
+    "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+    "checkedOn": "2026-12-14",
+    "reasoning": "ETHBEAT lists gnark as a tag of final wraps rather than as a project. Searched packages/config/src/projects for zkCatalogInfo: 26 files, none for this stack."
+   }
+  },
+  "gas": {
+   "value": [],
+   "provenance": {
+    "tag": "READ",
+    "source": "eth-verifier-costs:rows/table.json",
+    "commit": "bbcf4ae47ab5f8ac794617bbb913edb48c31648f",
+    "checkedOn": "2026-12-14",
+    "note": "No row of eth-verifier-costs at this commit measures this stack."
+   }
+  }
+ }
+}

@@ -1,0 +1,220 @@
+{
+ "commit": "bbcf4ae47ab5f8ac794617bbb913edb48c31648f",
+ "dataset": "eth-verifier-costs",
+ "gitBlob": "76429575b91e92744a64ba7100c4bbf09e132f65",
+ "path": "rows/table.json",
+ "rows": {
+  "groth16-bls12-381-deposit": {
+   "calldataBytes": 1028,
+   "glamsterdam": 302156,
+   "osaka": 308156,
+   "ownWork": {
+    "commit": "acee1e77ba37ffa7e26e27d06a882894ace4e2a6",
+    "repository": "https://github.com/hisoka-io/noir-groth16-bls12-381",
+    "status": "public repository; the measured verifier sources and proofs come from an earlier build of its generator (eth-verifier-costs https://github.com/hisoka-io/eth-verifier-costs/blob/bbcf4ae47ab5f8ac794617bbb913edb48c31648f/RESULTS.md section 3); the lab at the cited commit reports 320,097 (withdraw) and 274,392 (deposit) execution for the rebuilt port (README.md lines 36 and 37)"
+   },
+   "project": "Howl deposit statement ported to Groth16 (noir-groth16-bls12-381 lab)",
+   "scope": "verify() of one deposit proof, called directly (verifier only, 274,500 execution)",
+   "system": "Groth16 over BLS12-381 via EIP-2537 (seeded setup: measurement only)",
+   "tag": "MEASURED"
+  },
+  "groth16-bls12-381-withdraw": {
+   "calldataBytes": 1220,
+   "glamsterdam": 349481,
+   "osaka": 355481,
+   "ownWork": {
+    "commit": "acee1e77ba37ffa7e26e27d06a882894ace4e2a6",
+    "repository": "https://github.com/hisoka-io/noir-groth16-bls12-381",
+    "status": "public repository; the measured verifier sources and proofs come from an earlier build of its generator (eth-verifier-costs https://github.com/hisoka-io/eth-verifier-costs/blob/bbcf4ae47ab5f8ac794617bbb913edb48c31648f/RESULTS.md section 3); the lab at the cited commit reports 320,097 (withdraw) and 274,392 (deposit) execution for the rebuilt port (README.md lines 36 and 37)"
+   },
+   "project": "Howl withdraw statement ported to Groth16 (noir-groth16-bls12-381 lab)",
+   "scope": "verify() of one withdraw proof, called directly (verifier only, 320,205 execution)",
+   "system": "Groth16 over BLS12-381 via EIP-2537 (seeded setup: measurement only)",
+   "tag": "MEASURED"
+  },
+  "howl-ultrahonk-transfer": {
+   "calldataBytes": 9092,
+   "glamsterdam": 1067655,
+   "osaka": 962035,
+   "ownWork": {
+    "commit": "b17ae056530b723506a46d52517793712488f491",
+    "repository": "https://github.com/hisoka-io/darkpool",
+    "status": "public repository"
+   },
+   "project": "Howl (hisoka-io/darkpool)",
+   "scope": "one transfer transaction on a warm pool, whole transaction including pool logic",
+   "system": "UltraHonk ZK over BN254 (bb 5.3.0, optimized verifier)",
+   "tag": "MEASURED"
+  },
+  "howl-ultrahonk-transfer-verify": {
+   "calldataBytes": 8964,
+   "glamsterdam": 825199,
+   "osaka": 831199,
+   "ownWork": {
+    "commit": "b17ae056530b723506a46d52517793712488f491",
+    "repository": "https://github.com/hisoka-io/darkpool",
+    "status": "public repository"
+   },
+   "project": "Howl (hisoka-io/darkpool)",
+   "scope": "verify() of one transfer proof, called directly (verifier only, 674,719 execution)",
+   "system": "UltraHonk ZK over BN254 (bb 5.3.0, optimized verifier)",
+   "tag": "MEASURED"
+  },
+  "howl-ultrahonk-withdraw": {
+   "calldataBytes": 8868,
+   "glamsterdam": 1205031,
+   "osaka": 1003007,
+   "ownWork": {
+    "commit": "b17ae056530b723506a46d52517793712488f491",
+    "repository": "https://github.com/hisoka-io/darkpool",
+    "status": "public repository"
+   },
+   "project": "Howl (hisoka-io/darkpool)",
+   "scope": "one withdraw transaction on a warm pool, whole transaction including pool logic",
+   "system": "UltraHonk ZK over BN254 (bb 5.3.0, optimized verifier)",
+   "tag": "MEASURED"
+  },
+  "howl-ultrahonk-withdraw-verify": {
+   "calldataBytes": 8708,
+   "glamsterdam": 818799,
+   "osaka": 824799,
+   "ownWork": {
+    "commit": "b17ae056530b723506a46d52517793712488f491",
+    "repository": "https://github.com/hisoka-io/darkpool",
+    "status": "public repository"
+   },
+   "project": "Howl (hisoka-io/darkpool)",
+   "scope": "verify() of one withdraw proof, called directly (verifier only, 673,039 execution)",
+   "system": "UltraHonk ZK over BN254 (bb 5.3.0, optimized verifier)",
+   "tag": "MEASURED"
+  },
+  "howl-whir-staged-transfer": {
+   "calldataBytes": 115460,
+   "glamsterdam": 39743760,
+   "osaka": 39419946,
+   "ownWork": {
+    "commit": "56b2fcdfb6f1f0a05593c0345a73f25797cb8db2",
+    "repository": "howl-whir-evm",
+    "status": "companion lab whose publication is the next milestone; cited at its development commit until then. The measured flows are the ones its scripts/simulate.sh saved at this commit (eth-verifier-costs https://github.com/hisoka-io/eth-verifier-costs/blob/bbcf4ae47ab5f8ac794617bbb913edb48c31648f/RESULTS.md section 3)"
+   },
+   "project": "Howl transfer statement as Spartan + WHIR (howl-whir-evm lab)",
+   "scope": "verify of one transfer proof: the proof transaction, 2 stage transactions and a final verify() call that reads the record (verifier only; one-time creates and the matrix data contracts excluded)",
+   "system": "Spartan + WHIR over the BN254 scalar field (ProveKit, Keccak transcript), staged verify-and-record, no recursion",
+   "tag": "MEASURED",
+   "transactions": 4
+  },
+  "howl-whir-staged-withdraw": {
+   "calldataBytes": 115172,
+   "glamsterdam": 50474025,
+   "osaka": 50144895,
+   "ownWork": {
+    "commit": "56b2fcdfb6f1f0a05593c0345a73f25797cb8db2",
+    "repository": "howl-whir-evm",
+    "status": "companion lab whose publication is the next milestone; cited at its development commit until then. The measured flows are the ones its scripts/simulate.sh saved at this commit (eth-verifier-costs https://github.com/hisoka-io/eth-verifier-costs/blob/bbcf4ae47ab5f8ac794617bbb913edb48c31648f/RESULTS.md section 3)"
+   },
+   "project": "Howl withdraw statement as Spartan + WHIR (howl-whir-evm lab)",
+   "scope": "verify of one withdraw proof: the proof transaction, 3 stage transactions and a final verify() call that reads the record (verifier only; one-time creates and the matrix data contracts excluded)",
+   "system": "Spartan + WHIR over the BN254 scalar field (ProveKit, Keccak transcript), staged verify-and-record, no recursion",
+   "tag": "MEASURED",
+   "transactions": 5
+  },
+  "privacy-pools-withdraw": {
+   "calldataBytes": "772 to 2,692",
+   "glamsterdam": "605,379 to 710,386",
+   "glamsterdamTag": "DERIVED (execution held)",
+   "osaka": "611,379 to 716,386",
+   "project": "Privacy Pools (0xbow, ETH pool)",
+   "scope": "one withdrawal transaction, whole transaction including pool logic and relay; the 5 latest withdrawals in blocks 26,612,024 to 26,621,023",
+   "system": "Groth16 over BN254 (circom, snarkjs-style verifier)",
+   "tag": "MEASURED",
+   "transactions": 5
+  },
+  "railgun-unshield": {
+   "calldataBytes": 1476,
+   "glamsterdam": 1126300,
+   "glamsterdamTag": "DERIVED (execution held)",
+   "osaka": 1132300,
+   "project": "RAILGUN",
+   "scope": "one unshield transaction, whole transaction including pool logic",
+   "system": "Groth16 over BN254 (snarkjs-style verifier)",
+   "tag": "MEASURED",
+   "transactions": 1
+  },
+  "sol-whir-p3-koalabear-quintic": {
+   "calldataBytes": 54660,
+   "glamsterdam": 3513240,
+   "glamsterdamTag": "DERIVED (execution held)",
+   "osaka": 2972399,
+   "project": "ethereum/sol-whir-p3",
+   "scope": "one native verification, dense proof seed-1 (anvil receipt, Prague target)",
+   "system": "WHIR over KoalaBear quintic extension",
+   "tag": "READ",
+   "upstreamSource": "https://github.com/ethereum/sol-whir-p3 README 'Latest measurements' at b82359ec (read 2026-12-13; no licence file, cited only)"
+  },
+  "sol-whir-p3-leanvm-terminal": {
+   "calldataBytes": 99044,
+   "glamsterdam": 10660368,
+   "glamsterdamTag": "DERIVED (execution held)",
+   "osaka": 10666368,
+   "project": "ethereum/sol-whir-p3",
+   "scope": "one native verification (anvil, Cancun, 1e9 block gas limit); runtime 62,623 B, above EIP-170, inside EIP-7954",
+   "system": "LeanVM grouped terminal (WHIR, Keccak)",
+   "tag": "READ",
+   "upstreamSource": "https://github.com/ethereum/sol-whir-p3 README 'Latest measurements' at b82359ec (read 2026-12-13; no licence file, cited only)"
+  },
+  "tacit-starfish": {
+   "calldataBytes": null,
+   "glamsterdam": null,
+   "glamsterdamTag": null,
+   "osaka": "20.5M to 20.7M",
+   "project": "Tacit STARFISH",
+   "scope": "per block of spends, four transactions (about 20M to settle the Ziren proof, 0.47M to 0.67M to land)",
+   "system": "Ziren hash-based STARK leg plus SP1 leg",
+   "tag": "READ"
+  },
+  "tacit-starfish-mainnet": {
+   "calldataBytes": "236,112 to 237,200",
+   "glamsterdam": "23,066,517 to 23,138,758",
+   "glamsterdamTag": "DERIVED (execution held)",
+   "osaka": "20,459,200 to 20,492,390",
+   "project": "Tacit STARFISH (TacitBlocksV2 on mainnet)",
+   "scope": "per landed block of spends: begin and two step transactions on the terminal verifier, then land (whole transactions including pool logic); the 5 latest landings in blocks 26,620,604 to 26,621,173",
+   "system": "Ziren hash-based STARK leg (terminal verifier) plus SP1 leg",
+   "tag": "MEASURED",
+   "transactions": 20
+  },
+  "tornado-withdraw-1eth": {
+   "calldataBytes": 548,
+   "glamsterdam": "343,043 to 343,079",
+   "glamsterdamTag": "DERIVED (execution held)",
+   "osaka": "349,043 to 349,079",
+   "project": "Tornado Cash (1 ETH instance)",
+   "scope": "one withdrawal transaction, whole transaction including pool logic and relay; the 5 latest withdrawals in blocks 26,612,024 to 26,621,023",
+   "system": "Groth16 over BN254 (circom, snarkjs-style verifier)",
+   "tag": "MEASURED",
+   "transactions": 5
+  },
+  "zkleanvm-terminal": {
+   "calldataBytes": "~102 KB",
+   "glamsterdam": null,
+   "glamsterdamTag": null,
+   "osaka": "~8.0M",
+   "project": "zerc20io/zkLeanVM",
+   "scope": "one terminal proof transaction, profile upstream_100 (100-bit), of which the verifier executes about 6.5M",
+   "system": "leanVM with a Keccak terminal layer (WHIR)",
+   "tag": "READ",
+   "upstreamSource": "https://github.com/zerc20io/zkLeanVM README at e03a0000 (read 2026-12-13; no licence file, cited only)"
+  },
+  "zksync-airbender-v3": {
+   "calldataBytes": 109268,
+   "glamsterdam": 7008152,
+   "glamsterdamTag": "DERIVED (execution held)",
+   "osaka": 5330077,
+   "project": "ZKsync Airbender v3 (era-contracts PR 2760, open on 2026-12-13)",
+   "scope": "per batch proof, the verify-and-record transaction; about 22,840 gas per further batch recorded (PR 2771)",
+   "system": "GKR + WHIR",
+   "tag": "READ",
+   "upstreamSource": "https://github.com/matter-labs/era-contracts/pull/2760 (head 7d9e2dd7, read 2026-12-13)"
+  }
+ }
+}

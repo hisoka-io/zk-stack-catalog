@@ -1,0 +1,234 @@
+{
+ "id": "openvm",
+ "name": "OpenVM",
+ "fields": {
+  "category": {
+   "value": "zkvm",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/openvm-org/openvm/blob/df4e8c5cce33b31e103be78856a6cc66ed08e410/README.md",
+    "commit": "df4e8c5cce33b31e103be78856a6cc66ed08e410",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "RISC-V support via RV32IM"
+     }
+    ]
+   }
+  },
+  "creator": {
+   "value": "Axiom",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/l2beat/l2beat/blob/882089cd21ff9bc915712572293af67a716cacbf/packages/config/src/projects/openvmprover/openvmprover.ts",
+    "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "packages/config/src/projects/openvmprover/openvmprover.ts",
+      "text": "creator: 'Axiom'",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     }
+    ]
+   }
+  },
+  "repository": {
+   "value": "https://github.com/openvm-org/openvm",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/openvm-org/openvm",
+    "commit": "df4e8c5cce33b31e103be78856a6cc66ed08e410",
+    "checkedOn": "2026-12-14",
+    "note": "Default branch main; commit is its head on the check date, and every quote below without its own commit is read at this commit."
+   }
+  },
+  "license": {
+   "value": "MIT OR Apache-2.0",
+   "provenance": {
+    "tag": "INFERRED",
+    "source": "https://github.com/openvm-org/openvm/blob/df4e8c5cce33b31e103be78856a6cc66ed08e410/LICENSE-MIT",
+    "commit": "df4e8c5cce33b31e103be78856a6cc66ed08e410",
+    "checkedOn": "2026-12-14",
+    "reasoning": "The repository root holds both LICENSE-MIT and LICENSE-APACHE; the usual reading of that layout is a choice of either licence.",
+    "quotes": [
+     {
+      "path": "LICENSE-MIT",
+      "text": "MIT License"
+     },
+     {
+      "path": "LICENSE-APACHE",
+      "text": "Apache License"
+     }
+    ]
+   }
+  },
+  "latestRelease": {
+   "value": {
+    "tag": "v2.1.0",
+    "publishedAt": "2026-11-04"
+   },
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/openvm-org/openvm/releases/tag/v2.1.0",
+    "commit": "05f3b73e7294fbb6d38155abafc98f1fe2bcfb73",
+    "checkedOn": "2026-12-14",
+    "note": "GitHub releases API, latest release; commit is the commit the tag points to."
+   }
+  },
+  "proofSystemInfo": {
+   "value": "Modular zkVM framework with a RISC-V (RV32IM) extension among others; its STARK backend builds on Plonky3, and its recursion verifies SWIRL proofs (GKR, stacking, WHIR) over the BabyBear quartic extension.",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/openvm-org/openvm/blob/df4e8c5cce33b31e103be78856a6cc66ed08e410/README.md",
+    "commit": "df4e8c5cce33b31e103be78856a6cc66ed08e410",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "RISC-V support via RV32IM"
+     },
+     {
+      "path": "README.md",
+      "text": "circuit writing interfaces are built on top of Plonky3"
+     },
+     {
+      "path": "docs/crates/recursion/README.md",
+      "text": "The recursion circuit verifies SWIRL proofs inside a SWIRL circuit."
+     },
+     {
+      "path": "docs/crates/recursion/README.md",
+      "text": "ProofShape --> GKR --> BatchConstraint --> Stacking --> WHIR"
+     },
+     {
+      "path": "docs/crates/recursion/README.md",
+      "text": "extension field degree (the BabyBear quartic extension)"
+     }
+    ]
+   }
+  },
+  "techStack": {
+   "value": {
+    "core": [
+     "STARK.OpenVM",
+     "STARK.Plonky3",
+     "ISA.RISCV32",
+     "Field.BabyBear",
+     "PCS.WHIR"
+    ],
+    "finalWrap": [
+     "Plonk.Halo2",
+     "curve.BN254",
+     "PCS.KZG"
+    ]
+   },
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/openvm-org/openvm/blob/df4e8c5cce33b31e103be78856a6cc66ed08e410/docs/crates/recursion/README.md",
+    "commit": "df4e8c5cce33b31e103be78856a6cc66ed08e410",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "docs/crates/recursion/README.md",
+      "text": "ProofShape --> GKR --> BatchConstraint --> Stacking --> WHIR"
+     },
+     {
+      "path": "docs/crates/recursion/README.md",
+      "text": "extension field degree (the BabyBear quartic extension)"
+     },
+     {
+      "path": "packages/config/src/projects/openvmprover/openvmprover.ts",
+      "text": "ZK_CATALOG_TAGS.Plonk.Halo2,",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     },
+     {
+      "path": "packages/config/src/projects/openvmprover/openvmprover.ts",
+      "text": "ZK_CATALOG_TAGS.PCS.KZG,",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     }
+    ],
+    "note": "finalWrap tags are ETHBEAT's for its OpenVM prover entry; they may describe an earlier OpenVM release than the head pinned here."
+   }
+  },
+  "trustedSetups": {
+   "value": [
+    {
+     "id": "Halo2KZG",
+     "name": "Halo2 KZG over BN254",
+     "shortDescription": "KZG setup for the Halo2 final wrap, built on Perpetual Powers of Tau contributions (ETHBEAT)."
+    }
+   ],
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/l2beat/l2beat/blob/882089cd21ff9bc915712572293af67a716cacbf/packages/config/src/projects/openvmprover/openvmprover.ts",
+    "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "packages/config/src/projects/openvmprover/openvmprover.ts",
+      "text": "...TRUSTED_SETUPS.Halo2KZG,",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     },
+     {
+      "path": "packages/config/src/common/zkCatalogTrustedSetups.ts",
+      "text": "name: 'Halo2 KZG over BN254'",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     }
+    ]
+   }
+  },
+  "evmVerifier": {
+   "value": "Every VM built with the framework supports verification on Ethereum (README)",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/openvm-org/openvm/blob/df4e8c5cce33b31e103be78856a6cc66ed08e410/README.md",
+    "commit": "df4e8c5cce33b31e103be78856a6cc66ed08e410",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "comes with out-of-the-box support for unbounded program proving with verification on Ethereum."
+     }
+    ]
+   }
+  },
+  "ethbeatProject": {
+   "value": "openvmprover",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/l2beat/l2beat/blob/882089cd21ff9bc915712572293af67a716cacbf/packages/config/src/projects/openvmprover/openvmprover.ts",
+    "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "packages/config/src/projects/openvmprover/openvmprover.ts",
+      "text": "slug: 'openvmprover'",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     },
+     {
+      "path": "packages/config/src/projects/openvmprover/openvmprover.ts",
+      "text": "zkCatalogInfo",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     }
+    ]
+   }
+  },
+  "gas": {
+   "value": [],
+   "provenance": {
+    "tag": "READ",
+    "source": "eth-verifier-costs:rows/table.json",
+    "commit": "bbcf4ae47ab5f8ac794617bbb913edb48c31648f",
+    "checkedOn": "2026-12-14",
+    "note": "No row of eth-verifier-costs at this commit measures this stack."
+   }
+  }
+ }
+}

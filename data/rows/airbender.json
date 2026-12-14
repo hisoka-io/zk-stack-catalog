@@ -1,0 +1,247 @@
+{
+ "id": "airbender",
+ "name": "ZKsync Airbender",
+ "fields": {
+  "category": {
+   "value": "zkvm",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/matter-labs/zksync-airbender/blob/0decdcdb515e3db01178bf20aac20c18ea6168e2/README.md",
+    "commit": "0decdcdb515e3db01178bf20aac20c18ea6168e2",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "This repository contains the RISC-V compilation and proving tools for the ZKsync project"
+     }
+    ]
+   }
+  },
+  "creator": {
+   "value": "Matter Labs",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/l2beat/l2beat/blob/882089cd21ff9bc915712572293af67a716cacbf/packages/config/src/projects/airbender/airbender.ts",
+    "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "packages/config/src/projects/airbender/airbender.ts",
+      "text": "creator: 'Matter Labs'",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     }
+    ]
+   }
+  },
+  "repository": {
+   "value": "https://github.com/matter-labs/zksync-airbender",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/matter-labs/zksync-airbender",
+    "commit": "0decdcdb515e3db01178bf20aac20c18ea6168e2",
+    "checkedOn": "2026-12-14",
+    "note": "Default branch main; commit is its head on the check date, and every quote below without its own commit is read at this commit."
+   }
+  },
+  "license": {
+   "value": "MIT OR Apache-2.0",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/matter-labs/zksync-airbender/blob/0decdcdb515e3db01178bf20aac20c18ea6168e2/README.md",
+    "commit": "0decdcdb515e3db01178bf20aac20c18ea6168e2",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "Licensed under either of"
+     },
+     {
+      "path": "README.md",
+      "text": "Apache License, Version 2.0, ([LICENSE-APACHE](LICENSE-APACHE)"
+     },
+     {
+      "path": "README.md",
+      "text": "MIT license ([LICENSE-MIT](LICENSE-MIT)"
+     }
+    ]
+   }
+  },
+  "latestRelease": {
+   "value": {
+    "tag": "v0.5.2",
+    "publishedAt": "2025-12-19"
+   },
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/matter-labs/zksync-airbender/releases/tag/v0.5.2",
+    "commit": "b93c285d292891f3c27a3cf0110be09cde30ac4f",
+    "checkedOn": "2026-12-14",
+    "note": "GitHub releases API, latest release; commit is the commit the tag points to."
+   }
+  },
+  "proofSystemInfo": {
+   "value": "RISC-V 32I+M proving machine of DEEP STARK/FRI arguments with AIR constraints over Mersenne31; ETHBEAT lists an FFLONK final wrap over BN254.",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/matter-labs/zksync-airbender/blob/0decdcdb515e3db01178bf20aac20c18ea6168e2/docs/philosophy_and_logic.md",
+    "commit": "0decdcdb515e3db01178bf20aac20c18ea6168e2",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "docs/philosophy_and_logic.md",
+      "text": "Our RiscV 32I+M proving machine is composed of highly optimised DEEP STARK/FRI arguments"
+     },
+     {
+      "path": "docs/philosophy_and_logic.md",
+      "text": "All arithmetisation is performed over Mersenne31 field elements"
+     },
+     {
+      "path": "packages/config/src/projects/airbender/airbender.ts",
+      "text": "ZK_CATALOG_TAGS.Fflonk.Zksync,",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     }
+    ]
+   }
+  },
+  "techStack": {
+   "value": {
+    "core": [
+     "STARK.Airbender",
+     "ISA.RISCV32",
+     "Field.Mersenne31",
+     "PCS.FRI",
+     "Arithmetization.AIR"
+    ],
+    "finalWrap": [
+     "Fflonk.Zksync",
+     "curve.BN254"
+    ]
+   },
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/l2beat/l2beat/blob/882089cd21ff9bc915712572293af67a716cacbf/packages/config/src/projects/airbender/airbender.ts",
+    "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "packages/config/src/projects/airbender/airbender.ts",
+      "text": "ZK_CATALOG_TAGS.STARK.Airbender,",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     },
+     {
+      "path": "packages/config/src/projects/airbender/airbender.ts",
+      "text": "ZK_CATALOG_TAGS.ISA.RISCV32,",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     },
+     {
+      "path": "packages/config/src/projects/airbender/airbender.ts",
+      "text": "ZK_CATALOG_TAGS.Field.Mersenne31,",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     },
+     {
+      "path": "packages/config/src/projects/airbender/airbender.ts",
+      "text": "ZK_CATALOG_TAGS.Fflonk.Zksync,",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     },
+     {
+      "path": "docs/philosophy_and_logic.md",
+      "text": "DEEP STARK/FRI arguments, Lookup/RAM/Delegation arguments, AIR constraints",
+      "repo": "matter-labs/zksync-airbender",
+      "commit": "0decdcdb515e3db01178bf20aac20c18ea6168e2"
+     }
+    ]
+   }
+  },
+  "trustedSetups": {
+   "value": [
+    {
+     "id": "AztecIgnition",
+     "name": "Aztec Ignition",
+     "shortDescription": "Used by the final wrap (ETHBEAT)."
+    }
+   ],
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/l2beat/l2beat/blob/882089cd21ff9bc915712572293af67a716cacbf/packages/config/src/projects/airbender/airbender.ts",
+    "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "packages/config/src/projects/airbender/airbender.ts",
+      "text": "...TRUSTED_SETUPS.AztecIgnition,",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     }
+    ]
+   }
+  },
+  "evmVerifier": {
+   "value": "ETHBEAT lists an FFLONK BN254 final wrap; era-contracts PR 2760 (open when the dataset read it) carries a GKR + WHIR verifier for Airbender v3",
+   "provenance": {
+    "tag": "INFERRED",
+    "source": "eth-verifier-costs:rows/table.json",
+    "commit": "bbcf4ae47ab5f8ac794617bbb913edb48c31648f",
+    "checkedOn": "2026-12-14",
+    "reasoning": "The dataset's zksync-airbender-v3 row reads the era-contracts PR; ETHBEAT's entry lists the FFLONK wrap.",
+    "quotes": [
+     {
+      "path": "packages/config/src/projects/airbender/airbender.ts",
+      "text": "ZK_CATALOG_TAGS.Fflonk.Zksync,",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     }
+    ]
+   }
+  },
+  "ethbeatProject": {
+   "value": "airbender",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/l2beat/l2beat/blob/882089cd21ff9bc915712572293af67a716cacbf/packages/config/src/projects/airbender/airbender.ts",
+    "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "packages/config/src/projects/airbender/airbender.ts",
+      "text": "slug: 'airbender'",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     },
+     {
+      "path": "packages/config/src/projects/airbender/airbender.ts",
+      "text": "zkCatalogInfo",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     }
+    ]
+   }
+  },
+  "gas": {
+   "value": [
+    {
+     "rowId": "zksync-airbender-v3",
+     "tag": "READ",
+     "system": "GKR + WHIR",
+     "scope": "per batch proof, the verify-and-record transaction; about 22,840 gas per further batch recorded (PR 2771)",
+     "calldataBytes": 109268,
+     "osaka": 5330077,
+     "glamsterdam": 7008152,
+     "glamsterdamTag": "DERIVED (execution held)"
+    }
+   ],
+   "provenance": {
+    "tag": "READ",
+    "source": "eth-verifier-costs:rows/table.json",
+    "commit": "bbcf4ae47ab5f8ac794617bbb913edb48c31648f",
+    "checkedOn": "2026-12-14",
+    "note": "Each gas row keeps the dataset's own tag: MEASURED rows were re-derived from transactions or simulations there, READ rows quote a project's published figure."
+   }
+  }
+ }
+}

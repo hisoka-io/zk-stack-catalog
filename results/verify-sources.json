@@ -1,0 +1,2612 @@
+{
+ "checkedOn": "2026-12-14",
+ "checks": 292,
+ "passed": 292,
+ "results": [
+  {
+   "row": "airbender",
+   "field": "category",
+   "check": "quote",
+   "repo": "matter-labs/zksync-airbender",
+   "path": "README.md",
+   "commit": "0decdcdb515e3db01178bf20aac20c18ea6168e2",
+   "ok": true
+  },
+  {
+   "row": "airbender",
+   "field": "creator",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/projects/airbender/airbender.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "airbender",
+   "field": "license",
+   "check": "quote",
+   "repo": "matter-labs/zksync-airbender",
+   "path": "README.md",
+   "commit": "0decdcdb515e3db01178bf20aac20c18ea6168e2",
+   "ok": true
+  },
+  {
+   "row": "airbender",
+   "field": "license",
+   "check": "quote",
+   "repo": "matter-labs/zksync-airbender",
+   "path": "README.md",
+   "commit": "0decdcdb515e3db01178bf20aac20c18ea6168e2",
+   "ok": true
+  },
+  {
+   "row": "airbender",
+   "field": "license",
+   "check": "quote",
+   "repo": "matter-labs/zksync-airbender",
+   "path": "README.md",
+   "commit": "0decdcdb515e3db01178bf20aac20c18ea6168e2",
+   "ok": true
+  },
+  {
+   "row": "airbender",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "matter-labs/zksync-airbender",
+   "path": "docs/philosophy_and_logic.md",
+   "commit": "0decdcdb515e3db01178bf20aac20c18ea6168e2",
+   "ok": true
+  },
+  {
+   "row": "airbender",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "matter-labs/zksync-airbender",
+   "path": "docs/philosophy_and_logic.md",
+   "commit": "0decdcdb515e3db01178bf20aac20c18ea6168e2",
+   "ok": true
+  },
+  {
+   "row": "airbender",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/projects/airbender/airbender.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "airbender",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/projects/airbender/airbender.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "airbender",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/projects/airbender/airbender.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "airbender",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/projects/airbender/airbender.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "airbender",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/projects/airbender/airbender.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "airbender",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "matter-labs/zksync-airbender",
+   "path": "docs/philosophy_and_logic.md",
+   "commit": "0decdcdb515e3db01178bf20aac20c18ea6168e2",
+   "ok": true
+  },
+  {
+   "row": "airbender",
+   "field": "trustedSetups",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/projects/airbender/airbender.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "airbender",
+   "field": "evmVerifier",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/projects/airbender/airbender.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "airbender",
+   "field": "ethbeatProject",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/projects/airbender/airbender.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "airbender",
+   "field": "ethbeatProject",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/projects/airbender/airbender.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "airbender",
+   "field": "repository",
+   "check": "commit readable",
+   "repo": "matter-labs/zksync-airbender",
+   "path": "README.md",
+   "commit": "0decdcdb515e3db01178bf20aac20c18ea6168e2",
+   "ok": true
+  },
+  {
+   "row": "airbender",
+   "field": "latestRelease",
+   "check": "tag commit and date",
+   "repo": "matter-labs/zksync-airbender",
+   "tag": "v0.5.2",
+   "ok": true
+  },
+  {
+   "row": "arkworks-groth16",
+   "field": "category",
+   "check": "quote",
+   "repo": "arkworks-rs/groth16",
+   "path": "README.md",
+   "commit": "8f0904a7d7a2c8945bf770bdd3c2081e0be1941a",
+   "ok": true
+  },
+  {
+   "row": "arkworks-groth16",
+   "field": "creator",
+   "check": "quote",
+   "repo": "arkworks-rs/groth16",
+   "path": "README.md",
+   "commit": "8f0904a7d7a2c8945bf770bdd3c2081e0be1941a",
+   "ok": true
+  },
+  {
+   "row": "arkworks-groth16",
+   "field": "license",
+   "check": "quote",
+   "repo": "arkworks-rs/groth16",
+   "path": "README.md",
+   "commit": "8f0904a7d7a2c8945bf770bdd3c2081e0be1941a",
+   "ok": true
+  },
+  {
+   "row": "arkworks-groth16",
+   "field": "license",
+   "check": "quote",
+   "repo": "arkworks-rs/groth16",
+   "path": "README.md",
+   "commit": "8f0904a7d7a2c8945bf770bdd3c2081e0be1941a",
+   "ok": true
+  },
+  {
+   "row": "arkworks-groth16",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "arkworks-rs/groth16",
+   "path": "README.md",
+   "commit": "8f0904a7d7a2c8945bf770bdd3c2081e0be1941a",
+   "ok": true
+  },
+  {
+   "row": "arkworks-groth16",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "arkworks-rs/groth16",
+   "path": "README.md",
+   "commit": "8f0904a7d7a2c8945bf770bdd3c2081e0be1941a",
+   "ok": true
+  },
+  {
+   "row": "arkworks-groth16",
+   "field": "repository",
+   "check": "commit readable",
+   "repo": "arkworks-rs/groth16",
+   "path": "README.md",
+   "commit": "8f0904a7d7a2c8945bf770bdd3c2081e0be1941a",
+   "ok": true
+  },
+  {
+   "row": "arkworks-groth16",
+   "field": "latestRelease",
+   "check": "tag commit and date",
+   "repo": "arkworks-rs/groth16",
+   "tag": "v0.3.0",
+   "ok": true
+  },
+  {
+   "row": "barretenberg",
+   "field": "category",
+   "check": "quote",
+   "repo": "AztecProtocol/aztec-packages",
+   "path": "README.md",
+   "commit": "10ed5e21d8871df437975aa34424c6ca71a7ec2c",
+   "ok": true
+  },
+  {
+   "row": "barretenberg",
+   "field": "creator",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/projects/barretenberg/barretenberg.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "barretenberg",
+   "field": "license",
+   "check": "quote",
+   "repo": "AztecProtocol/aztec-packages",
+   "path": "LICENSE",
+   "commit": "10ed5e21d8871df437975aa34424c6ca71a7ec2c",
+   "ok": true
+  },
+  {
+   "row": "barretenberg",
+   "field": "license",
+   "check": "quote",
+   "repo": "AztecProtocol/aztec-packages",
+   "path": "LICENSE",
+   "commit": "10ed5e21d8871df437975aa34424c6ca71a7ec2c",
+   "ok": true
+  },
+  {
+   "row": "barretenberg",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "AztecProtocol/aztec-packages",
+   "path": "barretenberg/docs/docs/index.md",
+   "commit": "10ed5e21d8871df437975aa34424c6ca71a7ec2c",
+   "ok": true
+  },
+  {
+   "row": "barretenberg",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "AztecProtocol/aztec-packages",
+   "path": "barretenberg/docs/docs/index.md",
+   "commit": "10ed5e21d8871df437975aa34424c6ca71a7ec2c",
+   "ok": true
+  },
+  {
+   "row": "barretenberg",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "AztecProtocol/aztec-packages",
+   "path": "barretenberg/docs/docs/index.md",
+   "commit": "10ed5e21d8871df437975aa34424c6ca71a7ec2c",
+   "ok": true
+  },
+  {
+   "row": "barretenberg",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "AztecProtocol/aztec-packages",
+   "path": "barretenberg/docs/docs/index.md",
+   "commit": "10ed5e21d8871df437975aa34424c6ca71a7ec2c",
+   "ok": true
+  },
+  {
+   "row": "barretenberg",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "AztecProtocol/aztec-packages",
+   "path": "barretenberg/docs/docs/index.md",
+   "commit": "10ed5e21d8871df437975aa34424c6ca71a7ec2c",
+   "ok": true
+  },
+  {
+   "row": "barretenberg",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "AztecProtocol/aztec-packages",
+   "path": "barretenberg/docs/docs/index.md",
+   "commit": "10ed5e21d8871df437975aa34424c6ca71a7ec2c",
+   "ok": true
+  },
+  {
+   "row": "barretenberg",
+   "field": "trustedSetups",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/common/zkCatalogTrustedSetups.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "barretenberg",
+   "field": "trustedSetups",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/projects/barretenberg/barretenberg.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "barretenberg",
+   "field": "trustedSetups",
+   "check": "quote",
+   "repo": "AztecProtocol/aztec-packages",
+   "path": "barretenberg/trusted_setup.md",
+   "commit": "10ed5e21d8871df437975aa34424c6ca71a7ec2c",
+   "ok": true
+  },
+  {
+   "row": "barretenberg",
+   "field": "evmVerifier",
+   "check": "quote",
+   "repo": "AztecProtocol/aztec-packages",
+   "path": "barretenberg/docs/docs/index.md",
+   "commit": "10ed5e21d8871df437975aa34424c6ca71a7ec2c",
+   "ok": true
+  },
+  {
+   "row": "barretenberg",
+   "field": "ethbeatProject",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/projects/barretenberg/barretenberg.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "barretenberg",
+   "field": "ethbeatProject",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/projects/barretenberg/barretenberg.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "barretenberg",
+   "field": "repository",
+   "check": "commit readable",
+   "repo": "AztecProtocol/aztec-packages",
+   "path": "README.md",
+   "commit": "10ed5e21d8871df437975aa34424c6ca71a7ec2c",
+   "ok": true
+  },
+  {
+   "row": "barretenberg",
+   "field": "latestRelease",
+   "check": "tag commit and date",
+   "repo": "AztecProtocol/aztec-packages",
+   "tag": "v6.1.0",
+   "ok": true
+  },
+  {
+   "row": "binius64",
+   "field": "category",
+   "check": "quote",
+   "repo": "binius-zk/binius64",
+   "path": "README.md",
+   "commit": "487127b4af96f5d0c0bf2c960fcd0c706ef13b11",
+   "ok": true
+  },
+  {
+   "row": "binius64",
+   "field": "creator",
+   "check": "quote",
+   "repo": "binius-zk/binius64",
+   "path": "LICENSE-MIT.txt",
+   "commit": "487127b4af96f5d0c0bf2c960fcd0c706ef13b11",
+   "ok": true
+  },
+  {
+   "row": "binius64",
+   "field": "creator",
+   "check": "quote",
+   "repo": "binius-zk/binius64",
+   "path": "LICENSE-MIT.txt",
+   "commit": "487127b4af96f5d0c0bf2c960fcd0c706ef13b11",
+   "ok": true
+  },
+  {
+   "row": "binius64",
+   "field": "license",
+   "check": "quote",
+   "repo": "binius-zk/binius64",
+   "path": "README.md",
+   "commit": "487127b4af96f5d0c0bf2c960fcd0c706ef13b11",
+   "ok": true
+  },
+  {
+   "row": "binius64",
+   "field": "license",
+   "check": "quote",
+   "repo": "binius-zk/binius64",
+   "path": "LICENSE-MIT.txt",
+   "commit": "487127b4af96f5d0c0bf2c960fcd0c706ef13b11",
+   "ok": true
+  },
+  {
+   "row": "binius64",
+   "field": "license",
+   "check": "quote",
+   "repo": "binius-zk/binius64",
+   "path": "LICENSE-Apache-2.0.txt",
+   "commit": "487127b4af96f5d0c0bf2c960fcd0c706ef13b11",
+   "ok": true
+  },
+  {
+   "row": "binius64",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "binius-zk/binius64",
+   "path": "README.md",
+   "commit": "487127b4af96f5d0c0bf2c960fcd0c706ef13b11",
+   "ok": true
+  },
+  {
+   "row": "binius64",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "binius-zk/binius64",
+   "path": "README.md",
+   "commit": "487127b4af96f5d0c0bf2c960fcd0c706ef13b11",
+   "ok": true
+  },
+  {
+   "row": "binius64",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "binius-zk/binius64",
+   "path": "README.md",
+   "commit": "487127b4af96f5d0c0bf2c960fcd0c706ef13b11",
+   "ok": true
+  },
+  {
+   "row": "binius64",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "binius-zk/binius64",
+   "path": "README.md",
+   "commit": "487127b4af96f5d0c0bf2c960fcd0c706ef13b11",
+   "ok": true
+  },
+  {
+   "row": "binius64",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "binius-zk/binius64",
+   "path": "README.md",
+   "commit": "487127b4af96f5d0c0bf2c960fcd0c706ef13b11",
+   "ok": true
+  },
+  {
+   "row": "binius64",
+   "field": "repository",
+   "check": "commit readable",
+   "repo": "binius-zk/binius64",
+   "path": "README.md",
+   "commit": "487127b4af96f5d0c0bf2c960fcd0c706ef13b11",
+   "ok": true
+  },
+  {
+   "row": "binius64",
+   "field": "latestRelease",
+   "check": "no release published",
+   "repo": "binius-zk/binius64",
+   "ok": true
+  },
+  {
+   "row": "cairo",
+   "field": "category",
+   "check": "quote",
+   "repo": "starkware-libs/cairo",
+   "path": "README.md",
+   "commit": "5972a12ede7ef3e197da187f10c5ff20ca47278b",
+   "ok": true
+  },
+  {
+   "row": "cairo",
+   "field": "creator",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/projects/stwo/stwo.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "cairo",
+   "field": "license",
+   "check": "quote",
+   "repo": "starkware-libs/cairo",
+   "path": "LICENSE",
+   "commit": "5972a12ede7ef3e197da187f10c5ff20ca47278b",
+   "ok": true
+  },
+  {
+   "row": "cairo",
+   "field": "license",
+   "check": "quote",
+   "repo": "starkware-libs/cairo",
+   "path": "LICENSE",
+   "commit": "5972a12ede7ef3e197da187f10c5ff20ca47278b",
+   "ok": true
+  },
+  {
+   "row": "cairo",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "starkware-libs/cairo",
+   "path": "README.md",
+   "commit": "5972a12ede7ef3e197da187f10c5ff20ca47278b",
+   "ok": true
+  },
+  {
+   "row": "cairo",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "starkware-libs/cairo",
+   "path": "README.md",
+   "commit": "5972a12ede7ef3e197da187f10c5ff20ca47278b",
+   "ok": true
+  },
+  {
+   "row": "cairo",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "starkware-libs/cairo",
+   "path": "README.md",
+   "commit": "5972a12ede7ef3e197da187f10c5ff20ca47278b",
+   "ok": true
+  },
+  {
+   "row": "cairo",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "starkware-libs/cairo",
+   "path": "README.md",
+   "commit": "5972a12ede7ef3e197da187f10c5ff20ca47278b",
+   "ok": true
+  },
+  {
+   "row": "cairo",
+   "field": "repository",
+   "check": "commit readable",
+   "repo": "starkware-libs/cairo",
+   "path": "README.md",
+   "commit": "5972a12ede7ef3e197da187f10c5ff20ca47278b",
+   "ok": true
+  },
+  {
+   "row": "cairo",
+   "field": "latestRelease",
+   "check": "tag commit and date",
+   "repo": "starkware-libs/cairo",
+   "tag": "v2.22.0",
+   "ok": true
+  },
+  {
+   "row": "gnark",
+   "field": "category",
+   "check": "quote",
+   "repo": "Consensys-Incorporated/gnark",
+   "path": "README.md",
+   "commit": "6ed008a4d979a49cb030de8a16e3e484553fb36f",
+   "ok": true
+  },
+  {
+   "row": "gnark",
+   "field": "creator",
+   "check": "quote",
+   "repo": "Consensys-Incorporated/gnark",
+   "path": "README.md",
+   "commit": "6ed008a4d979a49cb030de8a16e3e484553fb36f",
+   "ok": true
+  },
+  {
+   "row": "gnark",
+   "field": "license",
+   "check": "quote",
+   "repo": "Consensys-Incorporated/gnark",
+   "path": "LICENSE",
+   "commit": "6ed008a4d979a49cb030de8a16e3e484553fb36f",
+   "ok": true
+  },
+  {
+   "row": "gnark",
+   "field": "license",
+   "check": "quote",
+   "repo": "Consensys-Incorporated/gnark",
+   "path": "LICENSE",
+   "commit": "6ed008a4d979a49cb030de8a16e3e484553fb36f",
+   "ok": true
+  },
+  {
+   "row": "gnark",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "Consensys-Incorporated/gnark",
+   "path": "README.md",
+   "commit": "6ed008a4d979a49cb030de8a16e3e484553fb36f",
+   "ok": true
+  },
+  {
+   "row": "gnark",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "Consensys-Incorporated/gnark",
+   "path": "README.md",
+   "commit": "6ed008a4d979a49cb030de8a16e3e484553fb36f",
+   "ok": true
+  },
+  {
+   "row": "gnark",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "Consensys-Incorporated/gnark",
+   "path": "README.md",
+   "commit": "6ed008a4d979a49cb030de8a16e3e484553fb36f",
+   "ok": true
+  },
+  {
+   "row": "gnark",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "Consensys-Incorporated/gnark",
+   "path": "README.md",
+   "commit": "6ed008a4d979a49cb030de8a16e3e484553fb36f",
+   "ok": true
+  },
+  {
+   "row": "gnark",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "Consensys-Incorporated/gnark",
+   "path": "README.md",
+   "commit": "6ed008a4d979a49cb030de8a16e3e484553fb36f",
+   "ok": true
+  },
+  {
+   "row": "gnark",
+   "field": "trustedSetups",
+   "check": "quote",
+   "repo": "Consensys-Incorporated/gnark",
+   "path": "README.md",
+   "commit": "6ed008a4d979a49cb030de8a16e3e484553fb36f",
+   "ok": true
+  },
+  {
+   "row": "gnark",
+   "field": "evmVerifier",
+   "check": "quote",
+   "repo": "Consensys-Incorporated/gnark",
+   "path": "README.md",
+   "commit": "6ed008a4d979a49cb030de8a16e3e484553fb36f",
+   "ok": true
+  },
+  {
+   "row": "gnark",
+   "field": "repository",
+   "check": "commit readable",
+   "repo": "Consensys-Incorporated/gnark",
+   "path": "README.md",
+   "commit": "6ed008a4d979a49cb030de8a16e3e484553fb36f",
+   "ok": true
+  },
+  {
+   "row": "gnark",
+   "field": "latestRelease",
+   "check": "tag commit and date",
+   "repo": "Consensys-Incorporated/gnark",
+   "tag": "v0.16.5",
+   "ok": true
+  },
+  {
+   "row": "halo2",
+   "field": "category",
+   "check": "quote",
+   "repo": "zcash/halo2",
+   "path": "README.md",
+   "commit": "46c051557b36e58053d1b7f28d533dfb1eec3262",
+   "ok": true
+  },
+  {
+   "row": "halo2",
+   "field": "creator",
+   "check": "quote",
+   "repo": "zcash/halo2",
+   "path": "LICENSE-MIT",
+   "commit": "46c051557b36e58053d1b7f28d533dfb1eec3262",
+   "ok": true
+  },
+  {
+   "row": "halo2",
+   "field": "license",
+   "check": "quote",
+   "repo": "zcash/halo2",
+   "path": "README.md",
+   "commit": "46c051557b36e58053d1b7f28d533dfb1eec3262",
+   "ok": true
+  },
+  {
+   "row": "halo2",
+   "field": "license",
+   "check": "quote",
+   "repo": "zcash/halo2",
+   "path": "README.md",
+   "commit": "46c051557b36e58053d1b7f28d533dfb1eec3262",
+   "ok": true
+  },
+  {
+   "row": "halo2",
+   "field": "license",
+   "check": "quote",
+   "repo": "zcash/halo2",
+   "path": "README.md",
+   "commit": "46c051557b36e58053d1b7f28d533dfb1eec3262",
+   "ok": true
+  },
+  {
+   "row": "halo2",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "zcash/halo2",
+   "path": "halo2_proofs/README.md",
+   "commit": "46c051557b36e58053d1b7f28d533dfb1eec3262",
+   "ok": true
+  },
+  {
+   "row": "halo2",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "zcash/halo2",
+   "path": "halo2_proofs/README.md",
+   "commit": "46c051557b36e58053d1b7f28d533dfb1eec3262",
+   "ok": true
+  },
+  {
+   "row": "halo2",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "zcash/halo2",
+   "path": "halo2_proofs/README.md",
+   "commit": "46c051557b36e58053d1b7f28d533dfb1eec3262",
+   "ok": true
+  },
+  {
+   "row": "halo2",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "zcash/halo2",
+   "path": "halo2_proofs/Cargo.toml",
+   "commit": "46c051557b36e58053d1b7f28d533dfb1eec3262",
+   "ok": true
+  },
+  {
+   "row": "halo2",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "zcash/halo2",
+   "path": "halo2_proofs/README.md",
+   "commit": "46c051557b36e58053d1b7f28d533dfb1eec3262",
+   "ok": true
+  },
+  {
+   "row": "halo2",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "zcash/halo2",
+   "path": "halo2_proofs/README.md",
+   "commit": "46c051557b36e58053d1b7f28d533dfb1eec3262",
+   "ok": true
+  },
+  {
+   "row": "halo2",
+   "field": "repository",
+   "check": "commit readable",
+   "repo": "zcash/halo2",
+   "path": "README.md",
+   "commit": "46c051557b36e58053d1b7f28d533dfb1eec3262",
+   "ok": true
+  },
+  {
+   "row": "halo2",
+   "field": "latestRelease",
+   "check": "no release published",
+   "repo": "zcash/halo2",
+   "ok": true
+  },
+  {
+   "row": "jolt",
+   "field": "category",
+   "check": "quote",
+   "repo": "a16z/jolt",
+   "path": "README.md",
+   "commit": "1e49987494d398dc2b340bb912dec379bc7d6e6d",
+   "ok": true
+  },
+  {
+   "row": "jolt",
+   "field": "creator",
+   "check": "quote",
+   "repo": "a16z/jolt",
+   "path": "LICENSE-MIT",
+   "commit": "1e49987494d398dc2b340bb912dec379bc7d6e6d",
+   "ok": true
+  },
+  {
+   "row": "jolt",
+   "field": "license",
+   "check": "quote",
+   "repo": "a16z/jolt",
+   "path": "README.md",
+   "commit": "1e49987494d398dc2b340bb912dec379bc7d6e6d",
+   "ok": true
+  },
+  {
+   "row": "jolt",
+   "field": "license",
+   "check": "quote",
+   "repo": "a16z/jolt",
+   "path": "README.md",
+   "commit": "1e49987494d398dc2b340bb912dec379bc7d6e6d",
+   "ok": true
+  },
+  {
+   "row": "jolt",
+   "field": "license",
+   "check": "quote",
+   "repo": "a16z/jolt",
+   "path": "LICENSE-MIT",
+   "commit": "1e49987494d398dc2b340bb912dec379bc7d6e6d",
+   "ok": true
+  },
+  {
+   "row": "jolt",
+   "field": "license",
+   "check": "quote",
+   "repo": "a16z/jolt",
+   "path": "LICENSE-APACHE",
+   "commit": "1e49987494d398dc2b340bb912dec379bc7d6e6d",
+   "ok": true
+  },
+  {
+   "row": "jolt",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "a16z/jolt",
+   "path": "README.md",
+   "commit": "1e49987494d398dc2b340bb912dec379bc7d6e6d",
+   "ok": true
+  },
+  {
+   "row": "jolt",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "a16z/jolt",
+   "path": "README.md",
+   "commit": "1e49987494d398dc2b340bb912dec379bc7d6e6d",
+   "ok": true
+  },
+  {
+   "row": "jolt",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "a16z/jolt",
+   "path": "README.md",
+   "commit": "1e49987494d398dc2b340bb912dec379bc7d6e6d",
+   "ok": true
+  },
+  {
+   "row": "jolt",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "a16z/jolt",
+   "path": "README.md",
+   "commit": "1e49987494d398dc2b340bb912dec379bc7d6e6d",
+   "ok": true
+  },
+  {
+   "row": "jolt",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "a16z/jolt",
+   "path": "README.md",
+   "commit": "1e49987494d398dc2b340bb912dec379bc7d6e6d",
+   "ok": true
+  },
+  {
+   "row": "jolt",
+   "field": "repository",
+   "check": "commit readable",
+   "repo": "a16z/jolt",
+   "path": "README.md",
+   "commit": "1e49987494d398dc2b340bb912dec379bc7d6e6d",
+   "ok": true
+  },
+  {
+   "row": "jolt",
+   "field": "latestRelease",
+   "check": "no release published",
+   "repo": "a16z/jolt",
+   "ok": true
+  },
+  {
+   "row": "leanvm",
+   "field": "category",
+   "check": "quote",
+   "repo": "leanEthereum/leanVM",
+   "path": "README.md",
+   "commit": "59d879e6acdcfd9c000f0a36a2bf18e453482fb4",
+   "ok": true
+  },
+  {
+   "row": "leanvm",
+   "field": "creator",
+   "check": "quote",
+   "repo": "leanEthereum/leanVM",
+   "path": "LICENSE-MIT",
+   "commit": "59d879e6acdcfd9c000f0a36a2bf18e453482fb4",
+   "ok": true
+  },
+  {
+   "row": "leanvm",
+   "field": "license",
+   "check": "quote",
+   "repo": "leanEthereum/leanVM",
+   "path": "LICENSE-MIT",
+   "commit": "59d879e6acdcfd9c000f0a36a2bf18e453482fb4",
+   "ok": true
+  },
+  {
+   "row": "leanvm",
+   "field": "license",
+   "check": "quote",
+   "repo": "leanEthereum/leanVM",
+   "path": "LICENSE-APACHE",
+   "commit": "59d879e6acdcfd9c000f0a36a2bf18e453482fb4",
+   "ok": true
+  },
+  {
+   "row": "leanvm",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "leanEthereum/leanVM",
+   "path": "README.md",
+   "commit": "59d879e6acdcfd9c000f0a36a2bf18e453482fb4",
+   "ok": true
+  },
+  {
+   "row": "leanvm",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "leanEthereum/leanVM",
+   "path": "README.md",
+   "commit": "59d879e6acdcfd9c000f0a36a2bf18e453482fb4",
+   "ok": true
+  },
+  {
+   "row": "leanvm",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "leanEthereum/leanVM",
+   "path": "README.md",
+   "commit": "59d879e6acdcfd9c000f0a36a2bf18e453482fb4",
+   "ok": true
+  },
+  {
+   "row": "leanvm",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "leanEthereum/leanVM",
+   "path": "README.md",
+   "commit": "59d879e6acdcfd9c000f0a36a2bf18e453482fb4",
+   "ok": true
+  },
+  {
+   "row": "leanvm",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "leanEthereum/leanVM",
+   "path": "README.md",
+   "commit": "59d879e6acdcfd9c000f0a36a2bf18e453482fb4",
+   "ok": true
+  },
+  {
+   "row": "leanvm",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "leanEthereum/leanVM",
+   "path": "README.md",
+   "commit": "59d879e6acdcfd9c000f0a36a2bf18e453482fb4",
+   "ok": true
+  },
+  {
+   "row": "leanvm",
+   "field": "evmVerifier",
+   "check": "quote",
+   "repo": "ethereum/sol-whir-p3",
+   "path": "README.md",
+   "commit": "b82359ec98e1e3c9f6f39ebf984e7aefb0eeb9be",
+   "ok": true
+  },
+  {
+   "row": "leanvm",
+   "field": "evmVerifier",
+   "check": "quote",
+   "repo": "zerc20io/zkLeanVM",
+   "path": "README.md",
+   "commit": "e03a00000bc436a902957b3f5593aba115e871fb",
+   "ok": true
+  },
+  {
+   "row": "leanvm",
+   "field": "evmVerifier",
+   "check": "quote",
+   "repo": "zerc20io/zkLeanVM",
+   "path": "README.md",
+   "commit": "e03a00000bc436a902957b3f5593aba115e871fb",
+   "ok": true
+  },
+  {
+   "row": "leanvm",
+   "field": "repository",
+   "check": "commit readable",
+   "repo": "leanEthereum/leanVM",
+   "path": "README.md",
+   "commit": "59d879e6acdcfd9c000f0a36a2bf18e453482fb4",
+   "ok": true
+  },
+  {
+   "row": "leanvm",
+   "field": "latestRelease",
+   "check": "tag commit and date",
+   "repo": "leanEthereum/leanVM",
+   "tag": "bindings-v0.23.0",
+   "ok": true
+  },
+  {
+   "row": "noir",
+   "field": "category",
+   "check": "quote",
+   "repo": "noir-lang/noir",
+   "path": "README.md",
+   "commit": "bb64d0a177238b6fba0ad40a2ea94adc126164f7",
+   "ok": true
+  },
+  {
+   "row": "noir",
+   "field": "creator",
+   "check": "quote",
+   "repo": "noir-lang/noir",
+   "path": "LICENSE-MIT",
+   "commit": "bb64d0a177238b6fba0ad40a2ea94adc126164f7",
+   "ok": true
+  },
+  {
+   "row": "noir",
+   "field": "license",
+   "check": "quote",
+   "repo": "noir-lang/noir",
+   "path": "README.md",
+   "commit": "bb64d0a177238b6fba0ad40a2ea94adc126164f7",
+   "ok": true
+  },
+  {
+   "row": "noir",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "noir-lang/noir",
+   "path": "README.md",
+   "commit": "bb64d0a177238b6fba0ad40a2ea94adc126164f7",
+   "ok": true
+  },
+  {
+   "row": "noir",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "noir-lang/noir",
+   "path": "README.md",
+   "commit": "bb64d0a177238b6fba0ad40a2ea94adc126164f7",
+   "ok": true
+  },
+  {
+   "row": "noir",
+   "field": "evmVerifier",
+   "check": "quote",
+   "repo": "AztecProtocol/aztec-packages",
+   "path": "barretenberg/docs/docs/index.md",
+   "commit": "10ed5e21d8871df437975aa34424c6ca71a7ec2c",
+   "ok": true
+  },
+  {
+   "row": "noir",
+   "field": "repository",
+   "check": "commit readable",
+   "repo": "noir-lang/noir",
+   "path": "README.md",
+   "commit": "bb64d0a177238b6fba0ad40a2ea94adc126164f7",
+   "ok": true
+  },
+  {
+   "row": "noir",
+   "field": "latestRelease",
+   "check": "tag commit and date",
+   "repo": "noir-lang/noir",
+   "tag": "v1.0.0",
+   "ok": true
+  },
+  {
+   "row": "openvm",
+   "field": "category",
+   "check": "quote",
+   "repo": "openvm-org/openvm",
+   "path": "README.md",
+   "commit": "df4e8c5cce33b31e103be78856a6cc66ed08e410",
+   "ok": true
+  },
+  {
+   "row": "openvm",
+   "field": "creator",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/projects/openvmprover/openvmprover.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "openvm",
+   "field": "license",
+   "check": "quote",
+   "repo": "openvm-org/openvm",
+   "path": "LICENSE-MIT",
+   "commit": "df4e8c5cce33b31e103be78856a6cc66ed08e410",
+   "ok": true
+  },
+  {
+   "row": "openvm",
+   "field": "license",
+   "check": "quote",
+   "repo": "openvm-org/openvm",
+   "path": "LICENSE-APACHE",
+   "commit": "df4e8c5cce33b31e103be78856a6cc66ed08e410",
+   "ok": true
+  },
+  {
+   "row": "openvm",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "openvm-org/openvm",
+   "path": "README.md",
+   "commit": "df4e8c5cce33b31e103be78856a6cc66ed08e410",
+   "ok": true
+  },
+  {
+   "row": "openvm",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "openvm-org/openvm",
+   "path": "README.md",
+   "commit": "df4e8c5cce33b31e103be78856a6cc66ed08e410",
+   "ok": true
+  },
+  {
+   "row": "openvm",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "openvm-org/openvm",
+   "path": "docs/crates/recursion/README.md",
+   "commit": "df4e8c5cce33b31e103be78856a6cc66ed08e410",
+   "ok": true
+  },
+  {
+   "row": "openvm",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "openvm-org/openvm",
+   "path": "docs/crates/recursion/README.md",
+   "commit": "df4e8c5cce33b31e103be78856a6cc66ed08e410",
+   "ok": true
+  },
+  {
+   "row": "openvm",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "openvm-org/openvm",
+   "path": "docs/crates/recursion/README.md",
+   "commit": "df4e8c5cce33b31e103be78856a6cc66ed08e410",
+   "ok": true
+  },
+  {
+   "row": "openvm",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "openvm-org/openvm",
+   "path": "docs/crates/recursion/README.md",
+   "commit": "df4e8c5cce33b31e103be78856a6cc66ed08e410",
+   "ok": true
+  },
+  {
+   "row": "openvm",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "openvm-org/openvm",
+   "path": "docs/crates/recursion/README.md",
+   "commit": "df4e8c5cce33b31e103be78856a6cc66ed08e410",
+   "ok": true
+  },
+  {
+   "row": "openvm",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/projects/openvmprover/openvmprover.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "openvm",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/projects/openvmprover/openvmprover.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "openvm",
+   "field": "trustedSetups",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/projects/openvmprover/openvmprover.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "openvm",
+   "field": "trustedSetups",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/common/zkCatalogTrustedSetups.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "openvm",
+   "field": "evmVerifier",
+   "check": "quote",
+   "repo": "openvm-org/openvm",
+   "path": "README.md",
+   "commit": "df4e8c5cce33b31e103be78856a6cc66ed08e410",
+   "ok": true
+  },
+  {
+   "row": "openvm",
+   "field": "ethbeatProject",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/projects/openvmprover/openvmprover.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "openvm",
+   "field": "ethbeatProject",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/projects/openvmprover/openvmprover.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "openvm",
+   "field": "repository",
+   "check": "commit readable",
+   "repo": "openvm-org/openvm",
+   "path": "README.md",
+   "commit": "df4e8c5cce33b31e103be78856a6cc66ed08e410",
+   "ok": true
+  },
+  {
+   "row": "openvm",
+   "field": "latestRelease",
+   "check": "tag commit and date",
+   "repo": "openvm-org/openvm",
+   "tag": "v2.1.0",
+   "ok": true
+  },
+  {
+   "row": "plonky3",
+   "field": "category",
+   "check": "quote",
+   "repo": "Plonky3/Plonky3",
+   "path": "README.md",
+   "commit": "0d803737b681774186cd283b1fd2d8e493655c82",
+   "ok": true
+  },
+  {
+   "row": "plonky3",
+   "field": "creator",
+   "check": "quote",
+   "repo": "Plonky3/Plonky3",
+   "path": "LICENSE-MIT",
+   "commit": "0d803737b681774186cd283b1fd2d8e493655c82",
+   "ok": true
+  },
+  {
+   "row": "plonky3",
+   "field": "license",
+   "check": "quote",
+   "repo": "Plonky3/Plonky3",
+   "path": "LICENSE-MIT",
+   "commit": "0d803737b681774186cd283b1fd2d8e493655c82",
+   "ok": true
+  },
+  {
+   "row": "plonky3",
+   "field": "license",
+   "check": "quote",
+   "repo": "Plonky3/Plonky3",
+   "path": "LICENSE-APACHE",
+   "commit": "0d803737b681774186cd283b1fd2d8e493655c82",
+   "ok": true
+  },
+  {
+   "row": "plonky3",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "Plonky3/Plonky3",
+   "path": "README.md",
+   "commit": "0d803737b681774186cd283b1fd2d8e493655c82",
+   "ok": true
+  },
+  {
+   "row": "plonky3",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "Plonky3/Plonky3",
+   "path": "README.md",
+   "commit": "0d803737b681774186cd283b1fd2d8e493655c82",
+   "ok": true
+  },
+  {
+   "row": "plonky3",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "Plonky3/Plonky3",
+   "path": "README.md",
+   "commit": "0d803737b681774186cd283b1fd2d8e493655c82",
+   "ok": true
+  },
+  {
+   "row": "plonky3",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "Plonky3/Plonky3",
+   "path": "README.md",
+   "commit": "0d803737b681774186cd283b1fd2d8e493655c82",
+   "ok": true
+  },
+  {
+   "row": "plonky3",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "Plonky3/Plonky3",
+   "path": "README.md",
+   "commit": "0d803737b681774186cd283b1fd2d8e493655c82",
+   "ok": true
+  },
+  {
+   "row": "plonky3",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "Plonky3/Plonky3",
+   "path": "README.md",
+   "commit": "0d803737b681774186cd283b1fd2d8e493655c82",
+   "ok": true
+  },
+  {
+   "row": "plonky3",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "Plonky3/Plonky3",
+   "path": "README.md",
+   "commit": "0d803737b681774186cd283b1fd2d8e493655c82",
+   "ok": true
+  },
+  {
+   "row": "plonky3",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "Plonky3/Plonky3",
+   "path": "README.md",
+   "commit": "0d803737b681774186cd283b1fd2d8e493655c82",
+   "ok": true
+  },
+  {
+   "row": "plonky3",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "Plonky3/Plonky3",
+   "path": "README.md",
+   "commit": "0d803737b681774186cd283b1fd2d8e493655c82",
+   "ok": true
+  },
+  {
+   "row": "plonky3",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "Plonky3/Plonky3",
+   "path": "README.md",
+   "commit": "0d803737b681774186cd283b1fd2d8e493655c82",
+   "ok": true
+  },
+  {
+   "row": "plonky3",
+   "field": "repository",
+   "check": "commit readable",
+   "repo": "Plonky3/Plonky3",
+   "path": "README.md",
+   "commit": "0d803737b681774186cd283b1fd2d8e493655c82",
+   "ok": true
+  },
+  {
+   "row": "plonky3",
+   "field": "latestRelease",
+   "check": "tag commit and date",
+   "repo": "Plonky3/Plonky3",
+   "tag": "p3-word-backend-v0.9.0-rc.2",
+   "ok": true
+  },
+  {
+   "row": "provekit",
+   "field": "category",
+   "check": "quote",
+   "repo": "worldfnd/provekit",
+   "path": "README.md",
+   "commit": "5ecf4c7987b35b33e9abd0f807b8e31804bbbc8f",
+   "ok": true
+  },
+  {
+   "row": "provekit",
+   "field": "creator",
+   "check": "quote",
+   "repo": "worldfnd/provekit",
+   "path": "LICENSE.md",
+   "commit": "5ecf4c7987b35b33e9abd0f807b8e31804bbbc8f",
+   "ok": true
+  },
+  {
+   "row": "provekit",
+   "field": "license",
+   "check": "quote",
+   "repo": "worldfnd/provekit",
+   "path": "LICENSE.md",
+   "commit": "5ecf4c7987b35b33e9abd0f807b8e31804bbbc8f",
+   "ok": true
+  },
+  {
+   "row": "provekit",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "worldfnd/provekit",
+   "path": "README.md",
+   "commit": "5ecf4c7987b35b33e9abd0f807b8e31804bbbc8f",
+   "ok": true
+  },
+  {
+   "row": "provekit",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "worldfnd/provekit",
+   "path": "README.md",
+   "commit": "5ecf4c7987b35b33e9abd0f807b8e31804bbbc8f",
+   "ok": true
+  },
+  {
+   "row": "provekit",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "worldfnd/provekit",
+   "path": "README.md",
+   "commit": "5ecf4c7987b35b33e9abd0f807b8e31804bbbc8f",
+   "ok": true
+  },
+  {
+   "row": "provekit",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "worldfnd/provekit",
+   "path": "README.md",
+   "commit": "5ecf4c7987b35b33e9abd0f807b8e31804bbbc8f",
+   "ok": true
+  },
+  {
+   "row": "provekit",
+   "field": "trustedSetups",
+   "check": "quote",
+   "repo": "worldfnd/provekit",
+   "path": "README.md",
+   "commit": "5ecf4c7987b35b33e9abd0f807b8e31804bbbc8f",
+   "ok": true
+  },
+  {
+   "row": "provekit",
+   "field": "evmVerifier",
+   "check": "quote",
+   "repo": "worldfnd/provekit",
+   "path": "README.md",
+   "commit": "5ecf4c7987b35b33e9abd0f807b8e31804bbbc8f",
+   "ok": true
+  },
+  {
+   "row": "provekit",
+   "field": "repository",
+   "check": "commit readable",
+   "repo": "worldfnd/provekit",
+   "path": "README.md",
+   "commit": "5ecf4c7987b35b33e9abd0f807b8e31804bbbc8f",
+   "ok": true
+  },
+  {
+   "row": "provekit",
+   "field": "latestRelease",
+   "check": "tag commit and date",
+   "repo": "worldfnd/provekit",
+   "tag": "v1.0.3",
+   "ok": true
+  },
+  {
+   "row": "risc0",
+   "field": "category",
+   "check": "quote",
+   "repo": "risc0/risc0",
+   "path": "README.md",
+   "commit": "6b4b78dca096e7689b38faebec56f19c48afdf29",
+   "ok": true
+  },
+  {
+   "row": "risc0",
+   "field": "creator",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/projects/risc0/risc0.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "risc0",
+   "field": "license",
+   "check": "quote",
+   "repo": "risc0/risc0",
+   "path": "LICENSE",
+   "commit": "6b4b78dca096e7689b38faebec56f19c48afdf29",
+   "ok": true
+  },
+  {
+   "row": "risc0",
+   "field": "license",
+   "check": "quote",
+   "repo": "risc0/risc0",
+   "path": "LICENSE",
+   "commit": "6b4b78dca096e7689b38faebec56f19c48afdf29",
+   "ok": true
+  },
+  {
+   "row": "risc0",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "risc0/risc0",
+   "path": "README.md",
+   "commit": "6b4b78dca096e7689b38faebec56f19c48afdf29",
+   "ok": true
+  },
+  {
+   "row": "risc0",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "risc0/risc0",
+   "path": "README.md",
+   "commit": "6b4b78dca096e7689b38faebec56f19c48afdf29",
+   "ok": true
+  },
+  {
+   "row": "risc0",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "risc0/risc0",
+   "path": "risc0/core/src/field/baby_bear.rs",
+   "commit": "6b4b78dca096e7689b38faebec56f19c48afdf29",
+   "ok": true
+  },
+  {
+   "row": "risc0",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/projects/risc0/risc0.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "risc0",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/projects/risc0/risc0.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "risc0",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/projects/risc0/risc0.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "risc0",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/projects/risc0/risc0.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "risc0",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/projects/risc0/risc0.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "risc0",
+   "field": "trustedSetups",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/projects/risc0/risc0.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "risc0",
+   "field": "trustedSetups",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/common/zkCatalogTrustedSetups.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "risc0",
+   "field": "evmVerifier",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/projects/risc0/risc0.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "risc0",
+   "field": "evmVerifier",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/projects/risc0/risc0.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "risc0",
+   "field": "ethbeatProject",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/projects/risc0/risc0.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "risc0",
+   "field": "ethbeatProject",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/projects/risc0/risc0.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "risc0",
+   "field": "repository",
+   "check": "commit readable",
+   "repo": "risc0/risc0",
+   "path": "README.md",
+   "commit": "6b4b78dca096e7689b38faebec56f19c48afdf29",
+   "ok": true
+  },
+  {
+   "row": "risc0",
+   "field": "latestRelease",
+   "check": "tag commit and date",
+   "repo": "risc0/risc0",
+   "tag": "v3.1.0",
+   "ok": true
+  },
+  {
+   "row": "snarkjs",
+   "field": "category",
+   "check": "quote",
+   "repo": "iden3/snarkjs",
+   "path": "README.md",
+   "commit": "f4f9035fdc5468148c67a88b0cc7ae5517d60fca",
+   "ok": true
+  },
+  {
+   "row": "snarkjs",
+   "field": "creator",
+   "check": "quote",
+   "repo": "iden3/snarkjs",
+   "path": "README.md",
+   "commit": "f4f9035fdc5468148c67a88b0cc7ae5517d60fca",
+   "ok": true
+  },
+  {
+   "row": "snarkjs",
+   "field": "license",
+   "check": "quote",
+   "repo": "iden3/snarkjs",
+   "path": "COPYING",
+   "commit": "f4f9035fdc5468148c67a88b0cc7ae5517d60fca",
+   "ok": true
+  },
+  {
+   "row": "snarkjs",
+   "field": "license",
+   "check": "quote",
+   "repo": "iden3/snarkjs",
+   "path": "COPYING",
+   "commit": "f4f9035fdc5468148c67a88b0cc7ae5517d60fca",
+   "ok": true
+  },
+  {
+   "row": "snarkjs",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "iden3/snarkjs",
+   "path": "README.md",
+   "commit": "f4f9035fdc5468148c67a88b0cc7ae5517d60fca",
+   "ok": true
+  },
+  {
+   "row": "snarkjs",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "iden3/snarkjs",
+   "path": "README.md",
+   "commit": "f4f9035fdc5468148c67a88b0cc7ae5517d60fca",
+   "ok": true
+  },
+  {
+   "row": "snarkjs",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "iden3/snarkjs",
+   "path": "README.md",
+   "commit": "f4f9035fdc5468148c67a88b0cc7ae5517d60fca",
+   "ok": true
+  },
+  {
+   "row": "snarkjs",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "iden3/snarkjs",
+   "path": "README.md",
+   "commit": "f4f9035fdc5468148c67a88b0cc7ae5517d60fca",
+   "ok": true
+  },
+  {
+   "row": "snarkjs",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "iden3/snarkjs",
+   "path": "README.md",
+   "commit": "f4f9035fdc5468148c67a88b0cc7ae5517d60fca",
+   "ok": true
+  },
+  {
+   "row": "snarkjs",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "iden3/snarkjs",
+   "path": "README.md",
+   "commit": "f4f9035fdc5468148c67a88b0cc7ae5517d60fca",
+   "ok": true
+  },
+  {
+   "row": "snarkjs",
+   "field": "trustedSetups",
+   "check": "quote",
+   "repo": "iden3/snarkjs",
+   "path": "README.md",
+   "commit": "f4f9035fdc5468148c67a88b0cc7ae5517d60fca",
+   "ok": true
+  },
+  {
+   "row": "snarkjs",
+   "field": "evmVerifier",
+   "check": "quote",
+   "repo": "iden3/snarkjs",
+   "path": "README.md",
+   "commit": "f4f9035fdc5468148c67a88b0cc7ae5517d60fca",
+   "ok": true
+  },
+  {
+   "row": "snarkjs",
+   "field": "repository",
+   "check": "commit readable",
+   "repo": "iden3/snarkjs",
+   "path": "README.md",
+   "commit": "f4f9035fdc5468148c67a88b0cc7ae5517d60fca",
+   "ok": true
+  },
+  {
+   "row": "snarkjs",
+   "field": "latestRelease",
+   "check": "tag commit and date",
+   "repo": "iden3/snarkjs",
+   "tag": "v0.7.6",
+   "ok": true
+  },
+  {
+   "row": "sp1",
+   "field": "category",
+   "check": "quote",
+   "repo": "succinctlabs/sp1",
+   "path": "README.md",
+   "commit": "2a6e3f3bf48423192a1dd5facfbbae7acec2a151",
+   "ok": true
+  },
+  {
+   "row": "sp1",
+   "field": "creator",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/projects/sp1hypercube/sp1hypercube.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "sp1",
+   "field": "license",
+   "check": "quote",
+   "repo": "succinctlabs/sp1",
+   "path": "LICENSE-MIT",
+   "commit": "2a6e3f3bf48423192a1dd5facfbbae7acec2a151",
+   "ok": true
+  },
+  {
+   "row": "sp1",
+   "field": "license",
+   "check": "quote",
+   "repo": "succinctlabs/sp1",
+   "path": "LICENSE-APACHE",
+   "commit": "2a6e3f3bf48423192a1dd5facfbbae7acec2a151",
+   "ok": true
+  },
+  {
+   "row": "sp1",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "succinctlabs/sp1",
+   "path": "README.md",
+   "commit": "2a6e3f3bf48423192a1dd5facfbbae7acec2a151",
+   "ok": true
+  },
+  {
+   "row": "sp1",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "succinctlabs/sp1",
+   "path": "slop/crates/koala-bear/README.md",
+   "commit": "2a6e3f3bf48423192a1dd5facfbbae7acec2a151",
+   "ok": true
+  },
+  {
+   "row": "sp1",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "succinctlabs/sp1",
+   "path": "crates/prover/CIRCUITS.md",
+   "commit": "2a6e3f3bf48423192a1dd5facfbbae7acec2a151",
+   "ok": true
+  },
+  {
+   "row": "sp1",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "succinctlabs/sp1",
+   "path": "crates/verifier/README.md",
+   "commit": "2a6e3f3bf48423192a1dd5facfbbae7acec2a151",
+   "ok": true
+  },
+  {
+   "row": "sp1",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "succinctlabs/sp1",
+   "path": "crates/verifier/README.md",
+   "commit": "2a6e3f3bf48423192a1dd5facfbbae7acec2a151",
+   "ok": true
+  },
+  {
+   "row": "sp1",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/projects/sp1hypercube/sp1hypercube.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "sp1",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/projects/sp1hypercube/sp1hypercube.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "sp1",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/projects/sp1hypercube/sp1hypercube.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "sp1",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/projects/sp1hypercube/sp1hypercube.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "sp1",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/projects/sp1hypercube/sp1hypercube.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "sp1",
+   "field": "trustedSetups",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/projects/sp1hypercube/sp1hypercube.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "sp1",
+   "field": "trustedSetups",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/projects/sp1hypercube/sp1hypercube.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "sp1",
+   "field": "trustedSetups",
+   "check": "quote",
+   "repo": "succinctlabs/sp1",
+   "path": "crates/prover/CIRCUITS.md",
+   "commit": "2a6e3f3bf48423192a1dd5facfbbae7acec2a151",
+   "ok": true
+  },
+  {
+   "row": "sp1",
+   "field": "evmVerifier",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/projects/sp1hypercube/sp1hypercube.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "sp1",
+   "field": "evmVerifier",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/projects/sp1hypercube/sp1hypercube.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "sp1",
+   "field": "ethbeatProject",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/projects/sp1hypercube/sp1hypercube.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "sp1",
+   "field": "ethbeatProject",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/projects/sp1hypercube/sp1hypercube.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "sp1",
+   "field": "repository",
+   "check": "commit readable",
+   "repo": "succinctlabs/sp1",
+   "path": "README.md",
+   "commit": "2a6e3f3bf48423192a1dd5facfbbae7acec2a151",
+   "ok": true
+  },
+  {
+   "row": "sp1",
+   "field": "latestRelease",
+   "check": "tag commit and date",
+   "repo": "succinctlabs/sp1",
+   "tag": "v6.10.0",
+   "ok": true
+  },
+  {
+   "row": "stwo",
+   "field": "category",
+   "check": "quote",
+   "repo": "starkware-libs/stwo",
+   "path": "README.md",
+   "commit": "d5a6afa9be3bea86032156401d37c079ddd3204d",
+   "ok": true
+  },
+  {
+   "row": "stwo",
+   "field": "creator",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/projects/stwo/stwo.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "stwo",
+   "field": "repository",
+   "check": "quote",
+   "repo": "starkware-libs/stwo",
+   "path": "README.md",
+   "commit": "d5a6afa9be3bea86032156401d37c079ddd3204d",
+   "ok": true
+  },
+  {
+   "row": "stwo",
+   "field": "license",
+   "check": "quote",
+   "repo": "starkware-libs/stwo",
+   "path": "LICENSE",
+   "commit": "d5a6afa9be3bea86032156401d37c079ddd3204d",
+   "ok": true
+  },
+  {
+   "row": "stwo",
+   "field": "license",
+   "check": "quote",
+   "repo": "starkware-libs/stwo",
+   "path": "LICENSE",
+   "commit": "d5a6afa9be3bea86032156401d37c079ddd3204d",
+   "ok": true
+  },
+  {
+   "row": "stwo",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "starkware-libs/stwo",
+   "path": "README.md",
+   "commit": "d5a6afa9be3bea86032156401d37c079ddd3204d",
+   "ok": true
+  },
+  {
+   "row": "stwo",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "starkware-libs/stwo",
+   "path": "README.md",
+   "commit": "d5a6afa9be3bea86032156401d37c079ddd3204d",
+   "ok": true
+  },
+  {
+   "row": "stwo",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "starkware-libs/stwo",
+   "path": "README.md",
+   "commit": "d5a6afa9be3bea86032156401d37c079ddd3204d",
+   "ok": true
+  },
+  {
+   "row": "stwo",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/projects/stwo/stwo.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "stwo",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/projects/stwo/stwo.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "stwo",
+   "field": "trustedSetups",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/projects/stwo/stwo.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "stwo",
+   "field": "evmVerifier",
+   "check": "quote",
+   "repo": "starkware-libs/stwo",
+   "path": "README.md",
+   "commit": "d5a6afa9be3bea86032156401d37c079ddd3204d",
+   "ok": true
+  },
+  {
+   "row": "stwo",
+   "field": "evmVerifier",
+   "check": "quote",
+   "repo": "starkware-libs/stwo",
+   "path": "README.md",
+   "commit": "d5a6afa9be3bea86032156401d37c079ddd3204d",
+   "ok": true
+  },
+  {
+   "row": "stwo",
+   "field": "ethbeatProject",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/projects/stwo/stwo.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "stwo",
+   "field": "ethbeatProject",
+   "check": "quote",
+   "repo": "l2beat/l2beat",
+   "path": "packages/config/src/projects/stwo/stwo.ts",
+   "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+   "ok": true
+  },
+  {
+   "row": "stwo",
+   "field": "repository",
+   "check": "commit readable",
+   "repo": "starkware-libs/stwo",
+   "path": "README.md",
+   "commit": "d5a6afa9be3bea86032156401d37c079ddd3204d",
+   "ok": true
+  },
+  {
+   "row": "stwo",
+   "field": "latestRelease",
+   "check": "tag commit and date",
+   "repo": "starkware-libs/stwo",
+   "tag": "v1.0.0",
+   "ok": true
+  },
+  {
+   "row": "whir",
+   "field": "category",
+   "check": "quote",
+   "repo": "worldfnd/whir",
+   "path": "README.md",
+   "commit": "ab4f564c56f52dea72c2afbebbab0853cd20a85f",
+   "ok": true
+  },
+  {
+   "row": "whir",
+   "field": "creator",
+   "check": "quote",
+   "repo": "worldfnd/whir",
+   "path": "LICENSE-MIT",
+   "commit": "ab4f564c56f52dea72c2afbebbab0853cd20a85f",
+   "ok": true
+  },
+  {
+   "row": "whir",
+   "field": "license",
+   "check": "quote",
+   "repo": "worldfnd/whir",
+   "path": "LICENSE-MIT",
+   "commit": "ab4f564c56f52dea72c2afbebbab0853cd20a85f",
+   "ok": true
+  },
+  {
+   "row": "whir",
+   "field": "license",
+   "check": "quote",
+   "repo": "worldfnd/whir",
+   "path": "LICENSE-APACHE",
+   "commit": "ab4f564c56f52dea72c2afbebbab0853cd20a85f",
+   "ok": true
+  },
+  {
+   "row": "whir",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "worldfnd/whir",
+   "path": "README.md",
+   "commit": "ab4f564c56f52dea72c2afbebbab0853cd20a85f",
+   "ok": true
+  },
+  {
+   "row": "whir",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "worldfnd/whir",
+   "path": "README.md",
+   "commit": "ab4f564c56f52dea72c2afbebbab0853cd20a85f",
+   "ok": true
+  },
+  {
+   "row": "whir",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "worldfnd/whir",
+   "path": "README.md",
+   "commit": "ab4f564c56f52dea72c2afbebbab0853cd20a85f",
+   "ok": true
+  },
+  {
+   "row": "whir",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "worldfnd/whir",
+   "path": "README.md",
+   "commit": "ab4f564c56f52dea72c2afbebbab0853cd20a85f",
+   "ok": true
+  },
+  {
+   "row": "whir",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "worldfnd/whir",
+   "path": "README.md",
+   "commit": "ab4f564c56f52dea72c2afbebbab0853cd20a85f",
+   "ok": true
+  },
+  {
+   "row": "whir",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "worldfnd/whir",
+   "path": "README.md",
+   "commit": "ab4f564c56f52dea72c2afbebbab0853cd20a85f",
+   "ok": true
+  },
+  {
+   "row": "whir",
+   "field": "repository",
+   "check": "commit readable",
+   "repo": "worldfnd/whir",
+   "path": "README.md",
+   "commit": "ab4f564c56f52dea72c2afbebbab0853cd20a85f",
+   "ok": true
+  },
+  {
+   "row": "whir",
+   "field": "latestRelease",
+   "check": "tag commit and date",
+   "repo": "worldfnd/whir",
+   "tag": "provekit-whir-v0.2.0",
+   "ok": true
+  },
+  {
+   "row": "ziren",
+   "field": "category",
+   "check": "quote",
+   "repo": "ProjectZKM/Ziren",
+   "path": "README.md",
+   "commit": "7d69506d931dd64bfa534d32cc3346c7c39ec21d",
+   "ok": true
+  },
+  {
+   "row": "ziren",
+   "field": "creator",
+   "check": "quote",
+   "repo": "ProjectZKM/Ziren",
+   "path": "LICENSE-MIT",
+   "commit": "7d69506d931dd64bfa534d32cc3346c7c39ec21d",
+   "ok": true
+  },
+  {
+   "row": "ziren",
+   "field": "license",
+   "check": "quote",
+   "repo": "ProjectZKM/Ziren",
+   "path": "LICENSE-MIT",
+   "commit": "7d69506d931dd64bfa534d32cc3346c7c39ec21d",
+   "ok": true
+  },
+  {
+   "row": "ziren",
+   "field": "license",
+   "check": "quote",
+   "repo": "ProjectZKM/Ziren",
+   "path": "LICENSE-APACHE",
+   "commit": "7d69506d931dd64bfa534d32cc3346c7c39ec21d",
+   "ok": true
+  },
+  {
+   "row": "ziren",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "ProjectZKM/Ziren",
+   "path": "docs/src/introduction/overview.md",
+   "commit": "7d69506d931dd64bfa534d32cc3346c7c39ec21d",
+   "ok": true
+  },
+  {
+   "row": "ziren",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "ProjectZKM/Ziren",
+   "path": "docs/src/introduction/overview.md",
+   "commit": "7d69506d931dd64bfa534d32cc3346c7c39ec21d",
+   "ok": true
+  },
+  {
+   "row": "ziren",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "ProjectZKM/Ziren",
+   "path": "docs/src/introduction/overview.md",
+   "commit": "7d69506d931dd64bfa534d32cc3346c7c39ec21d",
+   "ok": true
+  },
+  {
+   "row": "ziren",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "ProjectZKM/Ziren",
+   "path": "docs/src/design/stark.md",
+   "commit": "7d69506d931dd64bfa534d32cc3346c7c39ec21d",
+   "ok": true
+  },
+  {
+   "row": "ziren",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "ProjectZKM/Ziren",
+   "path": "docs/src/introduction/overview.md",
+   "commit": "7d69506d931dd64bfa534d32cc3346c7c39ec21d",
+   "ok": true
+  },
+  {
+   "row": "ziren",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "ProjectZKM/Ziren",
+   "path": "docs/src/design/stark.md",
+   "commit": "7d69506d931dd64bfa534d32cc3346c7c39ec21d",
+   "ok": true
+  },
+  {
+   "row": "ziren",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "ProjectZKM/Ziren",
+   "path": "docs/src/introduction/overview.md",
+   "commit": "7d69506d931dd64bfa534d32cc3346c7c39ec21d",
+   "ok": true
+  },
+  {
+   "row": "ziren",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "ProjectZKM/Ziren",
+   "path": "README.md",
+   "commit": "7d69506d931dd64bfa534d32cc3346c7c39ec21d",
+   "ok": true
+  },
+  {
+   "row": "ziren",
+   "field": "trustedSetups",
+   "check": "quote",
+   "repo": "ProjectZKM/Ziren",
+   "path": "docs/src/introduction/overview.md",
+   "commit": "7d69506d931dd64bfa534d32cc3346c7c39ec21d",
+   "ok": true
+  },
+  {
+   "row": "ziren",
+   "field": "evmVerifier",
+   "check": "quote",
+   "repo": "ProjectZKM/Ziren",
+   "path": "docs/src/introduction/overview.md",
+   "commit": "7d69506d931dd64bfa534d32cc3346c7c39ec21d",
+   "ok": true
+  },
+  {
+   "row": "ziren",
+   "field": "repository",
+   "check": "commit readable",
+   "repo": "ProjectZKM/Ziren",
+   "path": "README.md",
+   "commit": "7d69506d931dd64bfa534d32cc3346c7c39ec21d",
+   "ok": true
+  },
+  {
+   "row": "ziren",
+   "field": "latestRelease",
+   "check": "tag commit and date",
+   "repo": "ProjectZKM/Ziren",
+   "tag": "v2.1.0",
+   "ok": true
+  },
+  {
+   "row": "zisk",
+   "field": "category",
+   "check": "quote",
+   "repo": "0xPolygonHermez/zisk",
+   "path": "README.md",
+   "commit": "177ba88fd2d3ee96f52b21cef0047080515dc30b",
+   "ok": true
+  },
+  {
+   "row": "zisk",
+   "field": "creator",
+   "check": "quote",
+   "repo": "0xPolygonHermez/zisk",
+   "path": "README.md",
+   "commit": "177ba88fd2d3ee96f52b21cef0047080515dc30b",
+   "ok": true
+  },
+  {
+   "row": "zisk",
+   "field": "license",
+   "check": "quote",
+   "repo": "0xPolygonHermez/zisk",
+   "path": "README.md",
+   "commit": "177ba88fd2d3ee96f52b21cef0047080515dc30b",
+   "ok": true
+  },
+  {
+   "row": "zisk",
+   "field": "license",
+   "check": "quote",
+   "repo": "0xPolygonHermez/zisk",
+   "path": "README.md",
+   "commit": "177ba88fd2d3ee96f52b21cef0047080515dc30b",
+   "ok": true
+  },
+  {
+   "row": "zisk",
+   "field": "license",
+   "check": "quote",
+   "repo": "0xPolygonHermez/zisk",
+   "path": "README.md",
+   "commit": "177ba88fd2d3ee96f52b21cef0047080515dc30b",
+   "ok": true
+  },
+  {
+   "row": "zisk",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "0xPolygonHermez/zisk",
+   "path": "book/developer/intro.md",
+   "commit": "177ba88fd2d3ee96f52b21cef0047080515dc30b",
+   "ok": true
+  },
+  {
+   "row": "zisk",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "0xPolygonHermez/zisk",
+   "path": "book/developer/intro.md",
+   "commit": "177ba88fd2d3ee96f52b21cef0047080515dc30b",
+   "ok": true
+  },
+  {
+   "row": "zisk",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "0xPolygonHermez/zisk",
+   "path": "README.md",
+   "commit": "177ba88fd2d3ee96f52b21cef0047080515dc30b",
+   "ok": true
+  },
+  {
+   "row": "zisk",
+   "field": "proofSystemInfo",
+   "check": "quote",
+   "repo": "0xPolygonHermez/zisk",
+   "path": "book/introduction.md",
+   "commit": "177ba88fd2d3ee96f52b21cef0047080515dc30b",
+   "ok": true
+  },
+  {
+   "row": "zisk",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "0xPolygonHermez/zisk",
+   "path": "book/developer/intro.md",
+   "commit": "177ba88fd2d3ee96f52b21cef0047080515dc30b",
+   "ok": true
+  },
+  {
+   "row": "zisk",
+   "field": "techStack",
+   "check": "quote",
+   "repo": "0xPolygonHermez/zisk",
+   "path": "book/developer/intro.md",
+   "commit": "177ba88fd2d3ee96f52b21cef0047080515dc30b",
+   "ok": true
+  },
+  {
+   "row": "zisk",
+   "field": "repository",
+   "check": "commit readable",
+   "repo": "0xPolygonHermez/zisk",
+   "path": "README.md",
+   "commit": "177ba88fd2d3ee96f52b21cef0047080515dc30b",
+   "ok": true
+  },
+  {
+   "row": "zisk",
+   "field": "latestRelease",
+   "check": "tag commit and date",
+   "repo": "0xPolygonHermez/zisk",
+   "tag": "v1.4.0-alpha",
+   "ok": true
+  }
+ ]
+}

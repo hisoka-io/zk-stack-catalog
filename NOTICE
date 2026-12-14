@@ -1,0 +1,33 @@
+zk-stack-catalog
+Copyright 2026 The zk-stack-catalog authors. Licensed under MIT OR Apache-2.0 (see LICENSE).
+
+This dataset reuses, with credit:
+
+- ETHBEAT ZK Catalog (formerly L2BEAT), https://github.com/l2beat/l2beat at commit
+  882089cd21ff9bc915712572293af67a716cacbf, MIT License, Copyright (c) L2BEAT Sp. z o.o.
+  Reused: the field names of ProjectZkCatalogInfo (packages/config/src/types.ts), the tag types, ids and names of
+  packages/config/src/common/zkCatalogTags.ts (copied into schema/vocabulary.json), the ids and names of trusted
+  setups in packages/config/src/common/zkCatalogTrustedSetups.ts (some descriptions paraphrased), and short quotes
+  from the project files cited per fact. The MIT License requires this notice:
+
+    Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated
+    documentation files (the "Software"), to deal in the Software without restriction, including without
+    limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the
+    Software, and to permit persons to whom the Software is furnished to do so, subject to the following
+    conditions: The above copyright notice and this permission notice shall be included in all copies or
+    substantial portions of the Software.
+
+    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
+    TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL
+    THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF
+    CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+    DEALINGS IN THE SOFTWARE.
+
+- eth-verifier-costs (companion dataset, MIT OR Apache-2.0, Copyright 2026 The eth-verifier-costs authors),
+  https://github.com/hisoka-io/eth-verifier-costs at commit bbcf4ae47ab5f8ac794617bbb913edb48c31648f: the verifier gas rows in
+  data/gas/eth-verifier-costs.json (numbers, scope and system text, unchanged; on the 8 rows listed in
+  data/gas/own-work.json the project text comes from that file). Its rows name their own upstream sources.
+
+- Short quotes from the repositories listed in SOURCES.md, each cited with repository, path and commit in the
+  row's provenance, used as citations under each repository's licence. No code from those repositories is copied.
+  snarkjs is GPL-3.0: its row quotes its README and COPYING and copies no code.

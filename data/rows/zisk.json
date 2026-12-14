@@ -1,0 +1,173 @@
+{
+ "id": "zisk",
+ "name": "ZisK",
+ "fields": {
+  "category": {
+   "value": "zkvm",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/0xPolygonHermez/zisk/blob/177ba88fd2d3ee96f52b21cef0047080515dc30b/README.md",
+    "commit": "177ba88fd2d3ee96f52b21cef0047080515dc30b",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "zkVM (Zero-Knowledge Virtual Machine) developed by Polygon"
+     }
+    ]
+   }
+  },
+  "creator": {
+   "value": "Polygon",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/0xPolygonHermez/zisk/blob/177ba88fd2d3ee96f52b21cef0047080515dc30b/README.md",
+    "commit": "177ba88fd2d3ee96f52b21cef0047080515dc30b",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "developed by Polygon"
+     }
+    ]
+   }
+  },
+  "repository": {
+   "value": "https://github.com/0xPolygonHermez/zisk",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/0xPolygonHermez/zisk",
+    "commit": "177ba88fd2d3ee96f52b21cef0047080515dc30b",
+    "checkedOn": "2026-12-14",
+    "note": "Default branch main; commit is its head on the check date, and every quote below without its own commit is read at this commit."
+   }
+  },
+  "license": {
+   "value": "MIT OR Apache-2.0",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/0xPolygonHermez/zisk/blob/177ba88fd2d3ee96f52b21cef0047080515dc30b/README.md",
+    "commit": "177ba88fd2d3ee96f52b21cef0047080515dc30b",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "You may choose either license at your discretion."
+     },
+     {
+      "path": "README.md",
+      "text": "The Apache License, Version 2.0 (see LICENSE-APACHE"
+     },
+     {
+      "path": "README.md",
+      "text": "The MIT License (see LICENSE-MIT"
+     }
+    ]
+   }
+  },
+  "latestRelease": {
+   "value": {
+    "tag": "v1.4.0-alpha",
+    "publishedAt": "2026-10-29"
+   },
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/0xPolygonHermez/zisk/releases/tag/v1.4.0-alpha",
+    "commit": "64a1f1664184e76053686745d50c6b9aaa51b034",
+    "checkedOn": "2026-12-14",
+    "note": "GitHub releases API, latest release; commit is the commit the tag points to."
+   }
+  },
+  "proofSystemInfo": {
+   "value": "zkVM that proves execution of RISC-V programs (64-bit registers, I, M and A extensions among others), with Rust as the primary language; builds on Polygon zkEVM and Plonky3 technology.",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/0xPolygonHermez/zisk/blob/177ba88fd2d3ee96f52b21cef0047080515dc30b/book/developer/intro.md",
+    "commit": "177ba88fd2d3ee96f52b21cef0047080515dc30b",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "book/developer/intro.md",
+      "text": "It uses 64-bit registers and operations"
+     },
+     {
+      "path": "book/developer/intro.md",
+      "text": "It supports the following RISC-V extensions:"
+     },
+     {
+      "path": "README.md",
+      "text": "with Rust as its primary language for writing provable programs"
+     },
+     {
+      "path": "book/introduction.md",
+      "text": "backed by Polygon zkEVM and Plonky3 technology."
+     }
+    ]
+   }
+  },
+  "techStack": {
+   "value": {
+    "core": [
+     "STARK.ZisK",
+     "ISA.RISCV64"
+    ]
+   },
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/0xPolygonHermez/zisk/blob/177ba88fd2d3ee96f52b21cef0047080515dc30b/book/developer/intro.md",
+    "commit": "177ba88fd2d3ee96f52b21cef0047080515dc30b",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "book/developer/intro.md",
+      "text": "It uses 64-bit registers and operations"
+     },
+     {
+      "path": "book/developer/intro.md",
+      "text": "It supports the following RISC-V extensions:"
+     }
+    ]
+   }
+  },
+  "trustedSetups": {
+   "value": [],
+   "provenance": {
+    "tag": "INFERRED",
+    "source": "https://github.com/0xPolygonHermez/zisk/blob/177ba88fd2d3ee96f52b21cef0047080515dc30b/README.md",
+    "commit": "177ba88fd2d3ee96f52b21cef0047080515dc30b",
+    "checkedOn": "2026-12-14",
+    "reasoning": "The README and book introduction name no setup ceremony."
+   }
+  },
+  "evmVerifier": {
+   "value": "Unstated in the README at the pinned commit",
+   "provenance": {
+    "tag": "INFERRED",
+    "source": "https://github.com/0xPolygonHermez/zisk/blob/177ba88fd2d3ee96f52b21cef0047080515dc30b/README.md",
+    "commit": "177ba88fd2d3ee96f52b21cef0047080515dc30b",
+    "checkedOn": "2026-12-14",
+    "reasoning": "The README describes the prover and verifier in their host language and names no EVM verifier."
+   }
+  },
+  "ethbeatProject": {
+   "value": null,
+   "provenance": {
+    "tag": "INFERRED",
+    "source": "https://github.com/l2beat/l2beat/tree/882089cd21ff9bc915712572293af67a716cacbf/packages/config/src/projects",
+    "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+    "checkedOn": "2026-12-14",
+    "reasoning": "ETHBEAT lists deployed proving systems; this stack has no zkCatalogInfo entry of its own. Searched packages/config/src/projects for zkCatalogInfo: 26 files, none for this stack."
+   }
+  },
+  "gas": {
+   "value": [],
+   "provenance": {
+    "tag": "READ",
+    "source": "eth-verifier-costs:rows/table.json",
+    "commit": "bbcf4ae47ab5f8ac794617bbb913edb48c31648f",
+    "checkedOn": "2026-12-14",
+    "note": "No row of eth-verifier-costs at this commit measures this stack."
+   }
+  }
+ }
+}

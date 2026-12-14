@@ -1,0 +1,2 @@
+# Canary denylist used by tests/plant-check.sh to show the denylist mechanism fails a planted term.
+\bzzcanaryterm\b

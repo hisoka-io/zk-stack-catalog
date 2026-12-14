@@ -1,0 +1,233 @@
+{
+ "repos": {
+  "0xPolygonHermez/zisk": {
+   "archived": false,
+   "defaultBranch": "main",
+   "head": "177ba88fd2d3ee96f52b21cef0047080515dc30b",
+   "latestRelease": {
+    "commit": "64a1f1664184e76053686745d50c6b9aaa51b034",
+    "publishedAt": "2026-10-29",
+    "tag": "v1.4.0-alpha"
+   },
+   "licenseDetected": "NOASSERTION",
+   "repo": "0xPolygonHermez/zisk"
+  },
+  "AztecProtocol/aztec-packages": {
+   "archived": false,
+   "defaultBranch": "next",
+   "head": "10ed5e21d8871df437975aa34424c6ca71a7ec2c",
+   "latestRelease": {
+    "commit": "6595672787600ce14bb6dd0dd612b2ae6219b061",
+    "publishedAt": "2026-11-19",
+    "tag": "v6.1.0"
+   },
+   "licenseDetected": "Apache-2.0",
+   "repo": "AztecProtocol/aztec-packages"
+  },
+  "Consensys-Incorporated/gnark": {
+   "archived": false,
+   "defaultBranch": "master",
+   "head": "6ed008a4d979a49cb030de8a16e3e484553fb36f",
+   "latestRelease": {
+    "commit": "6c651a19662077489e8ac7a4b356d05a45a2ca46",
+    "publishedAt": "2026-11-09",
+    "tag": "v0.16.5"
+   },
+   "licenseDetected": "Apache-2.0",
+   "repo": "Consensys-Incorporated/gnark"
+  },
+  "Plonky3/Plonky3": {
+   "archived": false,
+   "defaultBranch": "main",
+   "head": "0d803737b681774186cd283b1fd2d8e493655c82",
+   "latestRelease": {
+    "commit": "fe5e46d755b8a7d9069778361e21b33e5978b377",
+    "publishedAt": "2026-10-16",
+    "tag": "p3-word-backend-v0.9.0-rc.2"
+   },
+   "licenseDetected": "NOASSERTION",
+   "repo": "Plonky3/Plonky3"
+  },
+  "ProjectZKM/Ziren": {
+   "archived": false,
+   "defaultBranch": "main",
+   "head": "7d69506d931dd64bfa534d32cc3346c7c39ec21d",
+   "latestRelease": {
+    "commit": "2f67b736b8336856f738acffeaad8a4ad32e76cc",
+    "publishedAt": "2026-12-10",
+    "tag": "v2.1.0"
+   },
+   "licenseDetected": "NOASSERTION",
+   "repo": "ProjectZKM/Ziren"
+  },
+  "a16z/jolt": {
+   "archived": false,
+   "defaultBranch": "main",
+   "head": "1e49987494d398dc2b340bb912dec379bc7d6e6d",
+   "latestRelease": null,
+   "licenseDetected": "NOASSERTION",
+   "repo": "a16z/jolt"
+  },
+  "arkworks-rs/groth16": {
+   "archived": false,
+   "defaultBranch": "master",
+   "head": "8f0904a7d7a2c8945bf770bdd3c2081e0be1941a",
+   "latestRelease": {
+    "commit": "96ea45764af76323f036ad7fb9cbabf6979f3a50",
+    "publishedAt": "2021-06-06",
+    "tag": "v0.3.0"
+   },
+   "licenseDetected": "NOASSERTION",
+   "repo": "arkworks-rs/groth16"
+  },
+  "binius-zk/binius64": {
+   "archived": false,
+   "defaultBranch": "main",
+   "head": "487127b4af96f5d0c0bf2c960fcd0c706ef13b11",
+   "latestRelease": null,
+   "licenseDetected": "MIT",
+   "repo": "binius-zk/binius64"
+  },
+  "iden3/snarkjs": {
+   "archived": false,
+   "defaultBranch": "master",
+   "head": "f4f9035fdc5468148c67a88b0cc7ae5517d60fca",
+   "latestRelease": {
+    "commit": "9a8f1c0083d18b9b5e18f526cfd729e7259423be",
+    "publishedAt": "2026-01-26",
+    "tag": "v0.7.6"
+   },
+   "licenseDetected": "GPL-3.0",
+   "repo": "iden3/snarkjs"
+  },
+  "leanEthereum/leanVM": {
+   "archived": false,
+   "defaultBranch": "main",
+   "head": "59d879e6acdcfd9c000f0a36a2bf18e453482fb4",
+   "latestRelease": {
+    "commit": "549c90a78fec7eb4a74efc0d5b986fc7f69eac06",
+    "publishedAt": "2026-12-11",
+    "tag": "bindings-v0.23.0"
+   },
+   "licenseDetected": "NOASSERTION",
+   "repo": "leanEthereum/leanVM"
+  },
+  "matter-labs/zksync-airbender": {
+   "archived": false,
+   "defaultBranch": "main",
+   "head": "0decdcdb515e3db01178bf20aac20c18ea6168e2",
+   "latestRelease": {
+    "commit": "b93c285d292891f3c27a3cf0110be09cde30ac4f",
+    "publishedAt": "2025-12-19",
+    "tag": "v0.5.2"
+   },
+   "licenseDetected": "NOASSERTION",
+   "repo": "matter-labs/zksync-airbender"
+  },
+  "noir-lang/noir": {
+   "archived": false,
+   "defaultBranch": "master",
+   "head": "bb64d0a177238b6fba0ad40a2ea94adc126164f7",
+   "latestRelease": {
+    "commit": "275d3ab1a5c916c6ea73e8d6b943f685f574500c",
+    "publishedAt": "2026-10-29",
+    "tag": "v1.0.0"
+   },
+   "licenseDetected": "NOASSERTION",
+   "repo": "noir-lang/noir"
+  },
+  "openvm-org/openvm": {
+   "archived": false,
+   "defaultBranch": "main",
+   "head": "df4e8c5cce33b31e103be78856a6cc66ed08e410",
+   "latestRelease": {
+    "commit": "05f3b73e7294fbb6d38155abafc98f1fe2bcfb73",
+    "publishedAt": "2026-11-04",
+    "tag": "v2.1.0"
+   },
+   "licenseDetected": "NOASSERTION",
+   "repo": "openvm-org/openvm"
+  },
+  "risc0/risc0": {
+   "archived": false,
+   "defaultBranch": "main",
+   "head": "6b4b78dca096e7689b38faebec56f19c48afdf29",
+   "latestRelease": {
+    "commit": "22c5fb90522cb4d9427d4af6c05e747d20be2b7f",
+    "publishedAt": "2026-11-10",
+    "tag": "v3.1.0"
+   },
+   "licenseDetected": "Apache-2.0",
+   "repo": "risc0/risc0"
+  },
+  "starkware-libs/cairo": {
+   "archived": false,
+   "defaultBranch": "main",
+   "head": "5972a12ede7ef3e197da187f10c5ff20ca47278b",
+   "latestRelease": {
+    "commit": "118efdadf76745701dbf019ef9ead25b2cbea29b",
+    "publishedAt": "2026-11-25",
+    "tag": "v2.22.0"
+   },
+   "licenseDetected": "Apache-2.0",
+   "repo": "starkware-libs/cairo"
+  },
+  "starkware-libs/stwo": {
+   "archived": false,
+   "defaultBranch": "dev",
+   "head": "d5a6afa9be3bea86032156401d37c079ddd3204d",
+   "latestRelease": {
+    "commit": "c1bf3e1dc15e27bb439e2044c8745da7f8ce56a9",
+    "publishedAt": "2025-07-18",
+    "tag": "v1.0.0"
+   },
+   "licenseDetected": "Apache-2.0",
+   "repo": "starkware-libs/stwo"
+  },
+  "succinctlabs/sp1": {
+   "archived": false,
+   "defaultBranch": "main",
+   "head": "2a6e3f3bf48423192a1dd5facfbbae7acec2a151",
+   "latestRelease": {
+    "commit": "d83ed91f96701209613720708f36ffce0e98ed33",
+    "publishedAt": "2026-10-23",
+    "tag": "v6.10.0"
+   },
+   "licenseDetected": "NOASSERTION",
+   "repo": "succinctlabs/sp1"
+  },
+  "worldfnd/provekit": {
+   "archived": false,
+   "defaultBranch": "main",
+   "head": "5ecf4c7987b35b33e9abd0f807b8e31804bbbc8f",
+   "latestRelease": {
+    "commit": "00cbd7daba13e6ee1ee05d0b4a096a9ea0427ac4",
+    "publishedAt": "2026-10-27",
+    "tag": "v1.0.3"
+   },
+   "licenseDetected": "MIT",
+   "repo": "worldfnd/provekit"
+  },
+  "worldfnd/whir": {
+   "archived": false,
+   "defaultBranch": "main",
+   "head": "ab4f564c56f52dea72c2afbebbab0853cd20a85f",
+   "latestRelease": {
+    "commit": "d986dee918dbec7e4e245dcd7b431450da1fc8da",
+    "publishedAt": "2026-09-08",
+    "tag": "provekit-whir-v0.2.0"
+   },
+   "licenseDetected": "NOASSERTION",
+   "repo": "worldfnd/whir"
+  },
+  "zcash/halo2": {
+   "archived": false,
+   "defaultBranch": "main",
+   "head": "46c051557b36e58053d1b7f28d533dfb1eec3262",
+   "latestRelease": null,
+   "licenseDetected": "NOASSERTION",
+   "repo": "zcash/halo2"
+  }
+ },
+ "takenOn": "2026-12-14"
+}

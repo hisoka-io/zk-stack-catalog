@@ -1,0 +1,177 @@
+{
+ "id": "arkworks-groth16",
+ "name": "arkworks ark-groth16",
+ "fields": {
+  "category": {
+   "value": "library",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/arkworks-rs/groth16/blob/8f0904a7d7a2c8945bf770bdd3c2081e0be1941a/README.md",
+    "commit": "8f0904a7d7a2c8945bf770bdd3c2081e0be1941a",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "This repository contains an efficient implementation of the zkSNARK of [[Groth16]](https://eprint.iacr.org/2016/260)."
+     }
+    ]
+   }
+  },
+  "creator": {
+   "value": "arkworks",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/arkworks-rs/groth16/blob/8f0904a7d7a2c8945bf770bdd3c2081e0be1941a/README.md",
+    "commit": "8f0904a7d7a2c8945bf770bdd3c2081e0be1941a",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "The arkworks ecosystem consist of Rust libraries for designing and working with"
+     }
+    ]
+   }
+  },
+  "repository": {
+   "value": "https://github.com/arkworks-rs/groth16",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/arkworks-rs/groth16",
+    "commit": "8f0904a7d7a2c8945bf770bdd3c2081e0be1941a",
+    "checkedOn": "2026-12-14",
+    "note": "Default branch master; commit is its head on the check date, and every quote below without its own commit is read at this commit."
+   }
+  },
+  "license": {
+   "value": "MIT OR Apache-2.0",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/arkworks-rs/groth16/blob/8f0904a7d7a2c8945bf770bdd3c2081e0be1941a/README.md",
+    "commit": "8f0904a7d7a2c8945bf770bdd3c2081e0be1941a",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "This library is licensed under either of the following licenses, at your discretion."
+     },
+     {
+      "path": "README.md",
+      "text": "This library is released under the MIT License and the Apache v2 License"
+     }
+    ]
+   }
+  },
+  "latestRelease": {
+   "value": {
+    "tag": "v0.3.0",
+    "publishedAt": "2021-06-06"
+   },
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/arkworks-rs/groth16/releases/tag/v0.3.0",
+    "commit": "96ea45764af76323f036ad7fb9cbabf6979f3a50",
+    "checkedOn": "2026-12-14",
+    "note": "GitHub releases API, latest release; commit is the commit the tag points to."
+   }
+  },
+  "proofSystemInfo": {
+   "value": "Rust implementation of the Groth16 zkSNARK (eprint 2016/260) in the arkworks ecosystem, generic over arkworks pairing curves.",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/arkworks-rs/groth16/blob/8f0904a7d7a2c8945bf770bdd3c2081e0be1941a/README.md",
+    "commit": "8f0904a7d7a2c8945bf770bdd3c2081e0be1941a",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "This repository contains an efficient implementation of the zkSNARK of [[Groth16]](https://eprint.iacr.org/2016/260)."
+     }
+    ]
+   }
+  },
+  "techStack": {
+   "value": {
+    "core": [
+     "Groth16.Arkworks"
+    ]
+   },
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/arkworks-rs/groth16/blob/8f0904a7d7a2c8945bf770bdd3c2081e0be1941a/README.md",
+    "commit": "8f0904a7d7a2c8945bf770bdd3c2081e0be1941a",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "implementation of the zkSNARK of [[Groth16]]"
+     }
+    ]
+   }
+  },
+  "trustedSetups": {
+   "value": [
+    {
+     "id": "CircuitSpecificGroth16",
+     "name": "Circuit-specific setup (Groth16)",
+     "shortDescription": "Groth16 keys are generated per circuit."
+    }
+   ],
+   "provenance": {
+    "tag": "INFERRED",
+    "source": "https://github.com/arkworks-rs/groth16/blob/8f0904a7d7a2c8945bf770bdd3c2081e0be1941a/README.md",
+    "commit": "8f0904a7d7a2c8945bf770bdd3c2081e0be1941a",
+    "checkedOn": "2026-12-14",
+    "reasoning": "Groth16 (eprint 2016/260) has a circuit-specific common reference string; the library generates parameters per circuit."
+   }
+  },
+  "evmVerifier": {
+   "value": "eth-verifier-costs measures EIP-2537 Solidity verifiers of arkworks Groth16 proofs over BLS12-381",
+   "provenance": {
+    "tag": "INFERRED",
+    "source": "eth-verifier-costs:rows/table.json",
+    "commit": "bbcf4ae47ab5f8ac794617bbb913edb48c31648f",
+    "checkedOn": "2026-12-14",
+    "reasoning": "The dataset's groth16-bls12-381 rows verify proofs made by a lab that proves with arkworks (ark-groth16) over BLS12-381 and checks them through EIP-2537."
+   }
+  },
+  "ethbeatProject": {
+   "value": null,
+   "provenance": {
+    "tag": "INFERRED",
+    "source": "https://github.com/l2beat/l2beat/tree/882089cd21ff9bc915712572293af67a716cacbf/packages/config/src/projects",
+    "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+    "checkedOn": "2026-12-14",
+    "reasoning": "ETHBEAT lists arkworks as a tag of final wraps rather than as a project. Searched packages/config/src/projects for zkCatalogInfo: 26 files, none for this stack."
+   }
+  },
+  "gas": {
+   "value": [
+    {
+     "rowId": "groth16-bls12-381-withdraw",
+     "tag": "MEASURED",
+     "system": "Groth16 over BLS12-381 via EIP-2537 (seeded setup: measurement only)",
+     "scope": "verify() of one withdraw proof, called directly (verifier only, 320,205 execution)",
+     "calldataBytes": 1220,
+     "osaka": 355481,
+     "glamsterdam": 349481
+    },
+    {
+     "rowId": "groth16-bls12-381-deposit",
+     "tag": "MEASURED",
+     "system": "Groth16 over BLS12-381 via EIP-2537 (seeded setup: measurement only)",
+     "scope": "verify() of one deposit proof, called directly (verifier only, 274,500 execution)",
+     "calldataBytes": 1028,
+     "osaka": 308156,
+     "glamsterdam": 302156
+    }
+   ],
+   "provenance": {
+    "tag": "READ",
+    "source": "eth-verifier-costs:rows/table.json",
+    "commit": "bbcf4ae47ab5f8ac794617bbb913edb48c31648f",
+    "checkedOn": "2026-12-14",
+    "note": "Rows measure verify() of generated EIP-2537 verifiers for proofs made with ark-groth16 over BLS12-381 (verifier only). The keys come from a single-party circuit-specific setup that the lab's nbls draws from the OS random source, so they are measurement keys only (no ceremony). The system cells quote eth-verifier-costs as published at bbcf4ae, whose \"seeded setup\" wording is corrected to this description in a follow-up eth-verifier-costs commit."
+   }
+  }
+ }
+}

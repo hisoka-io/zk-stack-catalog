@@ -1,0 +1,53 @@
+{
+ "about": "eth-verifier-costs rows that measure this team's own system (Howl) or its labs. extract_gas.py puts each entry's project text and an ownWork citation on the row in place of the dataset's project text; it refuses a dataset row that names Howl, Hisoka or a lab and is missing here. The catalog lists these rows in their own table beside the stack table, each with what it measures.",
+ "rows": {
+  "groth16-bls12-381-deposit": {
+   "project": "Howl deposit statement ported to Groth16 (noir-groth16-bls12-381 lab)",
+   "repository": "https://github.com/hisoka-io/noir-groth16-bls12-381",
+   "commit": "acee1e77ba37ffa7e26e27d06a882894ace4e2a6",
+   "status": "public repository; the measured verifier sources and proofs come from an earlier build of its generator (eth-verifier-costs https://github.com/hisoka-io/eth-verifier-costs/blob/bbcf4ae47ab5f8ac794617bbb913edb48c31648f/RESULTS.md section 3); the lab at the cited commit reports 320,097 (withdraw) and 274,392 (deposit) execution for the rebuilt port (README.md lines 36 and 37)"
+  },
+  "groth16-bls12-381-withdraw": {
+   "project": "Howl withdraw statement ported to Groth16 (noir-groth16-bls12-381 lab)",
+   "repository": "https://github.com/hisoka-io/noir-groth16-bls12-381",
+   "commit": "acee1e77ba37ffa7e26e27d06a882894ace4e2a6",
+   "status": "public repository; the measured verifier sources and proofs come from an earlier build of its generator (eth-verifier-costs https://github.com/hisoka-io/eth-verifier-costs/blob/bbcf4ae47ab5f8ac794617bbb913edb48c31648f/RESULTS.md section 3); the lab at the cited commit reports 320,097 (withdraw) and 274,392 (deposit) execution for the rebuilt port (README.md lines 36 and 37)"
+  },
+  "howl-ultrahonk-transfer": {
+   "project": "Howl (hisoka-io/darkpool)",
+   "repository": "https://github.com/hisoka-io/darkpool",
+   "commit": "b17ae056530b723506a46d52517793712488f491",
+   "status": "public repository"
+  },
+  "howl-ultrahonk-transfer-verify": {
+   "project": "Howl (hisoka-io/darkpool)",
+   "repository": "https://github.com/hisoka-io/darkpool",
+   "commit": "b17ae056530b723506a46d52517793712488f491",
+   "status": "public repository"
+  },
+  "howl-ultrahonk-withdraw": {
+   "project": "Howl (hisoka-io/darkpool)",
+   "repository": "https://github.com/hisoka-io/darkpool",
+   "commit": "b17ae056530b723506a46d52517793712488f491",
+   "status": "public repository"
+  },
+  "howl-ultrahonk-withdraw-verify": {
+   "project": "Howl (hisoka-io/darkpool)",
+   "repository": "https://github.com/hisoka-io/darkpool",
+   "commit": "b17ae056530b723506a46d52517793712488f491",
+   "status": "public repository"
+  },
+  "howl-whir-staged-transfer": {
+   "project": "Howl transfer statement as Spartan + WHIR (howl-whir-evm lab)",
+   "repository": "howl-whir-evm",
+   "commit": "56b2fcdfb6f1f0a05593c0345a73f25797cb8db2",
+   "status": "companion lab whose publication is the next milestone; cited at its development commit until then. The measured flows are the ones its scripts/simulate.sh saved at this commit (eth-verifier-costs https://github.com/hisoka-io/eth-verifier-costs/blob/bbcf4ae47ab5f8ac794617bbb913edb48c31648f/RESULTS.md section 3)"
+  },
+  "howl-whir-staged-withdraw": {
+   "project": "Howl withdraw statement as Spartan + WHIR (howl-whir-evm lab)",
+   "repository": "howl-whir-evm",
+   "commit": "56b2fcdfb6f1f0a05593c0345a73f25797cb8db2",
+   "status": "companion lab whose publication is the next milestone; cited at its development commit until then. The measured flows are the ones its scripts/simulate.sh saved at this commit (eth-verifier-costs https://github.com/hisoka-io/eth-verifier-costs/blob/bbcf4ae47ab5f8ac794617bbb913edb48c31648f/RESULTS.md section 3)"
+  }
+ }
+}

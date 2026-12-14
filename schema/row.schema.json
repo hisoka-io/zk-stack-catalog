@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/zk-stack-catalog/row.schema.json",
+  "title": "zk-stack-catalog row",
+  "description": "One proving stack. Every fact is an object {value, provenance}. Field names follow the ETHBEAT ZK Catalog (l2beat/l2beat packages/config/src/types.ts, ProjectZkCatalogInfo) where one exists: creator, techStack, finalWrap, proofSystemInfo, trustedSetups.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "name", "fields"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$"},
+    "name": {"type": "string", "minLength": 1},
+    "fields": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["category", "creator", "repository", "license", "latestRelease", "proofSystemInfo",
+                   "techStack", "trustedSetups", "evmVerifier", "ethbeatProject", "gas"],
+      "properties": {
+        "category": {"$ref": "#/$defs/fact", "properties": {"value": {"enum": ["dsl", "backend", "library", "zkvm"]}}},
+        "creator": {"$ref": "#/$defs/fact", "properties": {"value": {"type": "string", "minLength": 1}}},
+        "repository": {"$ref": "#/$defs/fact", "properties": {"value": {"type": "string", "pattern": "^https://github\\.com/[^/]+/[^/]+$"}}},
+        "license": {"$ref": "#/$defs/fact", "properties": {"value": {"type": "string", "minLength": 1}}},
+        "latestRelease": {"$ref": "#/$defs/fact", "properties": {"value": {"oneOf": [
+          {"type": "null"},
+          {"type": "object", "additionalProperties": false, "required": ["tag", "publishedAt"],
+           "properties": {"tag": {"type": "string"}, "publishedAt": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"}}}
+        ]}}},
+        "proofSystemInfo": {"$ref": "#/$defs/fact", "properties": {"value": {"type": "string", "minLength": 1}}},
+        "techStack": {"$ref": "#/$defs/fact", "properties": {"value": {"type": "object", "additionalProperties": false,
+          "required": ["core"],
+          "properties": {"core": {"$ref": "#/$defs/tagList"}, "finalWrap": {"$ref": "#/$defs/tagList"}}}}},
+        "trustedSetups": {"$ref": "#/$defs/fact", "properties": {"value": {"type": "array", "items": {
+          "type": "object", "additionalProperties": false, "required": ["id", "name", "shortDescription"],
+          "properties": {"id": {"type": "string"}, "name": {"type": "string"}, "shortDescription": {"type": "string"}}}}}},
+        "evmVerifier": {"$ref": "#/$defs/fact", "properties": {"value": {"type": "string", "minLength": 1}}},
+        "ethbeatProject": {"$ref": "#/$defs/fact", "properties": {"value": {"oneOf": [{"type": "null"}, {"type": "string", "pattern": "^[a-z0-9-]+$"}]}}},
+        "gas": {"$ref": "#/$defs/fact", "properties": {"value": {"type": "array", "items": {"$ref": "#/$defs/gasRow"}}}}
+      }
+    }
+  },
+  "$defs": {
+    "tagList": {"type": "array", "items": {"type": "string"}},
+    "fact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["value", "provenance"],
+      "properties": {
+        "value": {},
+        "provenance": {"$ref": "#/$defs/provenance"}
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["tag", "source", "checkedOn"],
+      "properties": {
+        "tag": {"enum": ["MEASURED", "READ", "INFERRED"]},
+        "source": {"type": "string", "pattern": "^(https://\\S+|eth-verifier-costs:\\S+)$"},
+        "commit": {"type": "string", "pattern": "^[0-9a-f]{40}$"},
+        "block": {"type": "object", "additionalProperties": false, "required": ["chain", "from", "to"],
+                  "properties": {"chain": {"type": "string"}, "from": {"type": "integer"}, "to": {"type": "integer"}}},
+        "checkedOn": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+        "quotes": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["path", "text"],
+                   "properties": {"repo": {"type": "string", "pattern": "^[^/\\s]+/[^/\\s]+$"}, "commit": {"type": "string", "pattern": "^[0-9a-f]{40}$"}, "path": {"type": "string"}, "text": {"type": "string", "minLength": 8}}}},
+        "reasoning": {"type": "string", "minLength": 1},
+        "measuredBy": {"type": "string", "minLength": 1, "description": "Command and log behind a MEASURED value."},
+        "note": {"type": "string"}
+      },
+      "anyOf": [{"required": ["commit"]}, {"required": ["block"]}]
+    },
+    "gasRow": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["rowId", "tag", "system", "scope", "calldataBytes", "osaka", "glamsterdam"],
+      "properties": {
+        "rowId": {"type": "string"},
+        "tag": {"enum": ["MEASURED", "READ"]},
+        "system": {"type": "string"},
+        "scope": {"type": "string"},
+        "calldataBytes": {},
+        "osaka": {},
+        "glamsterdam": {},
+        "glamsterdamTag": {"type": ["string", "null"]},
+        "upstreamSource": {"type": "string"}
+      }
+    }
+  }
+}

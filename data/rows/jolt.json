@@ -1,0 +1,170 @@
+{
+ "id": "jolt",
+ "name": "Jolt",
+ "fields": {
+  "category": {
+   "value": "zkvm",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/a16z/jolt/blob/1e49987494d398dc2b340bb912dec379bc7d6e6d/README.md",
+    "commit": "1e49987494d398dc2b340bb912dec379bc7d6e6d",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "Jolt is a zkVM (zero-knowledge virtual machine) for RISC-V"
+     }
+    ]
+   }
+  },
+  "creator": {
+   "value": "a16z",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/a16z/jolt/blob/1e49987494d398dc2b340bb912dec379bc7d6e6d/LICENSE-MIT",
+    "commit": "1e49987494d398dc2b340bb912dec379bc7d6e6d",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "LICENSE-MIT",
+      "text": "Copyright (c) a16z."
+     }
+    ]
+   }
+  },
+  "repository": {
+   "value": "https://github.com/a16z/jolt",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/a16z/jolt",
+    "commit": "1e49987494d398dc2b340bb912dec379bc7d6e6d",
+    "checkedOn": "2026-12-14",
+    "note": "Default branch main; commit is its head on the check date, and every quote below without its own commit is read at this commit."
+   }
+  },
+  "license": {
+   "value": "MIT OR Apache-2.0",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/a16z/jolt/blob/1e49987494d398dc2b340bb912dec379bc7d6e6d/README.md",
+    "commit": "1e49987494d398dc2b340bb912dec379bc7d6e6d",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "Jolt is dual licensed under the following two licenses at your discretion: the MIT License"
+     },
+     {
+      "path": "README.md",
+      "text": "and the Apache License"
+     },
+     {
+      "path": "LICENSE-MIT",
+      "text": "MIT License"
+     },
+     {
+      "path": "LICENSE-APACHE",
+      "text": "Apache License"
+     }
+    ]
+   }
+  },
+  "latestRelease": {
+   "value": null,
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/a16z/jolt/releases",
+    "commit": "1e49987494d398dc2b340bb912dec379bc7d6e6d",
+    "checkedOn": "2026-12-14",
+    "note": "The releases page lists no release, and the GitHub releases API answers 404 for repos/a16z/jolt/releases/latest. Commit is the default branch head on the check date."
+   }
+  },
+  "proofSystemInfo": {
+   "value": "zkVM for RISC-V RV64IMAC built on lookup arguments (Jolt, Lasso, Twist and Shout); the repository started as a fork of arkworks Spartan.",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/a16z/jolt/blob/1e49987494d398dc2b340bb912dec379bc7d6e6d/README.md",
+    "commit": "1e49987494d398dc2b340bb912dec379bc7d6e6d",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "implementation of Jolt for the RISC-V 64-bit Base Integer Instruction Set"
+     },
+     {
+      "path": "README.md",
+      "text": "Jolt: SNARKs for Virtual Machines via Lookups"
+     },
+     {
+      "path": "README.md",
+      "text": "This repository started as a fork of <https://github.com/arkworks-rs/spartan>."
+     }
+    ]
+   }
+  },
+  "techStack": {
+   "value": {
+    "core": [
+     "Other.LookupSNARK",
+     "ISA.RISCV64"
+    ]
+   },
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/a16z/jolt/blob/1e49987494d398dc2b340bb912dec379bc7d6e6d/README.md",
+    "commit": "1e49987494d398dc2b340bb912dec379bc7d6e6d",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "Jolt: SNARKs for Virtual Machines via Lookups"
+     },
+     {
+      "path": "README.md",
+      "text": "(RV64IMAC)"
+     }
+    ]
+   }
+  },
+  "trustedSetups": {
+   "value": [],
+   "provenance": {
+    "tag": "INFERRED",
+    "source": "https://github.com/a16z/jolt/blob/1e49987494d398dc2b340bb912dec379bc7d6e6d/README.md",
+    "commit": "1e49987494d398dc2b340bb912dec379bc7d6e6d",
+    "checkedOn": "2026-12-14",
+    "reasoning": "The README names no setup ceremony."
+   }
+  },
+  "evmVerifier": {
+   "value": "Unstated in the README at the pinned commit",
+   "provenance": {
+    "tag": "INFERRED",
+    "source": "https://github.com/a16z/jolt/blob/1e49987494d398dc2b340bb912dec379bc7d6e6d/README.md",
+    "commit": "1e49987494d398dc2b340bb912dec379bc7d6e6d",
+    "checkedOn": "2026-12-14",
+    "reasoning": "The README describes the prover and verifier in their host language and names no EVM verifier."
+   }
+  },
+  "ethbeatProject": {
+   "value": null,
+   "provenance": {
+    "tag": "INFERRED",
+    "source": "https://github.com/l2beat/l2beat/tree/882089cd21ff9bc915712572293af67a716cacbf/packages/config/src/projects",
+    "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+    "checkedOn": "2026-12-14",
+    "reasoning": "ETHBEAT lists deployed proving systems; this stack has no zkCatalogInfo entry of its own. Searched packages/config/src/projects for zkCatalogInfo: 26 files, none for this stack."
+   }
+  },
+  "gas": {
+   "value": [],
+   "provenance": {
+    "tag": "READ",
+    "source": "eth-verifier-costs:rows/table.json",
+    "commit": "bbcf4ae47ab5f8ac794617bbb913edb48c31648f",
+    "checkedOn": "2026-12-14",
+    "note": "No row of eth-verifier-costs at this commit measures this stack."
+   }
+  }
+ }
+}

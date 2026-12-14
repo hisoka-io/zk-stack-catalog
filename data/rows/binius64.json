@@ -1,0 +1,170 @@
+{
+ "id": "binius64",
+ "name": "Binius64",
+ "fields": {
+  "category": {
+   "value": "library",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/binius-zk/binius64/blob/487127b4af96f5d0c0bf2c960fcd0c706ef13b11/README.md",
+    "commit": "487127b4af96f5d0c0bf2c960fcd0c706ef13b11",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "Binius64 is a zero-knowledge succinct argument system (zk-SNARK), implemented in Rust."
+     }
+    ]
+   }
+  },
+  "creator": {
+   "value": "The Binius Developers; Irreducible, Inc.",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/binius-zk/binius64/blob/487127b4af96f5d0c0bf2c960fcd0c706ef13b11/LICENSE-MIT.txt",
+    "commit": "487127b4af96f5d0c0bf2c960fcd0c706ef13b11",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "LICENSE-MIT.txt",
+      "text": "Copyright (c) 2025 The Binius Developers"
+     },
+     {
+      "path": "LICENSE-MIT.txt",
+      "text": "Copyright (c) 2025 Irreducible, Inc."
+     }
+    ]
+   }
+  },
+  "repository": {
+   "value": "https://github.com/binius-zk/binius64",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/binius-zk/binius64",
+    "commit": "487127b4af96f5d0c0bf2c960fcd0c706ef13b11",
+    "checkedOn": "2026-12-14",
+    "note": "Default branch main; commit is its head on the check date, and every quote below without its own commit is read at this commit."
+   }
+  },
+  "license": {
+   "value": "MIT OR Apache-2.0",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/binius-zk/binius64/blob/487127b4af96f5d0c0bf2c960fcd0c706ef13b11/README.md",
+    "commit": "487127b4af96f5d0c0bf2c960fcd0c706ef13b11",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "SPDX-License-Identifier: Apache-2.0 OR MIT"
+     },
+     {
+      "path": "LICENSE-MIT.txt",
+      "text": "Permission is hereby granted"
+     },
+     {
+      "path": "LICENSE-Apache-2.0.txt",
+      "text": "Apache License"
+     }
+    ]
+   }
+  },
+  "latestRelease": {
+   "value": null,
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/binius-zk/binius64/releases",
+    "commit": "487127b4af96f5d0c0bf2c960fcd0c706ef13b11",
+    "checkedOn": "2026-12-14",
+    "note": "The releases page lists no release, and the GitHub releases API answers 404 for repos/binius-zk/binius64/releases/latest. Commit is the default branch head on the check date."
+   }
+  },
+  "proofSystemInfo": {
+   "value": "zk-SNARK whose constraint system encodes bitwise operations on 64-bit words over binary field arithmetic; successor to the original Binius protocol.",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/binius-zk/binius64/blob/487127b4af96f5d0c0bf2c960fcd0c706ef13b11/README.md",
+    "commit": "487127b4af96f5d0c0bf2c960fcd0c706ef13b11",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "Binius64 is capable of proving arbitrary computations, expressed as non-deterministic circuits over 64-bit words."
+     },
+     {
+      "path": "README.md",
+      "text": "maintaining the efficiency advantages of binary field arithmetic"
+     },
+     {
+      "path": "README.md",
+      "text": "Binius64 is a successor to the [original Binius protocol]"
+     }
+    ]
+   }
+  },
+  "techStack": {
+   "value": {
+    "core": [
+     "Other.Binius64",
+     "Field.Binary64"
+    ]
+   },
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/binius-zk/binius64/blob/487127b4af96f5d0c0bf2c960fcd0c706ef13b11/README.md",
+    "commit": "487127b4af96f5d0c0bf2c960fcd0c706ef13b11",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "non-deterministic circuits over 64-bit words"
+     },
+     {
+      "path": "README.md",
+      "text": "binary field arithmetic"
+     }
+    ]
+   }
+  },
+  "trustedSetups": {
+   "value": [],
+   "provenance": {
+    "tag": "INFERRED",
+    "source": "https://github.com/binius-zk/binius64/blob/487127b4af96f5d0c0bf2c960fcd0c706ef13b11/README.md",
+    "commit": "487127b4af96f5d0c0bf2c960fcd0c706ef13b11",
+    "checkedOn": "2026-12-14",
+    "reasoning": "The README names no setup ceremony."
+   }
+  },
+  "evmVerifier": {
+   "value": "Unstated in the README at the pinned commit",
+   "provenance": {
+    "tag": "INFERRED",
+    "source": "https://github.com/binius-zk/binius64/blob/487127b4af96f5d0c0bf2c960fcd0c706ef13b11/README.md",
+    "commit": "487127b4af96f5d0c0bf2c960fcd0c706ef13b11",
+    "checkedOn": "2026-12-14",
+    "reasoning": "The README describes the prover and verifier in their host language and names no EVM verifier."
+   }
+  },
+  "ethbeatProject": {
+   "value": null,
+   "provenance": {
+    "tag": "INFERRED",
+    "source": "https://github.com/l2beat/l2beat/tree/882089cd21ff9bc915712572293af67a716cacbf/packages/config/src/projects",
+    "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+    "checkedOn": "2026-12-14",
+    "reasoning": "ETHBEAT lists deployed proving systems; this stack has no zkCatalogInfo entry of its own. Searched packages/config/src/projects for zkCatalogInfo: 26 files, none for this stack."
+   }
+  },
+  "gas": {
+   "value": [],
+   "provenance": {
+    "tag": "READ",
+    "source": "eth-verifier-costs:rows/table.json",
+    "commit": "bbcf4ae47ab5f8ac794617bbb913edb48c31648f",
+    "checkedOn": "2026-12-14",
+    "note": "No row of eth-verifier-costs at this commit measures this stack."
+   }
+  }
+ }
+}

@@ -1,0 +1,210 @@
+{
+ "id": "leanvm",
+ "name": "leanVM",
+ "fields": {
+  "category": {
+   "value": "zkvm",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/leanEthereum/leanVM/blob/59d879e6acdcfd9c000f0a36a2bf18e453482fb4/README.md",
+    "commit": "59d879e6acdcfd9c000f0a36a2bf18e453482fb4",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "minimal hash-based zkVM"
+     }
+    ]
+   }
+  },
+  "creator": {
+   "value": "leanEthereum",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/leanEthereum/leanVM/blob/59d879e6acdcfd9c000f0a36a2bf18e453482fb4/LICENSE-MIT",
+    "commit": "59d879e6acdcfd9c000f0a36a2bf18e453482fb4",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "LICENSE-MIT",
+      "text": "Copyright (c) 2026 leanEthereum"
+     }
+    ]
+   }
+  },
+  "repository": {
+   "value": "https://github.com/leanEthereum/leanVM",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/leanEthereum/leanVM",
+    "commit": "59d879e6acdcfd9c000f0a36a2bf18e453482fb4",
+    "checkedOn": "2026-12-14",
+    "note": "Default branch main; commit is its head on the check date, and every quote below without its own commit is read at this commit."
+   }
+  },
+  "license": {
+   "value": "MIT OR Apache-2.0",
+   "provenance": {
+    "tag": "INFERRED",
+    "source": "https://github.com/leanEthereum/leanVM/blob/59d879e6acdcfd9c000f0a36a2bf18e453482fb4/LICENSE-MIT",
+    "commit": "59d879e6acdcfd9c000f0a36a2bf18e453482fb4",
+    "checkedOn": "2026-12-14",
+    "reasoning": "The repository root holds both LICENSE-MIT and LICENSE-APACHE; the usual reading of that layout is a choice of either licence.",
+    "quotes": [
+     {
+      "path": "LICENSE-MIT",
+      "text": "MIT License"
+     },
+     {
+      "path": "LICENSE-APACHE",
+      "text": "Apache License"
+     }
+    ]
+   }
+  },
+  "latestRelease": {
+   "value": {
+    "tag": "bindings-v0.23.0",
+    "publishedAt": "2026-12-11"
+   },
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/leanEthereum/leanVM/releases/tag/bindings-v0.23.0",
+    "commit": "549c90a78fec7eb4a74efc0d5b986fc7f69eac06",
+    "checkedOn": "2026-12-14",
+    "note": "GitHub releases API, latest release; commit is the commit the tag points to."
+   }
+  },
+  "proofSystemInfo": {
+   "value": "Hash-based zkVM over a 192-bit binary tower field, with the WHIR polynomial commitment (also called Ligerito), Binius-style ring switching and GKR for Keccak.",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/leanEthereum/leanVM/blob/59d879e6acdcfd9c000f0a36a2bf18e453482fb4/README.md",
+    "commit": "59d879e6acdcfd9c000f0a36a2bf18e453482fb4",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "192-bit binary field (degree-3 tower over the 64-bit field)"
+     },
+     {
+      "path": "README.md",
+      "text": "PCS, aka [Ligerito](https://eprint.iacr.org/2025/1187)"
+     },
+     {
+      "path": "README.md",
+      "text": "proving Keccak via GKR and RMFE"
+     },
+     {
+      "path": "README.md",
+      "text": "ring switching, M3 arithmetisation, and more"
+     }
+    ]
+   }
+  },
+  "techStack": {
+   "value": {
+    "core": [
+     "STARK.leanVM",
+     "Field.Binary192",
+     "PCS.WHIR"
+    ]
+   },
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/leanEthereum/leanVM/blob/59d879e6acdcfd9c000f0a36a2bf18e453482fb4/README.md",
+    "commit": "59d879e6acdcfd9c000f0a36a2bf18e453482fb4",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "192-bit binary field (degree-3 tower over the 64-bit field)"
+     },
+     {
+      "path": "README.md",
+      "text": "PCS, aka [Ligerito](https://eprint.iacr.org/2025/1187)"
+     }
+    ]
+   }
+  },
+  "trustedSetups": {
+   "value": [],
+   "provenance": {
+    "tag": "INFERRED",
+    "source": "https://github.com/leanEthereum/leanVM/blob/59d879e6acdcfd9c000f0a36a2bf18e453482fb4/README.md",
+    "commit": "59d879e6acdcfd9c000f0a36a2bf18e453482fb4",
+    "checkedOn": "2026-12-14",
+    "reasoning": "A hash-based commitment (WHIR) needs no setup ceremony; the README names none."
+   }
+  },
+  "evmVerifier": {
+   "value": "Solidity verifiers of leanVM terminal proofs exist in ethereum/sol-whir-p3 (a grouped LeanVM terminal verifier) and zerc20io/zkLeanVM (a verifier for its fork of leanVM over KoalaBear with WHIR)",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/ethereum/sol-whir-p3/blob/b82359ec98e1e3c9f6f39ebf984e7aefb0eeb9be/README.md",
+    "commit": "b82359ec98e1e3c9f6f39ebf984e7aefb0eeb9be",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "The repository also includes a grouped LeanVM terminal verifier for recursively verified Spartan-WHIR proofs."
+     },
+     {
+      "repo": "zerc20io/zkLeanVM",
+      "commit": "e03a00000bc436a902957b3f5593aba115e871fb",
+      "path": "README.md",
+      "text": "A fork of [leanVM](https://github.com/Client-Side-Proving/leanVM) (KoalaBear + WHIR)"
+     },
+     {
+      "repo": "zerc20io/zkLeanVM",
+      "commit": "e03a00000bc436a902957b3f5593aba115e871fb",
+      "path": "README.md",
+      "text": "Universal Solidity verifier (`LeanVmGroupedTerminalVerifier`)"
+     }
+    ],
+    "note": "Both repositories were read at the commits the eth-verifier-costs gas rows cite (b82359ec, e03a0000), which may predate the leanVM head pinned here. The GitHub API lists Client-Side-Proving/leanVM as a fork of leanEthereum/leanVM (read 2026-12-14)."
+   }
+  },
+  "ethbeatProject": {
+   "value": null,
+   "provenance": {
+    "tag": "INFERRED",
+    "source": "https://github.com/l2beat/l2beat/tree/882089cd21ff9bc915712572293af67a716cacbf/packages/config/src/projects",
+    "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+    "checkedOn": "2026-12-14",
+    "reasoning": "ETHBEAT lists deployed proving systems; this stack has no zkCatalogInfo entry of its own. Searched packages/config/src/projects for zkCatalogInfo: 26 files, none for this stack."
+   }
+  },
+  "gas": {
+   "value": [
+    {
+     "rowId": "sol-whir-p3-leanvm-terminal",
+     "tag": "READ",
+     "system": "LeanVM grouped terminal (WHIR, Keccak)",
+     "scope": "one native verification (anvil, Cancun, 1e9 block gas limit); runtime 62,623 B, above EIP-170, inside EIP-7954",
+     "calldataBytes": 99044,
+     "osaka": 10666368,
+     "glamsterdam": 10660368,
+     "glamsterdamTag": "DERIVED (execution held)"
+    },
+    {
+     "rowId": "zkleanvm-terminal",
+     "tag": "READ",
+     "system": "leanVM with a Keccak terminal layer (WHIR)",
+     "scope": "one terminal proof transaction, profile upstream_100 (100-bit), of which the verifier executes about 6.5M",
+     "calldataBytes": "~102 KB",
+     "osaka": "~8.0M",
+     "glamsterdam": null,
+     "glamsterdamTag": null
+    }
+   ],
+   "provenance": {
+    "tag": "READ",
+    "source": "eth-verifier-costs:rows/table.json",
+    "commit": "bbcf4ae47ab5f8ac794617bbb913edb48c31648f",
+    "checkedOn": "2026-12-14",
+    "note": "Each gas row keeps the dataset's own tag: MEASURED rows were re-derived from transactions or simulations there, READ rows quote a project's published figure."
+   }
+  }
+ }
+}

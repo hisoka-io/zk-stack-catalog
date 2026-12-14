@@ -1,0 +1,165 @@
+{
+ "id": "cairo",
+ "name": "Cairo",
+ "fields": {
+  "category": {
+   "value": "dsl",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/starkware-libs/cairo/blob/5972a12ede7ef3e197da187f10c5ff20ca47278b/README.md",
+    "commit": "5972a12ede7ef3e197da187f10c5ff20ca47278b",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "Compile Cairo to Sierra:"
+     }
+    ]
+   }
+  },
+  "creator": {
+   "value": "Starkware",
+   "provenance": {
+    "tag": "INFERRED",
+    "source": "https://github.com/starkware-libs/cairo/blob/5972a12ede7ef3e197da187f10c5ff20ca47278b/README.md",
+    "commit": "5972a12ede7ef3e197da187f10c5ff20ca47278b",
+    "checkedOn": "2026-12-14",
+    "reasoning": "The repository is owned by starkware-libs, whose Stwo row ETHBEAT credits to Starkware.",
+    "quotes": [
+     {
+      "path": "packages/config/src/projects/stwo/stwo.ts",
+      "text": "creator: 'Starkware'",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     }
+    ]
+   }
+  },
+  "repository": {
+   "value": "https://github.com/starkware-libs/cairo",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/starkware-libs/cairo",
+    "commit": "5972a12ede7ef3e197da187f10c5ff20ca47278b",
+    "checkedOn": "2026-12-14",
+    "note": "Default branch main; commit is its head on the check date, and every quote below without its own commit is read at this commit."
+   }
+  },
+  "license": {
+   "value": "Apache-2.0",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/starkware-libs/cairo/blob/5972a12ede7ef3e197da187f10c5ff20ca47278b/LICENSE",
+    "commit": "5972a12ede7ef3e197da187f10c5ff20ca47278b",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "LICENSE",
+      "text": "Apache License"
+     },
+     {
+      "path": "LICENSE",
+      "text": "Version 2.0, January 2004"
+     }
+    ]
+   }
+  },
+  "latestRelease": {
+   "value": {
+    "tag": "v2.22.0",
+    "publishedAt": "2026-11-25"
+   },
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/starkware-libs/cairo/releases/tag/v2.22.0",
+    "commit": "118efdadf76745701dbf019ef9ead25b2cbea29b",
+    "checkedOn": "2026-12-14",
+    "note": "GitHub releases API, latest release; commit is the commit the tag points to."
+   }
+  },
+  "proofSystemInfo": {
+   "value": "Language for provable programs that compiles Cairo to Sierra and Sierra to CASM (Cairo assembly); StarkWare's STARK provers prove the result.",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/starkware-libs/cairo/blob/5972a12ede7ef3e197da187f10c5ff20ca47278b/README.md",
+    "commit": "5972a12ede7ef3e197da187f10c5ff20ca47278b",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "Compile Cairo to Sierra:"
+     },
+     {
+      "path": "README.md",
+      "text": "Compile Sierra to casm (Cairo assembly):"
+     }
+    ]
+   }
+  },
+  "techStack": {
+   "value": {
+    "core": [
+     "Other.DSL",
+     "ISA.Sierra",
+     "ISA.CASM"
+    ]
+   },
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/starkware-libs/cairo/blob/5972a12ede7ef3e197da187f10c5ff20ca47278b/README.md",
+    "commit": "5972a12ede7ef3e197da187f10c5ff20ca47278b",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "Compile Cairo to Sierra:"
+     },
+     {
+      "path": "README.md",
+      "text": "Compile Sierra to casm (Cairo assembly):"
+     }
+    ]
+   }
+  },
+  "trustedSetups": {
+   "value": [],
+   "provenance": {
+    "tag": "INFERRED",
+    "source": "https://github.com/starkware-libs/cairo/blob/5972a12ede7ef3e197da187f10c5ff20ca47278b/README.md",
+    "commit": "5972a12ede7ef3e197da187f10c5ff20ca47278b",
+    "checkedOn": "2026-12-14",
+    "reasoning": "Cairo is a language; the README names no setup. Proving runs on StarkWare's STARK provers (see the Stwo row)."
+   }
+  },
+  "evmVerifier": {
+   "value": "Through StarkWare's provers and SHARP (see the Stwo row)",
+   "provenance": {
+    "tag": "INFERRED",
+    "source": "https://github.com/starkware-libs/cairo/blob/5972a12ede7ef3e197da187f10c5ff20ca47278b/README.md",
+    "commit": "5972a12ede7ef3e197da187f10c5ff20ca47278b",
+    "checkedOn": "2026-12-14",
+    "reasoning": "Cairo programs are proved by StarkWare's STARK provers; the Stwo row cites SHARP's on-chain verification."
+   }
+  },
+  "ethbeatProject": {
+   "value": null,
+   "provenance": {
+    "tag": "INFERRED",
+    "source": "https://github.com/l2beat/l2beat/tree/882089cd21ff9bc915712572293af67a716cacbf/packages/config/src/projects",
+    "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+    "checkedOn": "2026-12-14",
+    "reasoning": "ETHBEAT lists StarkWare's provers (Stone, Stwo) rather than the language. Searched packages/config/src/projects for zkCatalogInfo: 26 files, none for this stack."
+   }
+  },
+  "gas": {
+   "value": [],
+   "provenance": {
+    "tag": "READ",
+    "source": "eth-verifier-costs:rows/table.json",
+    "commit": "bbcf4ae47ab5f8ac794617bbb913edb48c31648f",
+    "checkedOn": "2026-12-14",
+    "note": "No row of eth-verifier-costs at this commit measures this stack."
+   }
+  }
+ }
+}

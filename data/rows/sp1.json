@@ -1,0 +1,262 @@
+{
+ "id": "sp1",
+ "name": "SP1",
+ "fields": {
+  "category": {
+   "value": "zkvm",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/succinctlabs/sp1/blob/2a6e3f3bf48423192a1dd5facfbbae7acec2a151/README.md",
+    "commit": "2a6e3f3bf48423192a1dd5facfbbae7acec2a151",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "zero-knowledge virtual machine (zkVM) that can prove the execution of arbitrary Rust (or any LLVM-compiled language) programs."
+     }
+    ]
+   }
+  },
+  "creator": {
+   "value": "Succinct",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/l2beat/l2beat/blob/882089cd21ff9bc915712572293af67a716cacbf/packages/config/src/projects/sp1hypercube/sp1hypercube.ts",
+    "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "packages/config/src/projects/sp1hypercube/sp1hypercube.ts",
+      "text": "creator: 'Succinct'",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     }
+    ]
+   }
+  },
+  "repository": {
+   "value": "https://github.com/succinctlabs/sp1",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/succinctlabs/sp1",
+    "commit": "2a6e3f3bf48423192a1dd5facfbbae7acec2a151",
+    "checkedOn": "2026-12-14",
+    "note": "Default branch main; commit is its head on the check date, and every quote below without its own commit is read at this commit."
+   }
+  },
+  "license": {
+   "value": "MIT OR Apache-2.0",
+   "provenance": {
+    "tag": "INFERRED",
+    "source": "https://github.com/succinctlabs/sp1/blob/2a6e3f3bf48423192a1dd5facfbbae7acec2a151/LICENSE-MIT",
+    "commit": "2a6e3f3bf48423192a1dd5facfbbae7acec2a151",
+    "checkedOn": "2026-12-14",
+    "reasoning": "The repository root holds both LICENSE-MIT and LICENSE-APACHE; the usual reading of that layout is a choice of either licence.",
+    "quotes": [
+     {
+      "path": "LICENSE-MIT",
+      "text": "The MIT License (MIT)"
+     },
+     {
+      "path": "LICENSE-APACHE",
+      "text": "Apache License"
+     }
+    ]
+   }
+  },
+  "latestRelease": {
+   "value": {
+    "tag": "v6.10.0",
+    "publishedAt": "2026-10-23"
+   },
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/succinctlabs/sp1/releases/tag/v6.10.0",
+    "commit": "d83ed91f96701209613720708f36ffce0e98ed33",
+    "checkedOn": "2026-12-14",
+    "note": "GitHub releases API, latest release; commit is the commit the tag points to."
+   }
+  },
+  "proofSystemInfo": {
+   "value": "zkVM for RISC-V programs whose prover is built on Plonky3 over the KoalaBear field; proofs are wrapped into Groth16 or PLONK over BN254 for on-chain verification.",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/succinctlabs/sp1/blob/2a6e3f3bf48423192a1dd5facfbbae7acec2a151/README.md",
+    "commit": "2a6e3f3bf48423192a1dd5facfbbae7acec2a151",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "The SP1's prover is powered by the Plonky3 toolkit."
+     },
+     {
+      "path": "slop/crates/koala-bear/README.md",
+      "text": "KoalaBear prime field with Poseidon2 configuration for SLOP."
+     },
+     {
+      "path": "crates/prover/CIRCUITS.md",
+      "text": "# BN254 Wrapping Circuits"
+     },
+     {
+      "path": "crates/verifier/README.md",
+      "text": "`groth16`: Verifiers for Groth16 proofs."
+     },
+     {
+      "path": "crates/verifier/README.md",
+      "text": "`plonk`: Verifiers for Plonk proofs."
+     }
+    ]
+   }
+  },
+  "techStack": {
+   "value": {
+    "core": [
+     "STARK.Plonky3",
+     "Field.KoalaBear",
+     "ISA.RISCV64"
+    ],
+    "finalWrap": [
+     "Groth16.SP1_v6_1_0",
+     "Plonk.Gnark",
+     "curve.BN254"
+    ]
+   },
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/l2beat/l2beat/blob/882089cd21ff9bc915712572293af67a716cacbf/packages/config/src/projects/sp1hypercube/sp1hypercube.ts",
+    "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "packages/config/src/projects/sp1hypercube/sp1hypercube.ts",
+      "text": "ZK_CATALOG_TAGS.STARK.Plonky3,",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     },
+     {
+      "path": "packages/config/src/projects/sp1hypercube/sp1hypercube.ts",
+      "text": "ZK_CATALOG_TAGS.ISA.RISCV64,",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     },
+     {
+      "path": "packages/config/src/projects/sp1hypercube/sp1hypercube.ts",
+      "text": "ZK_CATALOG_TAGS.Field.KoalaBear,",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     },
+     {
+      "path": "packages/config/src/projects/sp1hypercube/sp1hypercube.ts",
+      "text": "ZK_CATALOG_TAGS.Groth16.SP1_v6_1_0,",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     },
+     {
+      "path": "packages/config/src/projects/sp1hypercube/sp1hypercube.ts",
+      "text": "ZK_CATALOG_TAGS.Plonk.Gnark,",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     }
+    ],
+    "note": "Tags as ETHBEAT lists them for SP1 Hypercube."
+   }
+  },
+  "trustedSetups": {
+   "value": [
+    {
+     "id": "AztecIgnition",
+     "name": "Aztec Ignition",
+     "shortDescription": "Used by the PLONK wrap (ETHBEAT)."
+    },
+    {
+     "id": "SP1HypercubeGroth16_v6_1_0",
+     "name": "SP1 Hypercube v6.1.0 Groth16 circuit-specific setup",
+     "shortDescription": "Trusted setup ceremony for the SP1 Hypercube Groth16 final wrap circuits."
+    }
+   ],
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/l2beat/l2beat/blob/882089cd21ff9bc915712572293af67a716cacbf/packages/config/src/projects/sp1hypercube/sp1hypercube.ts",
+    "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "packages/config/src/projects/sp1hypercube/sp1hypercube.ts",
+      "text": "...TRUSTED_SETUPS.AztecIgnition,",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     },
+     {
+      "path": "packages/config/src/projects/sp1hypercube/sp1hypercube.ts",
+      "text": "...TRUSTED_SETUPS.SP1HypercubeGroth16_v6_1_0,",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     },
+     {
+      "path": "crates/prover/CIRCUITS.md",
+      "text": "a trusted setup ceremony. To learn more about how the ceremony was organized",
+      "repo": "succinctlabs/sp1",
+      "commit": "2a6e3f3bf48423192a1dd5facfbbae7acec2a151"
+     }
+    ]
+   }
+  },
+  "evmVerifier": {
+   "value": "Groth16 and PLONK proofs over BN254 checked by deployed verifier contracts that ETHBEAT lists",
+   "provenance": {
+    "tag": "INFERRED",
+    "source": "https://github.com/l2beat/l2beat/blob/882089cd21ff9bc915712572293af67a716cacbf/packages/config/src/projects/sp1hypercube/sp1hypercube.ts",
+    "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+    "checkedOn": "2026-12-14",
+    "reasoning": "ETHBEAT's SP1 Hypercube entry lists verifier hashes with known deployments.",
+    "quotes": [
+     {
+      "path": "packages/config/src/projects/sp1hypercube/sp1hypercube.ts",
+      "text": "verifierHashes",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     },
+     {
+      "path": "packages/config/src/projects/sp1hypercube/sp1hypercube.ts",
+      "text": "knownDeployments",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     }
+    ]
+   }
+  },
+  "ethbeatProject": {
+   "value": "sp1hypercube",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/l2beat/l2beat/blob/882089cd21ff9bc915712572293af67a716cacbf/packages/config/src/projects/sp1hypercube/sp1hypercube.ts",
+    "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "packages/config/src/projects/sp1hypercube/sp1hypercube.ts",
+      "text": "slug: 'sp1hypercube'",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     },
+     {
+      "path": "packages/config/src/projects/sp1hypercube/sp1hypercube.ts",
+      "text": "zkCatalogInfo",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     }
+    ]
+   }
+  },
+  "gas": {
+   "value": [],
+   "provenance": {
+    "tag": "READ",
+    "source": "eth-verifier-costs:rows/table.json",
+    "commit": "bbcf4ae47ab5f8ac794617bbb913edb48c31648f",
+    "checkedOn": "2026-12-14",
+    "note": "No row of eth-verifier-costs at this commit isolates SP1's verifier. The Tacit rows carry an SP1 leg but are attached to the Ziren row, whose terminal verifier their scope text names."
+   }
+  }
+ }
+}

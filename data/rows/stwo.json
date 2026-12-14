@@ -1,0 +1,212 @@
+{
+ "id": "stwo",
+ "name": "Stwo",
+ "fields": {
+  "category": {
+   "value": "library",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/starkware-libs/stwo/blob/d5a6afa9be3bea86032156401d37c079ddd3204d/README.md",
+    "commit": "d5a6afa9be3bea86032156401d37c079ddd3204d",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "This repository ships the foundational prover and verifier crates."
+     }
+    ]
+   }
+  },
+  "creator": {
+   "value": "Starkware",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/l2beat/l2beat/blob/882089cd21ff9bc915712572293af67a716cacbf/packages/config/src/projects/stwo/stwo.ts",
+    "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "packages/config/src/projects/stwo/stwo.ts",
+      "text": "creator: 'Starkware'",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     }
+    ]
+   }
+  },
+  "repository": {
+   "value": "https://github.com/starkware-libs/stwo",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/starkware-libs/stwo",
+    "commit": "d5a6afa9be3bea86032156401d37c079ddd3204d",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "all development on this repository is moved to"
+     }
+    ],
+    "note": "Default branch dev; commit is its head on the check date. The README names starkware-libs/proving as the home of new development."
+   }
+  },
+  "license": {
+   "value": "Apache-2.0",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/starkware-libs/stwo/blob/d5a6afa9be3bea86032156401d37c079ddd3204d/LICENSE",
+    "commit": "d5a6afa9be3bea86032156401d37c079ddd3204d",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "LICENSE",
+      "text": "Apache License"
+     },
+     {
+      "path": "LICENSE",
+      "text": "Version 2.0, January 2004"
+     }
+    ]
+   }
+  },
+  "latestRelease": {
+   "value": {
+    "tag": "v1.0.0",
+    "publishedAt": "2025-07-18"
+   },
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/starkware-libs/stwo/releases/tag/v1.0.0",
+    "commit": "c1bf3e1dc15e27bb439e2044c8745da7f8ce56a9",
+    "checkedOn": "2026-12-14",
+    "note": "GitHub releases API, latest release; commit is the commit the tag points to."
+   }
+  },
+  "proofSystemInfo": {
+   "value": "Circle STARK prover and verifier in Rust over the Mersenne prime field M31; it powers SHARP, StarkWare's shared prover.",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/starkware-libs/stwo/blob/d5a6afa9be3bea86032156401d37c079ddd3204d/README.md",
+    "commit": "d5a6afa9be3bea86032156401d37c079ddd3204d",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "Circle STARK prover and verifier, written in Rust."
+     },
+     {
+      "path": "README.md",
+      "text": "operating natively over the [Mersenne prime](https://en.wikipedia.org/wiki/Mersenne_prime) field"
+     },
+     {
+      "path": "README.md",
+      "text": "It powers [SHARP](https://starkware.co/sharp/), StarkWare's Shared Prover"
+     }
+    ]
+   }
+  },
+  "techStack": {
+   "value": {
+    "core": [
+     "STARK.Stwo",
+     "Field.Mersenne31"
+    ]
+   },
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/l2beat/l2beat/blob/882089cd21ff9bc915712572293af67a716cacbf/packages/config/src/projects/stwo/stwo.ts",
+    "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "packages/config/src/projects/stwo/stwo.ts",
+      "text": "ZK_CATALOG_TAGS.STARK.Stwo,",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     },
+     {
+      "path": "packages/config/src/projects/stwo/stwo.ts",
+      "text": "ZK_CATALOG_TAGS.Field.Mersenne31,",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     }
+    ]
+   }
+  },
+  "trustedSetups": {
+   "value": [
+    {
+     "id": "TransparentSetup",
+     "name": "Transparent setup",
+     "shortDescription": "No trusted setup."
+    }
+   ],
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/l2beat/l2beat/blob/882089cd21ff9bc915712572293af67a716cacbf/packages/config/src/projects/stwo/stwo.ts",
+    "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "packages/config/src/projects/stwo/stwo.ts",
+      "text": "...TRUSTED_SETUPS.TransparentSetup,",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     }
+    ]
+   }
+  },
+  "evmVerifier": {
+   "value": "Proofs reach Ethereum through SHARP, which verifies them on-chain",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/starkware-libs/stwo/blob/d5a6afa9be3bea86032156401d37c079ddd3204d/README.md",
+    "commit": "d5a6afa9be3bea86032156401d37c079ddd3204d",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "other STARK-backed systems running on Ethereum."
+     },
+     {
+      "path": "README.md",
+      "text": "verified on-chain, at scale, every day."
+     }
+    ]
+   }
+  },
+  "ethbeatProject": {
+   "value": "stwo",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/l2beat/l2beat/blob/882089cd21ff9bc915712572293af67a716cacbf/packages/config/src/projects/stwo/stwo.ts",
+    "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "packages/config/src/projects/stwo/stwo.ts",
+      "text": "slug: 'stwo'",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     },
+     {
+      "path": "packages/config/src/projects/stwo/stwo.ts",
+      "text": "zkCatalogInfo",
+      "repo": "l2beat/l2beat",
+      "commit": "882089cd21ff9bc915712572293af67a716cacbf"
+     }
+    ]
+   }
+  },
+  "gas": {
+   "value": [],
+   "provenance": {
+    "tag": "READ",
+    "source": "eth-verifier-costs:rows/table.json",
+    "commit": "bbcf4ae47ab5f8ac794617bbb913edb48c31648f",
+    "checkedOn": "2026-12-14",
+    "note": "No row of eth-verifier-costs at this commit measures this stack."
+   }
+  }
+ }
+}

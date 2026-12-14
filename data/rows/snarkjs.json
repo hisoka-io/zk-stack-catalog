@@ -1,0 +1,221 @@
+{
+ "id": "snarkjs",
+ "name": "snarkjs (with circom)",
+ "fields": {
+  "category": {
+   "value": "library",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/iden3/snarkjs/blob/f4f9035fdc5468148c67a88b0cc7ae5517d60fca/README.md",
+    "commit": "f4f9035fdc5468148c67a88b0cc7ae5517d60fca",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "implementation of zkSNARK and PLONK schemes.** It uses the Groth16 Protocol (3 points only and 3 pairings), PLONK, and FFLONK."
+     }
+    ]
+   }
+  },
+  "creator": {
+   "value": "iden3",
+   "provenance": {
+    "tag": "INFERRED",
+    "source": "https://github.com/iden3/snarkjs/blob/f4f9035fdc5468148c67a88b0cc7ae5517d60fca/README.md",
+    "commit": "f4f9035fdc5468148c67a88b0cc7ae5517d60fca",
+    "checkedOn": "2026-12-14",
+    "reasoning": "The repository is owned by the iden3 organisation, which also publishes the circom compiler.",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "This library includes all the tools required to perform trusted setup multi-party ceremonies"
+     }
+    ]
+   }
+  },
+  "repository": {
+   "value": "https://github.com/iden3/snarkjs",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/iden3/snarkjs",
+    "commit": "f4f9035fdc5468148c67a88b0cc7ae5517d60fca",
+    "checkedOn": "2026-12-14",
+    "note": "Default branch master; commit is its head on the check date, and every quote below without its own commit is read at this commit."
+   }
+  },
+  "license": {
+   "value": "GPL-3.0",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/iden3/snarkjs/blob/f4f9035fdc5468148c67a88b0cc7ae5517d60fca/COPYING",
+    "commit": "f4f9035fdc5468148c67a88b0cc7ae5517d60fca",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "COPYING",
+      "text": "GNU GENERAL PUBLIC LICENSE"
+     },
+     {
+      "path": "COPYING",
+      "text": "Version 3, 29 June 2007"
+     }
+    ]
+   }
+  },
+  "latestRelease": {
+   "value": {
+    "tag": "v0.7.6",
+    "publishedAt": "2026-01-26"
+   },
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/iden3/snarkjs/releases/tag/v0.7.6",
+    "commit": "9a8f1c0083d18b9b5e18f526cfd729e7259423be",
+    "checkedOn": "2026-12-14",
+    "note": "GitHub releases API, latest release; commit is the commit the tag points to."
+   }
+  },
+  "proofSystemInfo": {
+   "value": "JavaScript and WebAssembly implementation of Groth16, PLONK and FFLONK, with tools for powers-of-tau and phase 2 ceremonies, over BN254 (bn128) or BLS12-381; it proves R1CS circuits such as those the circom compiler emits.",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/iden3/snarkjs/blob/f4f9035fdc5468148c67a88b0cc7ae5517d60fca/README.md",
+    "commit": "f4f9035fdc5468148c67a88b0cc7ae5517d60fca",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "implementation of zkSNARK and PLONK schemes.** It uses the Groth16 Protocol (3 points only and 3 pairings), PLONK, and FFLONK."
+     },
+     {
+      "path": "README.md",
+      "text": "Two curves are supported: `bls12381` (BLS12-381) and `bn128` (BN254)."
+     },
+     {
+      "path": "README.md",
+      "text": "snarkjs r1cs info circuit.r1cs"
+     }
+    ]
+   }
+  },
+  "techStack": {
+   "value": {
+    "core": [
+     "Groth16.Snarkjs",
+     "Plonk.PLONK",
+     "Fflonk.Snarkjs",
+     "Arithmetization.R1CS",
+     "curve.BN254",
+     "curve.BLS12-381"
+    ]
+   },
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/iden3/snarkjs/blob/f4f9035fdc5468148c67a88b0cc7ae5517d60fca/README.md",
+    "commit": "f4f9035fdc5468148c67a88b0cc7ae5517d60fca",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "implementation of zkSNARK and PLONK schemes.** It uses the Groth16 Protocol (3 points only and 3 pairings), PLONK, and FFLONK."
+     },
+     {
+      "path": "README.md",
+      "text": "Two curves are supported: `bls12381` (BLS12-381) and `bn128` (BN254)."
+     },
+     {
+      "path": "README.md",
+      "text": "snarkjs r1cs info circuit.r1cs"
+     }
+    ]
+   }
+  },
+  "trustedSetups": {
+   "value": [
+    {
+     "id": "PowersOfTauPlusPhase2",
+     "name": "Powers of tau (phase 1) and a circuit-specific phase 2",
+     "shortDescription": "Groth16 keys need a circuit-specific phase 2 on top of a universal powers-of-tau phase 1."
+    }
+   ],
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/iden3/snarkjs/blob/f4f9035fdc5468148c67a88b0cc7ae5517d60fca/README.md",
+    "commit": "f4f9035fdc5468148c67a88b0cc7ae5517d60fca",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "Any zk-snark project can pick a round from the common phase 1 to start their circuit-specific phase 2 ceremony."
+     }
+    ]
+   }
+  },
+  "evmVerifier": {
+   "value": "Exports a Solidity verifier contract from the final zkey",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/iden3/snarkjs/blob/f4f9035fdc5468148c67a88b0cc7ae5517d60fca/README.md",
+    "commit": "f4f9035fdc5468148c67a88b0cc7ae5517d60fca",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "snarkjs zkey export solidityverifier circuit_final.zkey verifier.sol"
+     }
+    ]
+   }
+  },
+  "ethbeatProject": {
+   "value": null,
+   "provenance": {
+    "tag": "INFERRED",
+    "source": "https://github.com/l2beat/l2beat/tree/882089cd21ff9bc915712572293af67a716cacbf/packages/config/src/projects",
+    "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+    "checkedOn": "2026-12-14",
+    "reasoning": "ETHBEAT lists snarkjs as a tag of the privacy pools that use it rather than as a project. Searched packages/config/src/projects for zkCatalogInfo: 26 files, none for this stack."
+   }
+  },
+  "gas": {
+   "value": [
+    {
+     "rowId": "tornado-withdraw-1eth",
+     "tag": "MEASURED",
+     "system": "Groth16 over BN254 (circom, snarkjs-style verifier)",
+     "scope": "one withdrawal transaction, whole transaction including pool logic and relay; the 5 latest withdrawals in blocks 26,612,024 to 26,621,023",
+     "calldataBytes": 548,
+     "osaka": "349,043 to 349,079",
+     "glamsterdam": "343,043 to 343,079",
+     "glamsterdamTag": "DERIVED (execution held)"
+    },
+    {
+     "rowId": "privacy-pools-withdraw",
+     "tag": "MEASURED",
+     "system": "Groth16 over BN254 (circom, snarkjs-style verifier)",
+     "scope": "one withdrawal transaction, whole transaction including pool logic and relay; the 5 latest withdrawals in blocks 26,612,024 to 26,621,023",
+     "calldataBytes": "772 to 2,692",
+     "osaka": "611,379 to 716,386",
+     "glamsterdam": "605,379 to 710,386",
+     "glamsterdamTag": "DERIVED (execution held)"
+    },
+    {
+     "rowId": "railgun-unshield",
+     "tag": "MEASURED",
+     "system": "Groth16 over BN254 (snarkjs-style verifier)",
+     "scope": "one unshield transaction, whole transaction including pool logic",
+     "calldataBytes": 1476,
+     "osaka": 1132300,
+     "glamsterdam": 1126300,
+     "glamsterdamTag": "DERIVED (execution held)"
+    }
+   ],
+   "provenance": {
+    "tag": "READ",
+    "source": "eth-verifier-costs:rows/table.json",
+    "commit": "bbcf4ae47ab5f8ac794617bbb913edb48c31648f",
+    "checkedOn": "2026-12-14",
+    "note": "Rows measure whole withdrawal or unshield transactions of pools whose verifiers the dataset describes as snarkjs-style Groth16 over BN254; scope includes pool logic. Each row keeps the dataset's tag."
+   }
+  }
+ }
+}

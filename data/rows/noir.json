@@ -1,0 +1,155 @@
+{
+ "id": "noir",
+ "name": "Noir",
+ "fields": {
+  "category": {
+   "value": "dsl",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/noir-lang/noir/blob/bb64d0a177238b6fba0ad40a2ea94adc126164f7/README.md",
+    "commit": "bb64d0a177238b6fba0ad40a2ea94adc126164f7",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "Noir is a Domain Specific Language for SNARK proving systems."
+     }
+    ]
+   }
+  },
+  "creator": {
+   "value": "Aztec Foundation",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/noir-lang/noir/blob/bb64d0a177238b6fba0ad40a2ea94adc126164f7/LICENSE-MIT",
+    "commit": "bb64d0a177238b6fba0ad40a2ea94adc126164f7",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "LICENSE-MIT",
+      "text": "Copyright (c) 2021-2026 Aztec Foundation"
+     }
+    ]
+   }
+  },
+  "repository": {
+   "value": "https://github.com/noir-lang/noir",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/noir-lang/noir",
+    "commit": "bb64d0a177238b6fba0ad40a2ea94adc126164f7",
+    "checkedOn": "2026-12-14",
+    "note": "Default branch master; commit is its head on the check date, and every quote below without its own commit is read at this commit."
+   }
+  },
+  "license": {
+   "value": "MIT OR Apache-2.0",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/noir-lang/noir/blob/bb64d0a177238b6fba0ad40a2ea94adc126164f7/README.md",
+    "commit": "bb64d0a177238b6fba0ad40a2ea94adc126164f7",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "It is distributed under a dual license. (MIT/APACHE)"
+     }
+    ]
+   }
+  },
+  "latestRelease": {
+   "value": {
+    "tag": "v1.0.0",
+    "publishedAt": "2026-10-29"
+   },
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/noir-lang/noir/releases/tag/v1.0.0",
+    "commit": "275d3ab1a5c916c6ea73e8d6b943f685f574500c",
+    "checkedOn": "2026-12-14",
+    "note": "GitHub releases API, latest release; commit is the commit the tag points to."
+   }
+  },
+  "proofSystemInfo": {
+   "value": "Circuit language that compiles to ACIR, an intermediate representation consumed by ACIR-compatible proving systems; the proof system is the chosen backend's.",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/noir-lang/noir/blob/bb64d0a177238b6fba0ad40a2ea94adc126164f7/README.md",
+    "commit": "bb64d0a177238b6fba0ad40a2ea94adc126164f7",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "It has been designed to use any ACIR compatible proving system."
+     }
+    ]
+   }
+  },
+  "techStack": {
+   "value": {
+    "core": [
+     "Other.DSL",
+     "Arithmetization.ACIR"
+    ]
+   },
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/noir-lang/noir/blob/bb64d0a177238b6fba0ad40a2ea94adc126164f7/README.md",
+    "commit": "bb64d0a177238b6fba0ad40a2ea94adc126164f7",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "It has been designed to use any ACIR compatible proving system."
+     }
+    ]
+   }
+  },
+  "trustedSetups": {
+   "value": [],
+   "provenance": {
+    "tag": "INFERRED",
+    "source": "https://github.com/noir-lang/noir/blob/bb64d0a177238b6fba0ad40a2ea94adc126164f7/README.md",
+    "commit": "bb64d0a177238b6fba0ad40a2ea94adc126164f7",
+    "checkedOn": "2026-12-14",
+    "reasoning": "Noir compiles circuits and runs no setup; a setup, if any, belongs to the backend (for example the Barretenberg row)."
+   }
+  },
+  "evmVerifier": {
+   "value": "Through a backend that emits a Solidity verifier, for example Barretenberg",
+   "provenance": {
+    "tag": "INFERRED",
+    "source": "https://github.com/AztecProtocol/aztec-packages/blob/10ed5e21d8871df437975aa34424c6ca71a7ec2c/barretenberg/docs/docs/index.md",
+    "commit": "10ed5e21d8871df437975aa34424c6ca71a7ec2c",
+    "checkedOn": "2026-12-14",
+    "reasoning": "Barretenberg's documentation describes on-chain verification through Solidity verifiers for the circuits it proves, which include Noir's ACIR.",
+    "quotes": [
+     {
+      "path": "barretenberg/docs/docs/index.md",
+      "text": "including onchain via Solidity verifiers"
+     }
+    ]
+   }
+  },
+  "ethbeatProject": {
+   "value": null,
+   "provenance": {
+    "tag": "INFERRED",
+    "source": "https://github.com/l2beat/l2beat/tree/882089cd21ff9bc915712572293af67a716cacbf/packages/config/src/projects",
+    "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+    "checkedOn": "2026-12-14",
+    "reasoning": "ETHBEAT lists deployed proving systems, and Noir is a circuit language. Searched packages/config/src/projects for zkCatalogInfo: 26 files, none for this stack."
+   }
+  },
+  "gas": {
+   "value": [],
+   "provenance": {
+    "tag": "READ",
+    "source": "eth-verifier-costs:rows/table.json",
+    "commit": "bbcf4ae47ab5f8ac794617bbb913edb48c31648f",
+    "checkedOn": "2026-12-14",
+    "note": "No row of eth-verifier-costs at this commit measures this stack."
+   }
+  }
+ }
+}

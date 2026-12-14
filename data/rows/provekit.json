@@ -1,0 +1,191 @@
+{
+ "id": "provekit",
+ "name": "ProveKit",
+ "fields": {
+  "category": {
+   "value": "backend",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/worldfnd/provekit/blob/5ecf4c7987b35b33e9abd0f807b8e31804bbbc8f/README.md",
+    "commit": "5ecf4c7987b35b33e9abd0f807b8e31804bbbc8f",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "ProveKit compiles [Noir](https://noir-lang.org/) programs to R1CS constraints and generates and verifies [WHIR](https://github.com/WizardOfMenlo/whir) proofs using a Spartan-based protocol."
+     }
+    ]
+   }
+  },
+  "creator": {
+   "value": "World Foundation",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/worldfnd/provekit/blob/5ecf4c7987b35b33e9abd0f807b8e31804bbbc8f/LICENSE.md",
+    "commit": "5ecf4c7987b35b33e9abd0f807b8e31804bbbc8f",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "LICENSE.md",
+      "text": "Copyright (c) 2026 World Foundation"
+     }
+    ]
+   }
+  },
+  "repository": {
+   "value": "https://github.com/worldfnd/provekit",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/worldfnd/provekit",
+    "commit": "5ecf4c7987b35b33e9abd0f807b8e31804bbbc8f",
+    "checkedOn": "2026-12-14",
+    "note": "Default branch main; commit is its head on the check date, and every quote below without its own commit is read at this commit."
+   }
+  },
+  "license": {
+   "value": "MIT",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/worldfnd/provekit/blob/5ecf4c7987b35b33e9abd0f807b8e31804bbbc8f/LICENSE.md",
+    "commit": "5ecf4c7987b35b33e9abd0f807b8e31804bbbc8f",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "LICENSE.md",
+      "text": "Permission is hereby granted, free of charge, to any person obtaining a copy of this software"
+     }
+    ]
+   }
+  },
+  "latestRelease": {
+   "value": {
+    "tag": "v1.0.3",
+    "publishedAt": "2026-10-27"
+   },
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/worldfnd/provekit/releases/tag/v1.0.3",
+    "commit": "00cbd7daba13e6ee1ee05d0b4a096a9ea0427ac4",
+    "checkedOn": "2026-12-14",
+    "note": "GitHub releases API, latest release; commit is the commit the tag points to."
+   }
+  },
+  "proofSystemInfo": {
+   "value": "Compiles Noir programs to R1CS and proves them with a Spartan-based protocol over the WHIR polynomial commitment; an optional gnark Groth16 recursive verifier wraps proofs for on-chain use.",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/worldfnd/provekit/blob/5ecf4c7987b35b33e9abd0f807b8e31804bbbc8f/README.md",
+    "commit": "5ecf4c7987b35b33e9abd0f807b8e31804bbbc8f",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "ProveKit compiles [Noir](https://noir-lang.org/) programs to R1CS constraints and generates and verifies [WHIR](https://github.com/WizardOfMenlo/whir) proofs using a Spartan-based protocol."
+     },
+     {
+      "path": "README.md",
+      "text": "export verifier/proof data for a recursive verifier when an on-chain Groth16 wrapper is required."
+     }
+    ]
+   }
+  },
+  "techStack": {
+   "value": {
+    "core": [
+     "Other.Spartan",
+     "PCS.WHIR",
+     "Arithmetization.R1CS"
+    ],
+    "finalWrap": [
+     "Groth16.Gnark"
+    ]
+   },
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/worldfnd/provekit/blob/5ecf4c7987b35b33e9abd0f807b8e31804bbbc8f/README.md",
+    "commit": "5ecf4c7987b35b33e9abd0f807b8e31804bbbc8f",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "ProveKit compiles [Noir](https://noir-lang.org/) programs to R1CS constraints and generates and verifies [WHIR](https://github.com/WizardOfMenlo/whir) proofs using a Spartan-based protocol."
+     },
+     {
+      "path": "README.md",
+      "text": "Go + gnark verifier wrapper for Groth16 recursion"
+     }
+    ]
+   }
+  },
+  "trustedSetups": {
+   "value": [],
+   "provenance": {
+    "tag": "INFERRED",
+    "source": "https://github.com/worldfnd/provekit/blob/5ecf4c7987b35b33e9abd0f807b8e31804bbbc8f/README.md",
+    "commit": "5ecf4c7987b35b33e9abd0f807b8e31804bbbc8f",
+    "checkedOn": "2026-12-14",
+    "reasoning": "Spartan with WHIR commits through Merkle trees and needs no setup; the optional Groth16 wrap needs a circuit-specific setup that the README leaves unnamed.",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "export verifier/proof data for a recursive verifier when an on-chain Groth16 wrapper is required."
+     }
+    ]
+   }
+  },
+  "evmVerifier": {
+   "value": "Through the optional gnark Groth16 recursive verifier; a direct EVM verifier for the WHIR proof is unstated in the README at the pinned commit",
+   "provenance": {
+    "tag": "READ",
+    "source": "https://github.com/worldfnd/provekit/blob/5ecf4c7987b35b33e9abd0f807b8e31804bbbc8f/README.md",
+    "commit": "5ecf4c7987b35b33e9abd0f807b8e31804bbbc8f",
+    "checkedOn": "2026-12-14",
+    "quotes": [
+     {
+      "path": "README.md",
+      "text": "export verifier/proof data for a recursive verifier when an on-chain Groth16 wrapper is required."
+     }
+    ]
+   }
+  },
+  "ethbeatProject": {
+   "value": null,
+   "provenance": {
+    "tag": "INFERRED",
+    "source": "https://github.com/l2beat/l2beat/tree/882089cd21ff9bc915712572293af67a716cacbf/packages/config/src/projects",
+    "commit": "882089cd21ff9bc915712572293af67a716cacbf",
+    "checkedOn": "2026-12-14",
+    "reasoning": "ETHBEAT lists deployed proving systems; this stack has no zkCatalogInfo entry of its own. Searched packages/config/src/projects for zkCatalogInfo: 26 files, none for this stack."
+   }
+  },
+  "gas": {
+   "value": [
+    {
+     "rowId": "howl-whir-staged-transfer",
+     "tag": "MEASURED",
+     "system": "Spartan + WHIR over the BN254 scalar field (ProveKit, Keccak transcript), staged verify-and-record, no recursion",
+     "scope": "verify of one transfer proof: the proof transaction, 2 stage transactions and a final verify() call that reads the record (verifier only; one-time creates and the matrix data contracts excluded)",
+     "calldataBytes": 115460,
+     "osaka": 39419946,
+     "glamsterdam": 39743760
+    },
+    {
+     "rowId": "howl-whir-staged-withdraw",
+     "tag": "MEASURED",
+     "system": "Spartan + WHIR over the BN254 scalar field (ProveKit, Keccak transcript), staged verify-and-record, no recursion",
+     "scope": "verify of one withdraw proof: the proof transaction, 3 stage transactions and a final verify() call that reads the record (verifier only; one-time creates and the matrix data contracts excluded)",
+     "calldataBytes": 115172,
+     "osaka": 50144895,
+     "glamsterdam": 50474025
+    }
+   ],
+   "provenance": {
+    "tag": "READ",
+    "source": "eth-verifier-costs:rows/table.json",
+    "commit": "bbcf4ae47ab5f8ac794617bbb913edb48c31648f",
+    "checkedOn": "2026-12-14",
+    "note": "Rows measure a Solidity port of the Spartan + WHIR verifier checking ProveKit proofs (system text of each row); they are not ProveKit's own verifier. Each row keeps the dataset's tag."
+   }
+  }
+ }
+}

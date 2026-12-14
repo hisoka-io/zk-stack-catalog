@@ -1,0 +1,5 @@
+{
+ "howl-ultrahonk-transfer": "whole pool transaction; the verifier-only row of the same proof is attached to Barretenberg",
+ "howl-ultrahonk-withdraw": "whole pool transaction; the verifier-only row of the same proof is attached to Barretenberg",
+ "sol-whir-p3-koalabear-quintic": "verifies a WHIR implementation (whir-p3) that is not a row in this catalog"
+}
