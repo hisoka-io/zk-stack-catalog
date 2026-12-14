@@ -4,7 +4,7 @@ A machine-readable catalog of 20 zero-knowledge proving stacks (circuit language
 libraries and zkVMs). Every fact carries its provenance: a tag (MEASURED, READ or INFERRED), a source URL, the commit
 or block it was read at and the check date. Field names follow the ETHBEAT ZK Catalog where one exists. The verifier
 gas column comes from [hisoka-io/eth-verifier-costs](https://github.com/hisoka-io/eth-verifier-costs) at commit
-`bbcf4ae`.
+`6934ccb`.
 
 **Headline:** on 2026-12-14, 220 of 220 facts carry provenance, 172 of 172 READ facts have a script check and 292 of
 292 source checks pass. The script checks are a quote re-read from the source at its commit (113), the release API
@@ -39,11 +39,11 @@ run then stops with a message naming the reset time, and the response cache lets
 | READ facts with a script check (quote, release API, repository read, gas cell) | 172 of 172 | MEASURED (`stats`) |
 | Licence values supported by their quotes; READ creator values found in their quotes | 20 of 20; 17 of 17 | MEASURED (`validate`) |
 | Source checks passing: quotes, repository commits, release tags and dates | 292 of 292 (252 quotes) | MEASURED (`verify-sources`) |
-| URLs in the data answering HTTP 200 | 119 of 119 | MEASURED (`linkcheck`) |
+| URLs in the data answering HTTP 200 | 120 of 120 | MEASURED (`linkcheck`) |
 | Rows cross-linked to an ETHBEAT ZK Catalog project | 6 of 20 | READ (l2beat/l2beat at `882089cd`) |
 | eth-verifier-costs rows attached to a stack, cell for cell; the other 3 listed with a reason | 14 of 17 | MEASURED (`validate`) |
 | eth-verifier-costs rows measuring Howl or its two companion labs, each with repository, commit and status | 8 of 17 | MEASURED (`stats`) |
-| Gas extract re-derived from eth-verifier-costs at commit `bbcf4ae` (blob re-hashed) | byte for byte | MEASURED (`verify-gas`) |
+| Gas extract re-derived from eth-verifier-costs at commit `6934ccb` (blob re-hashed) | byte for byte | MEASURED (`verify-gas`) |
 | Checks shown able to fail (plant, red with the expected line, restore by sha256, green) | 38 offline, 6 gas, 6 network cases | MEASURED (`tests/plant-check.sh`) |
 
 Full results with commands and logs: [RESULTS.md](RESULTS.md). Every field of every row, with its source and quotes:
@@ -52,8 +52,8 @@ Full results with commands and logs: [RESULTS.md](RESULTS.md). Every field of ev
 ## The catalog
 
 Rendered from `data/rows/*.json` by `python3 scripts/catalog.py render`. Gas cells: eth-verifier-costs
-[`rows/table.json`](https://github.com/hisoka-io/eth-verifier-costs/blob/bbcf4ae47ab5f8ac794617bbb913edb48c31648f/rows/table.json)
-at commit `bbcf4ae`. Osaka is mainnet's rule set on 2026-12-13, when eth-verifier-costs measured; Glamsterdam rules
+[`rows/table.json`](https://github.com/hisoka-io/eth-verifier-costs/blob/6934ccb1596fd52f603a9ae1f451fbebe238db45/rows/table.json)
+at commit `6934ccb`. Osaka is mainnet's rule set on 2026-12-13, when eth-verifier-costs measured; Glamsterdam rules
 apply on Hoodi from 2026-12-15 19:12:24 UTC (EIP-7773). The Glamsterdam column holds the dataset's `glamsterdam`
 field (Sepolia, where Glamsterdam has been live since 2026-10-06, or the derivation the cell's tag names); the
 dataset's `glamsterdamHoodi` field stays in the dataset. Each cell keeps the dataset's own tags; each row's scope
@@ -88,21 +88,15 @@ Own-work rows: eth-verifier-costs rows that measure Howl or its two companion la
 
 | Row | Stack row | Project | System | What is measured | Osaka | Glamsterdam | Tag | Source of the measured code | Status |
 |---|---|---|---|---|---|---|---|---|---|
-| groth16-bls12-381-deposit | arkworks ark-groth16 | Howl deposit statement ported to Groth16 (noir-groth16-bls12-381 lab) | Groth16 over BLS12-381 via EIP-2537 (seeded setup: measurement only) | verify() of one deposit proof, called directly (verifier only, 274,500 execution) | 308,156 | 302,156 | MEASURED | [hisoka-io/noir-groth16-bls12-381](https://github.com/hisoka-io/noir-groth16-bls12-381/tree/acee1e77ba37ffa7e26e27d06a882894ace4e2a6) at `acee1e77` | public repository; the measured verifier sources and proofs come from an earlier build of its generator (eth-verifier-costs https://github.com/hisoka-io/eth-verifier-costs/blob/bbcf4ae47ab5f8ac794617bbb913edb48c31648f/RESULTS.md section 3); the lab at the cited commit reports 320,097 (withdraw) and 274,392 (deposit) execution for the rebuilt port (README.md lines 36 and 37) |
-| groth16-bls12-381-withdraw | arkworks ark-groth16 | Howl withdraw statement ported to Groth16 (noir-groth16-bls12-381 lab) | Groth16 over BLS12-381 via EIP-2537 (seeded setup: measurement only) | verify() of one withdraw proof, called directly (verifier only, 320,205 execution) | 355,481 | 349,481 | MEASURED | [hisoka-io/noir-groth16-bls12-381](https://github.com/hisoka-io/noir-groth16-bls12-381/tree/acee1e77ba37ffa7e26e27d06a882894ace4e2a6) at `acee1e77` | public repository; the measured verifier sources and proofs come from an earlier build of its generator (eth-verifier-costs https://github.com/hisoka-io/eth-verifier-costs/blob/bbcf4ae47ab5f8ac794617bbb913edb48c31648f/RESULTS.md section 3); the lab at the cited commit reports 320,097 (withdraw) and 274,392 (deposit) execution for the rebuilt port (README.md lines 36 and 37) |
+| groth16-bls12-381-deposit | arkworks ark-groth16 | Howl deposit statement ported to Groth16 (noir-groth16-bls12-381 lab) | Groth16 over BLS12-381 via EIP-2537 (single-party setup from OS randomness: measurement only) | verify() of one deposit proof, called directly (verifier only, 274,500 execution) | 308,156 | 302,156 | MEASURED | [hisoka-io/noir-groth16-bls12-381](https://github.com/hisoka-io/noir-groth16-bls12-381/tree/acee1e77ba37ffa7e26e27d06a882894ace4e2a6) at `acee1e77` | public repository; the measured verifier sources and proofs come from an earlier build of its generator (eth-verifier-costs https://github.com/hisoka-io/eth-verifier-costs/blob/6934ccb1596fd52f603a9ae1f451fbebe238db45/RESULTS.md section 3); the lab at the cited commit reports 320,097 (withdraw) and 274,392 (deposit) execution for the rebuilt port (README.md lines 36 and 37) |
+| groth16-bls12-381-withdraw | arkworks ark-groth16 | Howl withdraw statement ported to Groth16 (noir-groth16-bls12-381 lab) | Groth16 over BLS12-381 via EIP-2537 (single-party setup from OS randomness: measurement only) | verify() of one withdraw proof, called directly (verifier only, 320,205 execution) | 355,481 | 349,481 | MEASURED | [hisoka-io/noir-groth16-bls12-381](https://github.com/hisoka-io/noir-groth16-bls12-381/tree/acee1e77ba37ffa7e26e27d06a882894ace4e2a6) at `acee1e77` | public repository; the measured verifier sources and proofs come from an earlier build of its generator (eth-verifier-costs https://github.com/hisoka-io/eth-verifier-costs/blob/6934ccb1596fd52f603a9ae1f451fbebe238db45/RESULTS.md section 3); the lab at the cited commit reports 320,097 (withdraw) and 274,392 (deposit) execution for the rebuilt port (README.md lines 36 and 37) |
 | howl-ultrahonk-transfer | - | Howl (hisoka-io/darkpool) | UltraHonk ZK over BN254 (bb 5.3.0, optimized verifier) | one transfer transaction on a warm pool, whole transaction including pool logic | 962,035 | 1,067,655 | MEASURED | [hisoka-io/darkpool](https://github.com/hisoka-io/darkpool/tree/b17ae056530b723506a46d52517793712488f491) at `b17ae056` | public repository |
 | howl-ultrahonk-transfer-verify | Barretenberg (bb) | Howl (hisoka-io/darkpool) | UltraHonk ZK over BN254 (bb 5.3.0, optimized verifier) | verify() of one transfer proof, called directly (verifier only, 674,719 execution) | 831,199 | 825,199 | MEASURED | [hisoka-io/darkpool](https://github.com/hisoka-io/darkpool/tree/b17ae056530b723506a46d52517793712488f491) at `b17ae056` | public repository |
 | howl-ultrahonk-withdraw | - | Howl (hisoka-io/darkpool) | UltraHonk ZK over BN254 (bb 5.3.0, optimized verifier) | one withdraw transaction on a warm pool, whole transaction including pool logic | 1,003,007 | 1,205,031 | MEASURED | [hisoka-io/darkpool](https://github.com/hisoka-io/darkpool/tree/b17ae056530b723506a46d52517793712488f491) at `b17ae056` | public repository |
 | howl-ultrahonk-withdraw-verify | Barretenberg (bb) | Howl (hisoka-io/darkpool) | UltraHonk ZK over BN254 (bb 5.3.0, optimized verifier) | verify() of one withdraw proof, called directly (verifier only, 673,039 execution) | 824,799 | 818,799 | MEASURED | [hisoka-io/darkpool](https://github.com/hisoka-io/darkpool/tree/b17ae056530b723506a46d52517793712488f491) at `b17ae056` | public repository |
-| howl-whir-staged-transfer | ProveKit | Howl transfer statement as Spartan + WHIR (howl-whir-evm lab) | Spartan + WHIR over the BN254 scalar field (ProveKit, Keccak transcript), staged verify-and-record, no recursion | verify of one transfer proof: the proof transaction, 2 stage transactions and a final verify() call that reads the record (verifier only; one-time creates and the matrix data contracts excluded) | 39,419,946 | 39,743,760 | MEASURED | howl-whir-evm at development commit `56b2fcdf` | companion lab whose publication is the next milestone; cited at its development commit until then. The measured flows are the ones its scripts/simulate.sh saved at this commit (eth-verifier-costs https://github.com/hisoka-io/eth-verifier-costs/blob/bbcf4ae47ab5f8ac794617bbb913edb48c31648f/RESULTS.md section 3) |
-| howl-whir-staged-withdraw | ProveKit | Howl withdraw statement as Spartan + WHIR (howl-whir-evm lab) | Spartan + WHIR over the BN254 scalar field (ProveKit, Keccak transcript), staged verify-and-record, no recursion | verify of one withdraw proof: the proof transaction, 3 stage transactions and a final verify() call that reads the record (verifier only; one-time creates and the matrix data contracts excluded) | 50,144,895 | 50,474,025 | MEASURED | howl-whir-evm at development commit `56b2fcdf` | companion lab whose publication is the next milestone; cited at its development commit until then. The measured flows are the ones its scripts/simulate.sh saved at this commit (eth-verifier-costs https://github.com/hisoka-io/eth-verifier-costs/blob/bbcf4ae47ab5f8ac794617bbb913edb48c31648f/RESULTS.md section 3) |
+| howl-whir-staged-transfer | ProveKit | Howl transfer statement as Spartan + WHIR (howl-whir-evm lab) | Spartan + WHIR over the BN254 scalar field (ProveKit, Keccak transcript), staged verify-and-record, no recursion | verify of one transfer proof: the proof transaction, 2 stage transactions and a final verify() call that reads the record (verifier only; one-time creates and the matrix data contracts excluded) | 39,419,946 | 39,743,760 | MEASURED | howl-whir-evm at development commit `56b2fcdf` | companion lab whose publication is the next milestone; cited at its development commit until then. The measured flows are the ones its scripts/simulate.sh saved at this commit (eth-verifier-costs https://github.com/hisoka-io/eth-verifier-costs/blob/6934ccb1596fd52f603a9ae1f451fbebe238db45/RESULTS.md section 3) |
+| howl-whir-staged-withdraw | ProveKit | Howl withdraw statement as Spartan + WHIR (howl-whir-evm lab) | Spartan + WHIR over the BN254 scalar field (ProveKit, Keccak transcript), staged verify-and-record, no recursion | verify of one withdraw proof: the proof transaction, 3 stage transactions and a final verify() call that reads the record (verifier only; one-time creates and the matrix data contracts excluded) | 50,144,895 | 50,474,025 | MEASURED | howl-whir-evm at development commit `56b2fcdf` | companion lab whose publication is the next milestone; cited at its development commit until then. The measured flows are the ones its scripts/simulate.sh saved at this commit (eth-verifier-costs https://github.com/hisoka-io/eth-verifier-costs/blob/6934ccb1596fd52f603a9ae1f451fbebe238db45/RESULTS.md section 3) |
 <!-- catalog:end -->
-
-The gas extract quotes eth-verifier-costs as published at `bbcf4ae`, including the two Groth16 rows' "seeded setup"
-wording; the correction lands in a follow-up eth-verifier-costs commit. Those keys come from a single-party
-circuit-specific setup that the noir-groth16-bls12-381 lab's nbls draws from the OS random source
-([`nbls/src/groth.rs:51`](https://github.com/hisoka-io/noir-groth16-bls12-381/blob/acee1e77ba37ffa7e26e27d06a882894ace4e2a6/nbls/src/groth.rs#L51) at `acee1e77`), so they are measurement keys
-only (no ceremony).
 
 ## Data model
 
@@ -130,7 +124,7 @@ only (no ceremony).
 - ETHBEAT ZK Catalog (formerly L2BEAT), [l2beat/l2beat](https://github.com/l2beat/l2beat), MIT: field names, tag
   vocabulary, trusted-setup names, and six project cross-links.
 - eth-verifier-costs, a companion dataset of verifier gas under Osaka and Glamsterdam rules,
-  [hisoka-io/eth-verifier-costs](https://github.com/hisoka-io/eth-verifier-costs) at `bbcf4ae`, MIT OR Apache-2.0:
+  [hisoka-io/eth-verifier-costs](https://github.com/hisoka-io/eth-verifier-costs) at `6934ccb`, MIT OR Apache-2.0:
   every gas cell.
 - Measured code of the own-work rows: Howl at [hisoka-io/darkpool](https://github.com/hisoka-io/darkpool) `b17ae056`,
   the companion lab [hisoka-io/noir-groth16-bls12-381](https://github.com/hisoka-io/noir-groth16-bls12-381/tree/acee1e77ba37ffa7e26e27d06a882894ace4e2a6) `acee1e77`, and the companion lab

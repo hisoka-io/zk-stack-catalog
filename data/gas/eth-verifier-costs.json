@@ -1,7 +1,7 @@
 {
- "commit": "bbcf4ae47ab5f8ac794617bbb913edb48c31648f",
+ "commit": "6934ccb1596fd52f603a9ae1f451fbebe238db45",
  "dataset": "eth-verifier-costs",
- "gitBlob": "76429575b91e92744a64ba7100c4bbf09e132f65",
+ "gitBlob": "e8c4a9e6f9f82bd5ce2702570b3b6758d474cb4a",
  "path": "rows/table.json",
  "rows": {
   "groth16-bls12-381-deposit": {
@@ -11,11 +11,11 @@
    "ownWork": {
     "commit": "acee1e77ba37ffa7e26e27d06a882894ace4e2a6",
     "repository": "https://github.com/hisoka-io/noir-groth16-bls12-381",
-    "status": "public repository; the measured verifier sources and proofs come from an earlier build of its generator (eth-verifier-costs https://github.com/hisoka-io/eth-verifier-costs/blob/bbcf4ae47ab5f8ac794617bbb913edb48c31648f/RESULTS.md section 3); the lab at the cited commit reports 320,097 (withdraw) and 274,392 (deposit) execution for the rebuilt port (README.md lines 36 and 37)"
+    "status": "public repository; the measured verifier sources and proofs come from an earlier build of its generator (eth-verifier-costs https://github.com/hisoka-io/eth-verifier-costs/blob/6934ccb1596fd52f603a9ae1f451fbebe238db45/RESULTS.md section 3); the lab at the cited commit reports 320,097 (withdraw) and 274,392 (deposit) execution for the rebuilt port (README.md lines 36 and 37)"
    },
    "project": "Howl deposit statement ported to Groth16 (noir-groth16-bls12-381 lab)",
    "scope": "verify() of one deposit proof, called directly (verifier only, 274,500 execution)",
-   "system": "Groth16 over BLS12-381 via EIP-2537 (seeded setup: measurement only)",
+   "system": "Groth16 over BLS12-381 via EIP-2537 (single-party setup from OS randomness: measurement only)",
    "tag": "MEASURED"
   },
   "groth16-bls12-381-withdraw": {
@@ -25,11 +25,11 @@
    "ownWork": {
     "commit": "acee1e77ba37ffa7e26e27d06a882894ace4e2a6",
     "repository": "https://github.com/hisoka-io/noir-groth16-bls12-381",
-    "status": "public repository; the measured verifier sources and proofs come from an earlier build of its generator (eth-verifier-costs https://github.com/hisoka-io/eth-verifier-costs/blob/bbcf4ae47ab5f8ac794617bbb913edb48c31648f/RESULTS.md section 3); the lab at the cited commit reports 320,097 (withdraw) and 274,392 (deposit) execution for the rebuilt port (README.md lines 36 and 37)"
+    "status": "public repository; the measured verifier sources and proofs come from an earlier build of its generator (eth-verifier-costs https://github.com/hisoka-io/eth-verifier-costs/blob/6934ccb1596fd52f603a9ae1f451fbebe238db45/RESULTS.md section 3); the lab at the cited commit reports 320,097 (withdraw) and 274,392 (deposit) execution for the rebuilt port (README.md lines 36 and 37)"
    },
    "project": "Howl withdraw statement ported to Groth16 (noir-groth16-bls12-381 lab)",
    "scope": "verify() of one withdraw proof, called directly (verifier only, 320,205 execution)",
-   "system": "Groth16 over BLS12-381 via EIP-2537 (seeded setup: measurement only)",
+   "system": "Groth16 over BLS12-381 via EIP-2537 (single-party setup from OS randomness: measurement only)",
    "tag": "MEASURED"
   },
   "howl-ultrahonk-transfer": {
@@ -95,7 +95,7 @@
    "ownWork": {
     "commit": "56b2fcdfb6f1f0a05593c0345a73f25797cb8db2",
     "repository": "howl-whir-evm",
-    "status": "companion lab whose publication is the next milestone; cited at its development commit until then. The measured flows are the ones its scripts/simulate.sh saved at this commit (eth-verifier-costs https://github.com/hisoka-io/eth-verifier-costs/blob/bbcf4ae47ab5f8ac794617bbb913edb48c31648f/RESULTS.md section 3)"
+    "status": "companion lab whose publication is the next milestone; cited at its development commit until then. The measured flows are the ones its scripts/simulate.sh saved at this commit (eth-verifier-costs https://github.com/hisoka-io/eth-verifier-costs/blob/6934ccb1596fd52f603a9ae1f451fbebe238db45/RESULTS.md section 3)"
    },
    "project": "Howl transfer statement as Spartan + WHIR (howl-whir-evm lab)",
    "scope": "verify of one transfer proof: the proof transaction, 2 stage transactions and a final verify() call that reads the record (verifier only; one-time creates and the matrix data contracts excluded)",
@@ -110,7 +110,7 @@
    "ownWork": {
     "commit": "56b2fcdfb6f1f0a05593c0345a73f25797cb8db2",
     "repository": "howl-whir-evm",
-    "status": "companion lab whose publication is the next milestone; cited at its development commit until then. The measured flows are the ones its scripts/simulate.sh saved at this commit (eth-verifier-costs https://github.com/hisoka-io/eth-verifier-costs/blob/bbcf4ae47ab5f8ac794617bbb913edb48c31648f/RESULTS.md section 3)"
+    "status": "companion lab whose publication is the next milestone; cited at its development commit until then. The measured flows are the ones its scripts/simulate.sh saved at this commit (eth-verifier-costs https://github.com/hisoka-io/eth-verifier-costs/blob/6934ccb1596fd52f603a9ae1f451fbebe238db45/RESULTS.md section 3)"
    },
    "project": "Howl withdraw statement as Spartan + WHIR (howl-whir-evm lab)",
    "scope": "verify of one withdraw proof: the proof transaction, 3 stage transactions and a final verify() call that reads the record (verifier only; one-time creates and the matrix data contracts excluded)",

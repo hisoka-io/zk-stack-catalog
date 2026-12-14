@@ -129,7 +129,7 @@
    "provenance": {
     "tag": "INFERRED",
     "source": "eth-verifier-costs:rows/table.json",
-    "commit": "bbcf4ae47ab5f8ac794617bbb913edb48c31648f",
+    "commit": "6934ccb1596fd52f603a9ae1f451fbebe238db45",
     "checkedOn": "2026-12-14",
     "reasoning": "The dataset's groth16-bls12-381 rows verify proofs made by a lab that proves with arkworks (ark-groth16) over BLS12-381 and checks them through EIP-2537."
    }
@@ -149,7 +149,7 @@
     {
      "rowId": "groth16-bls12-381-withdraw",
      "tag": "MEASURED",
-     "system": "Groth16 over BLS12-381 via EIP-2537 (seeded setup: measurement only)",
+     "system": "Groth16 over BLS12-381 via EIP-2537 (single-party setup from OS randomness: measurement only)",
      "scope": "verify() of one withdraw proof, called directly (verifier only, 320,205 execution)",
      "calldataBytes": 1220,
      "osaka": 355481,
@@ -158,7 +158,7 @@
     {
      "rowId": "groth16-bls12-381-deposit",
      "tag": "MEASURED",
-     "system": "Groth16 over BLS12-381 via EIP-2537 (seeded setup: measurement only)",
+     "system": "Groth16 over BLS12-381 via EIP-2537 (single-party setup from OS randomness: measurement only)",
      "scope": "verify() of one deposit proof, called directly (verifier only, 274,500 execution)",
      "calldataBytes": 1028,
      "osaka": 308156,
@@ -168,9 +168,8 @@
    "provenance": {
     "tag": "READ",
     "source": "eth-verifier-costs:rows/table.json",
-    "commit": "bbcf4ae47ab5f8ac794617bbb913edb48c31648f",
-    "checkedOn": "2026-12-14",
-    "note": "Rows measure verify() of generated EIP-2537 verifiers for proofs made with ark-groth16 over BLS12-381 (verifier only). The keys come from a single-party circuit-specific setup that the lab's nbls draws from the OS random source, so they are measurement keys only (no ceremony). The system cells quote eth-verifier-costs as published at bbcf4ae, whose \"seeded setup\" wording is corrected to this description in a follow-up eth-verifier-costs commit."
+    "commit": "6934ccb1596fd52f603a9ae1f451fbebe238db45",
+    "checkedOn": "2026-12-14"
    }
   }
  }

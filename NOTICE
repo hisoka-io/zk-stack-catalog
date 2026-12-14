@@ -24,7 +24,7 @@ This dataset reuses, with credit:
     DEALINGS IN THE SOFTWARE.
 
 - eth-verifier-costs (companion dataset, MIT OR Apache-2.0, Copyright 2026 The eth-verifier-costs authors),
-  https://github.com/hisoka-io/eth-verifier-costs at commit bbcf4ae47ab5f8ac794617bbb913edb48c31648f: the verifier gas rows in
+  https://github.com/hisoka-io/eth-verifier-costs at commit 6934ccb1596fd52f603a9ae1f451fbebe238db45: the verifier gas rows in
   data/gas/eth-verifier-costs.json (numbers, scope and system text, unchanged; on the 8 rows listed in
   data/gas/own-work.json the project text comes from that file). Its rows name their own upstream sources.
 

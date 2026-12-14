@@ -146,7 +146,7 @@
    "provenance": {
     "tag": "READ",
     "source": "eth-verifier-costs:rows/table.json",
-    "commit": "bbcf4ae47ab5f8ac794617bbb913edb48c31648f",
+    "commit": "6934ccb1596fd52f603a9ae1f451fbebe238db45",
     "checkedOn": "2026-12-14",
     "note": "No row of eth-verifier-costs at this commit measures this stack."
    }

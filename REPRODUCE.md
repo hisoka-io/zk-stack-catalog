@@ -21,11 +21,11 @@ bash tests/plant-check.sh                  # expect: plant-check: 76 ok, 0 wrong
 
 ```sh
 python3 scripts/catalog.py verify-sources  # expect: verify-sources: 292 of 292 checks pass
-python3 scripts/catalog.py linkcheck       # expect: linkcheck: 119 of 119 URLs answer 200
+python3 scripts/catalog.py linkcheck       # expect: linkcheck: 120 of 120 URLs answer 200
 bash tests/plant-check.sh --network        # expect: plant-check: 88 ok, 0 wrong
 ```
 
-## Gas extract (needs a clone of [hisoka-io/eth-verifier-costs](https://github.com/hisoka-io/eth-verifier-costs) holding commit `bbcf4ae`)
+## Gas extract (needs a clone of [hisoka-io/eth-verifier-costs](https://github.com/hisoka-io/eth-verifier-costs) holding commit `6934ccb`)
 
 ```sh
 python3 scripts/catalog.py verify-gas <checkout>        # expect: re-derived byte for byte

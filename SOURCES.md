@@ -7,7 +7,7 @@ Every source read for this dataset, with its licence and what was taken. Per-fac
 | Source | Licence | Reused |
 |---|---|---|
 | [l2beat/l2beat](https://github.com/l2beat/l2beat) at `882089cd21ff9bc915712572293af67a716cacbf` (ETHBEAT ZK Catalog data: `packages/config/src/types.ts`, `common/zkCatalogTags.ts`, `common/zkCatalogTrustedSetups.ts`, `projects/*`; guide `packages/config/ZK_CATALOG.md`) | MIT | field names, tag vocabulary, trusted-setup ids and names, six project cross-links, short quotes; see NOTICE |
-| eth-verifier-costs (companion dataset), [hisoka-io/eth-verifier-costs](https://github.com/hisoka-io/eth-verifier-costs) at `bbcf4ae47ab5f8ac794617bbb913edb48c31648f` ([`rows/table.json`](https://github.com/hisoka-io/eth-verifier-costs/blob/bbcf4ae47ab5f8ac794617bbb913edb48c31648f/rows/table.json)) | MIT OR Apache-2.0 | 17 verifier gas rows, 14 attached to stacks; project text of 8 rows from `data/gas/own-work.json` |
+| eth-verifier-costs (companion dataset), [hisoka-io/eth-verifier-costs](https://github.com/hisoka-io/eth-verifier-costs) at `6934ccb1596fd52f603a9ae1f451fbebe238db45` ([`rows/table.json`](https://github.com/hisoka-io/eth-verifier-costs/blob/6934ccb1596fd52f603a9ae1f451fbebe238db45/rows/table.json)) | MIT OR Apache-2.0 | 17 verifier gas rows, 14 attached to stacks; project text of 8 rows from `data/gas/own-work.json` |
 
 ## Measured code of the own-work gas rows (cited, nothing copied)
 

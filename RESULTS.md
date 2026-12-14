@@ -55,8 +55,8 @@ REPRODUCE.md).
 ## 3. Gas extract and link check (MEASURED)
 
 - `python3 scripts/catalog.py verify-gas <eth-verifier-costs checkout>`:
-  [`rows/table.json`](https://github.com/hisoka-io/eth-verifier-costs/blob/bbcf4ae47ab5f8ac794617bbb913edb48c31648f/rows/table.json)
-  at commit `bbcf4ae` is git blob `76429575`, its content re-hashes to the same id, and re-running the extraction on
+  [`rows/table.json`](https://github.com/hisoka-io/eth-verifier-costs/blob/6934ccb1596fd52f603a9ae1f451fbebe238db45/rows/table.json)
+  at commit `6934ccb` is git blob `e8c4a9e6`, its content re-hashes to the same id, and re-running the extraction on
   it (with `data/gas/own-work.json` applied) reproduces `data/gas/eth-verifier-costs.json` byte for byte.
   eth-verifier-costs is public at [hisoka-io/eth-verifier-costs](https://github.com/hisoka-io/eth-verifier-costs), so
   anyone can run this check on a clone.
@@ -68,7 +68,7 @@ REPRODUCE.md).
   `data/gas/own-work.json` plus an `ownWork` citation and stops on any dataset row that names Howl, Hisoka or a lab
   without an entry. The rendered catalog lists them in their own table, each with its system, what it measures and
   the commit of the measured code.
-- `python3 scripts/catalog.py linkcheck --fresh --report`, `results/linkcheck.json`: **119 of 119 URLs answer HTTP
+- `python3 scripts/catalog.py linkcheck --fresh --report`, `results/linkcheck.json`: **120 of 120 URLs answer HTTP
   200** (sources, repositories, release pages, the six ETHBEAT project pages, one blob URL per quoted file at its
   commit, and the Howl commit of the own-work rows).
 

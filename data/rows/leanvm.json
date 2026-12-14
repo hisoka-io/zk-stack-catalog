@@ -201,7 +201,7 @@
    "provenance": {
     "tag": "READ",
     "source": "eth-verifier-costs:rows/table.json",
-    "commit": "bbcf4ae47ab5f8ac794617bbb913edb48c31648f",
+    "commit": "6934ccb1596fd52f603a9ae1f451fbebe238db45",
     "checkedOn": "2026-12-14",
     "note": "Each gas row keeps the dataset's own tag: MEASURED rows were re-derived from transactions or simulations there, READ rows quote a project's published figure."
    }
