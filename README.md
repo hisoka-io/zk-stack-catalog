@@ -39,7 +39,7 @@ run then stops with a message naming the reset time, and the response cache lets
 | READ facts with a script check (quote, release API, repository read, gas cell) | 172 of 172 | MEASURED (`stats`) |
 | Licence values supported by their quotes; READ creator values found in their quotes | 20 of 20; 17 of 17 | MEASURED (`validate`) |
 | Source checks passing: quotes, repository commits, release tags and dates | 292 of 292 (252 quotes) | MEASURED (`verify-sources`) |
-| URLs in the data answering HTTP 200 | 120 of 120 | MEASURED (`linkcheck`) |
+| URLs in the data answering HTTP 200 | 121 of 121 | MEASURED (`linkcheck`) |
 | Rows cross-linked to an ETHBEAT ZK Catalog project | 6 of 20 | READ (l2beat/l2beat at `882089cd`) |
 | eth-verifier-costs rows attached to a stack, cell for cell; the other 3 listed with a reason | 14 of 17 | MEASURED (`validate`) |
 | eth-verifier-costs rows measuring Howl or its two companion labs, each with repository, commit and status | 8 of 17 | MEASURED (`stats`) |
@@ -84,7 +84,7 @@ table under the stack table, each with what it measures and the commit of the me
 | [Ziren](https://github.com/ProjectZKM/Ziren) | zkvm | ZKM | Ziren, Plonky3 | Koala Bear | - | MIPS32r2 | Groth16, PLONK, BN254 | none listed | MIT OR Apache-2.0 | v2.1.0 (2026-12-10) | - | tacit-starfish-mainnet: 20,459,200 to 20,492,390 (Osaka), 23,066,517 to 23,138,758 (Glamsterdam), MEASURED; Glamsterdam DERIVED (execution held)<br>tacit-starfish: 20.5M to 20.7M (Osaka), - (Glamsterdam), READ |
 | [ZisK](https://github.com/0xPolygonHermez/zisk) | zkvm | Polygon | ZisK | - | - | RISC-V 64bit | - | none listed | MIT OR Apache-2.0 | v1.4.0-alpha (2026-10-29) | - | no row at this commit |
 
-Own-work rows: eth-verifier-costs rows that measure Howl or its two companion labs, each with what it measures and the commit of the measured code (`data/gas/own-work.json`). noir-groth16-bls12-381 is public at the cited commit; howl-whir-evm is cited at its development commit, and its publication is the next milestone.
+Own-work rows: eth-verifier-costs rows that measure Howl or its two companion labs, each with what it measures and the commit of the measured code (`data/gas/own-work.json`). noir-groth16-bls12-381 and the howl-whir-evm folder of howl-research are public at the cited commits.
 
 | Row | Stack row | Project | System | What is measured | Osaka | Glamsterdam | Tag | Source of the measured code | Status |
 |---|---|---|---|---|---|---|---|---|---|
@@ -94,8 +94,8 @@ Own-work rows: eth-verifier-costs rows that measure Howl or its two companion la
 | howl-ultrahonk-transfer-verify | Barretenberg (bb) | Howl (hisoka-io/darkpool) | UltraHonk ZK over BN254 (bb 5.3.0, optimized verifier) | verify() of one transfer proof, called directly (verifier only, 674,719 execution) | 831,199 | 825,199 | MEASURED | [hisoka-io/darkpool](https://github.com/hisoka-io/darkpool/tree/b17ae056530b723506a46d52517793712488f491) at `b17ae056` | public repository |
 | howl-ultrahonk-withdraw | - | Howl (hisoka-io/darkpool) | UltraHonk ZK over BN254 (bb 5.3.0, optimized verifier) | one withdraw transaction on a warm pool, whole transaction including pool logic | 1,003,007 | 1,205,031 | MEASURED | [hisoka-io/darkpool](https://github.com/hisoka-io/darkpool/tree/b17ae056530b723506a46d52517793712488f491) at `b17ae056` | public repository |
 | howl-ultrahonk-withdraw-verify | Barretenberg (bb) | Howl (hisoka-io/darkpool) | UltraHonk ZK over BN254 (bb 5.3.0, optimized verifier) | verify() of one withdraw proof, called directly (verifier only, 673,039 execution) | 824,799 | 818,799 | MEASURED | [hisoka-io/darkpool](https://github.com/hisoka-io/darkpool/tree/b17ae056530b723506a46d52517793712488f491) at `b17ae056` | public repository |
-| howl-whir-staged-transfer | ProveKit | Howl transfer statement as Spartan + WHIR (howl-whir-evm lab) | Spartan + WHIR over the BN254 scalar field (ProveKit, Keccak transcript), staged verify-and-record, no recursion | verify of one transfer proof: the proof transaction, 2 stage transactions and a final verify() call that reads the record (verifier only; one-time creates and the matrix data contracts excluded) | 39,419,946 | 39,743,760 | MEASURED | howl-whir-evm at development commit `56b2fcdf` | companion lab whose publication is the next milestone; cited at its development commit until then. The measured flows are the ones its scripts/simulate.sh saved at this commit (eth-verifier-costs https://github.com/hisoka-io/eth-verifier-costs/blob/6934ccb1596fd52f603a9ae1f451fbebe238db45/RESULTS.md section 3) |
-| howl-whir-staged-withdraw | ProveKit | Howl withdraw statement as Spartan + WHIR (howl-whir-evm lab) | Spartan + WHIR over the BN254 scalar field (ProveKit, Keccak transcript), staged verify-and-record, no recursion | verify of one withdraw proof: the proof transaction, 3 stage transactions and a final verify() call that reads the record (verifier only; one-time creates and the matrix data contracts excluded) | 50,144,895 | 50,474,025 | MEASURED | howl-whir-evm at development commit `56b2fcdf` | companion lab whose publication is the next milestone; cited at its development commit until then. The measured flows are the ones its scripts/simulate.sh saved at this commit (eth-verifier-costs https://github.com/hisoka-io/eth-verifier-costs/blob/6934ccb1596fd52f603a9ae1f451fbebe238db45/RESULTS.md section 3) |
+| howl-whir-staged-transfer | ProveKit | Howl transfer statement as Spartan + WHIR (howl-whir-evm lab) | Spartan + WHIR over the BN254 scalar field (ProveKit, Keccak transcript), staged verify-and-record, no recursion | verify of one transfer proof: the proof transaction, 2 stage transactions and a final verify() call that reads the record (verifier only; one-time creates and the matrix data contracts excluded) | 39,419,946 | 39,743,760 | MEASURED | [hisoka-io/howl-research](https://github.com/hisoka-io/howl-research/tree/f4122d2d7a7af3e5b0eb4f204768ccb4ebc98445) at `f4122d2d` | public repository, folder howl-whir-evm/; the measured flow comes from the proofs and contracts of an earlier build of its verifier (eth-verifier-costs https://github.com/hisoka-io/eth-verifier-costs/blob/6934ccb1596fd52f603a9ae1f451fbebe238db45/RESULTS.md section 3); the folder at the cited commit reports 39,705,413 gas on Sepolia (Glamsterdam rules) and 39,381,599 under mainnet rules (Osaka) for 3 transactions plus the final verify() call (https://github.com/hisoka-io/howl-research/blob/f4122d2d7a7af3e5b0eb4f204768ccb4ebc98445/howl-whir-evm/RESULTS.md lines 61 and 92) |
+| howl-whir-staged-withdraw | ProveKit | Howl withdraw statement as Spartan + WHIR (howl-whir-evm lab) | Spartan + WHIR over the BN254 scalar field (ProveKit, Keccak transcript), staged verify-and-record, no recursion | verify of one withdraw proof: the proof transaction, 3 stage transactions and a final verify() call that reads the record (verifier only; one-time creates and the matrix data contracts excluded) | 50,144,895 | 50,474,025 | MEASURED | [hisoka-io/howl-research](https://github.com/hisoka-io/howl-research/tree/f4122d2d7a7af3e5b0eb4f204768ccb4ebc98445) at `f4122d2d` | public repository, folder howl-whir-evm/; the measured flow comes from the proofs and contracts of an earlier build of its verifier (eth-verifier-costs https://github.com/hisoka-io/eth-verifier-costs/blob/6934ccb1596fd52f603a9ae1f451fbebe238db45/RESULTS.md section 3); the folder at the cited commit reports 50,464,775 gas on Sepolia (Glamsterdam rules) and 50,135,645 under mainnet rules (Osaka) for 4 transactions plus the final verify() call, and 50.5M to 52.3M on Sepolia over the proofs it measured (https://github.com/hisoka-io/howl-research/blob/f4122d2d7a7af3e5b0eb4f204768ccb4ebc98445/howl-whir-evm/RESULTS.md lines 62, 82 and 93) |
 <!-- catalog:end -->
 
 ## Data model
@@ -114,9 +114,10 @@ Own-work rows: eth-verifier-costs rows that measure Howl or its two companion la
   that belong to no stack here, each with its reason; `validate` requires every other row to sit on exactly one
   stack. `scripts/catalog.py verify-gas <checkout>` re-derives the extract from an eth-verifier-costs checkout.
 - `data/gas/own-work.json`: for the 8 dataset rows that measure Howl or its two companion labs, the project text, the
-  repository and commit of the measured code, and its status (public, or a companion lab cited at its development
-  commit, whose publication is the next milestone). `extract_gas.py` applies it and stops on a dataset row that
-  names Howl, Hisoka or a lab without an entry; `validate` requires the extract and this file to agree.
+  repository and commit of the measured code, and its status (a public repository; where a row's measured flow comes
+  from an earlier build, the status says so and gives the figures the cited commit reports). `extract_gas.py` applies
+  it and stops on a dataset row that names Howl, Hisoka or a lab without an entry; `validate` requires the extract
+  and this file to agree.
 - `data/snapshots/github.json`: default-branch heads and latest releases from the GitHub API on the check date.
 
 ## Builds on
@@ -128,7 +129,8 @@ Own-work rows: eth-verifier-costs rows that measure Howl or its two companion la
   every gas cell.
 - Measured code of the own-work rows: Howl at [hisoka-io/darkpool](https://github.com/hisoka-io/darkpool) `b17ae056`,
   the companion lab [hisoka-io/noir-groth16-bls12-381](https://github.com/hisoka-io/noir-groth16-bls12-381/tree/acee1e77ba37ffa7e26e27d06a882894ace4e2a6) `acee1e77`, and the companion lab
-  howl-whir-evm, whose publication is the next milestone, cited at its development commit `56b2fcdf`.
+  howl-whir-evm, the folder [`howl-whir-evm/`](https://github.com/hisoka-io/howl-research/tree/f4122d2d7a7af3e5b0eb4f204768ccb4ebc98445/howl-whir-evm) of
+  [hisoka-io/howl-research](https://github.com/hisoka-io/howl-research) at `f4122d2d`.
 - Each stack's own repository, cited per fact in [CATALOG.md](CATALOG.md); see [SOURCES.md](SOURCES.md).
 
 ## Licence

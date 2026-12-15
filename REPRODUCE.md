@@ -21,7 +21,7 @@ bash tests/plant-check.sh                  # expect: plant-check: 76 ok, 0 wrong
 
 ```sh
 python3 scripts/catalog.py verify-sources  # expect: verify-sources: 292 of 292 checks pass
-python3 scripts/catalog.py linkcheck       # expect: linkcheck: 120 of 120 URLs answer 200
+python3 scripts/catalog.py linkcheck       # expect: linkcheck: 121 of 121 URLs answer 200
 bash tests/plant-check.sh --network        # expect: plant-check: 88 ok, 0 wrong
 ```
 
@@ -40,9 +40,9 @@ blob, re-runs the extraction (applying `data/gas/own-work.json`) and compares th
 
 `python3 scripts/extract_gas.py <checkout> <commit>`; set every row's gas provenance `commit` to that commit; update
 the commit in README.md, RESULTS.md, SOURCES.md and NOTICE; `render`; `validate`; `verify-gas <checkout>`. The same
-applies to the companion labs in `data/gas/own-work.json`: noir-groth16-bls12-381 is public at its entry's commit,
-and when howl-whir-evm is published its entry takes the public URL and commit, followed by `extract_gas.py`, `render`
-and `validate`.
+applies to the companion labs in `data/gas/own-work.json`: noir-groth16-bls12-381 and the howl-whir-evm folder of
+hisoka-io/howl-research are public at their entries' commits, and a newer commit of either goes into its entry,
+followed by `extract_gas.py`, `render` and `validate`.
 
 Add `--report` to `verify-sources` or `linkcheck` to rewrite `results/verify-sources.json` or `results/linkcheck.json`.
 A result can drift after the check date when an upstream file moves or a page goes away; the pinned commits keep

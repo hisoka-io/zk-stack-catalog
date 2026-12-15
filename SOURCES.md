@@ -15,7 +15,7 @@ Every source read for this dataset, with its licence and what was taken. Per-fac
 |---|---|---|---|
 | Howl, [hisoka-io/darkpool](https://github.com/hisoka-io/darkpool) | `b17ae056530b723506a46d52517793712488f491` | public | howl-ultrahonk-withdraw, howl-ultrahonk-transfer and their -verify rows |
 | noir-groth16-bls12-381 (lab), [hisoka-io/noir-groth16-bls12-381](https://github.com/hisoka-io/noir-groth16-bls12-381) | `acee1e77ba37ffa7e26e27d06a882894ace4e2a6` | public | groth16-bls12-381-withdraw, groth16-bls12-381-deposit |
-| howl-whir-evm (lab) | `56b2fcdfb6f1f0a05593c0345a73f25797cb8db2` | companion lab whose publication is the next milestone; cited at this development commit | howl-whir-staged-transfer, howl-whir-staged-withdraw |
+| howl-whir-evm (lab), folder `howl-whir-evm/` of [hisoka-io/howl-research](https://github.com/hisoka-io/howl-research) | `f4122d2d7a7af3e5b0eb4f204768ccb4ebc98445` | public | howl-whir-staged-transfer, howl-whir-staged-withdraw |
 
 ## Read and quoted (one row each; quotes are citations, no code copied)
 

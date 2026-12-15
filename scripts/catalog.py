@@ -433,9 +433,8 @@ def render_tables(rows, vocab, gas):
 
 
 OWN_WORK_INTRO = ("Own-work rows: eth-verifier-costs rows that measure Howl or its two companion labs, each with what "
-                  "it measures and the commit of the measured code (`data/gas/own-work.json`). noir-groth16-bls12-381 is "
-                  "public at the cited commit; howl-whir-evm is cited at its development commit, and its publication "
-                  "is the next milestone.")
+                  "it measures and the commit of the measured code (`data/gas/own-work.json`). noir-groth16-bls12-381 "
+                  "and the howl-whir-evm folder of howl-research are public at the cited commits.")
 
 
 def render_detail(rows, gas):

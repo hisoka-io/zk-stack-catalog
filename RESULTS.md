@@ -1,7 +1,7 @@
 # RESULTS
 
 Tags: **MEASURED** (run here; command and output named), **DERIVED** (arithmetic on measured inputs, formula shown),
-**READ** (from a cited source with link and date), **INFERRED** (reasoning). Checks ran on 2026-12-14 (UTC).
+**READ** (from a cited source with link and date), **INFERRED** (reasoning). Checks ran on 2026-12-14 (UTC); the link check ran on 2026-12-15.
 
 ## 1. Coverage of the dataset (MEASURED, `python3 scripts/catalog.py stats` and `validate`)
 
@@ -20,7 +20,7 @@ Tags: **MEASURED** (run here; command and output named), **DERIVED** (arithmetic
 | Rows with at least one gas cell | 7 of 20 |
 | eth-verifier-costs rows attached to a stack | 14 of 17; the other 3 are listed with a reason in `data/gas/unattached.json` |
 | Attached gas rows by the dataset's own tag | MEASURED 10, READ 4 |
-| eth-verifier-costs rows measuring Howl or its two companion labs, with repository, commit and status | 8 of 17 (6 attached; 2 cite a lab development commit, 6 a public commit) |
+| eth-verifier-costs rows measuring Howl or its two companion labs, with repository, commit and status | 8 of 17 (6 attached; all 8 cite a public commit) |
 
 Field-level facts are READ or INFERRED: the catalog reads its facts. MEASURED appears inside the gas cells, where it
 is the tag eth-verifier-costs gives a row it re-derived from transactions or simulations. `validate` requires a
@@ -63,14 +63,21 @@ REPRODUCE.md).
 - Own-work rows: 8 of the 17 dataset rows measure Howl (4, hisoka-io/darkpool at `b17ae056`, public) or its two
   companion labs (2 from
   [noir-groth16-bls12-381](https://github.com/hisoka-io/noir-groth16-bls12-381/tree/acee1e77ba37ffa7e26e27d06a882894ace4e2a6),
-  public at `acee1e77`, and 2 from howl-whir-evm at development commit `56b2fcdf`, whose publication is the next
-  milestone). The extraction replaces the dataset's project text on these rows with the text in
-  `data/gas/own-work.json` plus an `ownWork` citation and stops on any dataset row that names Howl, Hisoka or a lab
-  without an entry. The rendered catalog lists them in their own table, each with its system, what it measures and
-  the commit of the measured code.
-- `python3 scripts/catalog.py linkcheck --fresh --report`, `results/linkcheck.json`: **120 of 120 URLs answer HTTP
-  200** (sources, repositories, release pages, the six ETHBEAT project pages, one blob URL per quoted file at its
-  commit, and the Howl commit of the own-work rows).
+  public at `acee1e77`, and 2 from the folder
+  [howl-whir-evm](https://github.com/hisoka-io/howl-research/tree/f4122d2d7a7af3e5b0eb4f204768ccb4ebc98445/howl-whir-evm)
+  of hisoka-io/howl-research, public at `f4122d2d`). The extraction replaces the dataset's project text on these rows
+  with the text in `data/gas/own-work.json` plus an `ownWork` citation and stops on any dataset row that names Howl,
+  Hisoka or a lab without an entry. The rendered catalog lists them in their own table, each with its system, what it
+  measures and the commit of the measured code.
+- The two howl-whir-evm cells (Osaka 39,419,946 and 50,144,895; Glamsterdam 39,743,760 and 50,474,025) are
+  eth-verifier-costs's replay of flows saved on an earlier build of that verifier (its RESULTS.md section 3), and stay
+  as the dataset reports them. The folder at `f4122d2d` reports, for one flow with the final verify() call included,
+  39,705,413 (transfer) and 50,464,775 (withdraw) under Glamsterdam rules on Sepolia and 39,381,599 and 50,135,645
+  under Osaka rules (READ, [`howl-whir-evm/RESULTS.md`](https://github.com/hisoka-io/howl-research/blob/f4122d2d7a7af3e5b0eb4f204768ccb4ebc98445/howl-whir-evm/RESULTS.md) lines 61, 62, 92 and
+  93, 2026-12-15); the withdraw flow reads 50.5M to 52.3M over the proofs that folder measured (line 82).
+- `python3 scripts/catalog.py linkcheck --fresh --report`, `results/linkcheck.json`: **121 of 121 URLs answer HTTP
+  200** on 2026-12-15 (sources, repositories, release pages, the six ETHBEAT project pages, one blob URL per quoted
+  file at its commit, and the commit of each own-work repository).
 
 ## 4. The checks can fail (MEASURED, `bash tests/plant-check.sh --network --gas <checkout>`)
 

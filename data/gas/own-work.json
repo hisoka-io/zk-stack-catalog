@@ -39,15 +39,15 @@
   },
   "howl-whir-staged-transfer": {
    "project": "Howl transfer statement as Spartan + WHIR (howl-whir-evm lab)",
-   "repository": "howl-whir-evm",
-   "commit": "56b2fcdfb6f1f0a05593c0345a73f25797cb8db2",
-   "status": "companion lab whose publication is the next milestone; cited at its development commit until then. The measured flows are the ones its scripts/simulate.sh saved at this commit (eth-verifier-costs https://github.com/hisoka-io/eth-verifier-costs/blob/6934ccb1596fd52f603a9ae1f451fbebe238db45/RESULTS.md section 3)"
+   "repository": "https://github.com/hisoka-io/howl-research",
+   "commit": "f4122d2d7a7af3e5b0eb4f204768ccb4ebc98445",
+   "status": "public repository, folder howl-whir-evm/; the measured flow comes from the proofs and contracts of an earlier build of its verifier (eth-verifier-costs https://github.com/hisoka-io/eth-verifier-costs/blob/6934ccb1596fd52f603a9ae1f451fbebe238db45/RESULTS.md section 3); the folder at the cited commit reports 39,705,413 gas on Sepolia (Glamsterdam rules) and 39,381,599 under mainnet rules (Osaka) for 3 transactions plus the final verify() call (https://github.com/hisoka-io/howl-research/blob/f4122d2d7a7af3e5b0eb4f204768ccb4ebc98445/howl-whir-evm/RESULTS.md lines 61 and 92)"
   },
   "howl-whir-staged-withdraw": {
    "project": "Howl withdraw statement as Spartan + WHIR (howl-whir-evm lab)",
-   "repository": "howl-whir-evm",
-   "commit": "56b2fcdfb6f1f0a05593c0345a73f25797cb8db2",
-   "status": "companion lab whose publication is the next milestone; cited at its development commit until then. The measured flows are the ones its scripts/simulate.sh saved at this commit (eth-verifier-costs https://github.com/hisoka-io/eth-verifier-costs/blob/6934ccb1596fd52f603a9ae1f451fbebe238db45/RESULTS.md section 3)"
+   "repository": "https://github.com/hisoka-io/howl-research",
+   "commit": "f4122d2d7a7af3e5b0eb4f204768ccb4ebc98445",
+   "status": "public repository, folder howl-whir-evm/; the measured flow comes from the proofs and contracts of an earlier build of its verifier (eth-verifier-costs https://github.com/hisoka-io/eth-verifier-costs/blob/6934ccb1596fd52f603a9ae1f451fbebe238db45/RESULTS.md section 3); the folder at the cited commit reports 50,464,775 gas on Sepolia (Glamsterdam rules) and 50,135,645 under mainnet rules (Osaka) for 4 transactions plus the final verify() call, and 50.5M to 52.3M on Sepolia over the proofs it measured (https://github.com/hisoka-io/howl-research/blob/f4122d2d7a7af3e5b0eb4f204768ccb4ebc98445/howl-whir-evm/RESULTS.md lines 62, 82 and 93)"
   }
  }
 }
